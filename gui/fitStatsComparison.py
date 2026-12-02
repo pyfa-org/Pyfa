@@ -172,8 +172,7 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
             parent=parent,
             id=wx.ID_ANY,
             title=_t("Fit stats comparison"),
-            resizeable=True,
-            style=wx.STAY_ON_TOP)
+            resizeable=True)
 
         self.mainFrame = gui.mainFrame.MainFrame.getInstance()
         self.fitIDs = []
@@ -223,11 +222,6 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         self.clearBtn = wx.Button(self, wx.ID_ANY, _t("Clear all"), style=wx.BU_EXACTFIT)
         self.clearBtn.Bind(wx.EVT_BUTTON, self._onClear)
         actionSizer.Add(self.clearBtn, 0, wx.RIGHT, 12)
-
-        self.keepOnTop = wx.CheckBox(self, wx.ID_ANY, _t("Always on top"))
-        self.keepOnTop.SetValue(True)
-        self.keepOnTop.Bind(wx.EVT_CHECKBOX, self._onToggleAlwaysOnTop)
-        actionSizer.Add(self.keepOnTop, 0, wx.ALIGN_CENTER_VERTICAL | wx.RIGHT, 12)
 
         self.onlyDifferent = wx.CheckBox(self, wx.ID_ANY, _t("Only different stats"))
         self.onlyDifferent.SetValue(False)
@@ -511,13 +505,21 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         columns = self.grid.GetNumberCols()
         if columns <= 1:
             return
-        amount = int(steps * 3)
-        if amount == 0:
-            amount = 1 if steps > 0 else -1
+        direction = 1 if steps > 0 else -1
         current = self.grid.GetFirstFullyVisibleColumn()
-        target = max(0, min(current + amount, columns - 1))
-        if target != current:
-            self.grid.MakeCellVisible(self.grid.GetFirstFullyVisibleRow(), target)
+        widths = []
+        index = current
+        for _ in range(2):
+            if 0 <= index < columns:
+                widths.append(self.grid.GetColSize(index))
+            index += direction
+        pixels = sum(widths) or 120
+        pixelsPerUnit = self.grid.GetScrollPixelsPerUnit()[0] or 1
+        units = int(round(steps * pixels / pixelsPerUnit))
+        if units == 0:
+            units = direction
+        x, y = self.grid.GetViewStart()
+        self.grid.Scroll(max(0, x + units), y)
 
     def _onColAutoSize(self, event):
         self._autoSizeColumn(event.GetRowOrCol())
@@ -632,16 +634,6 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         self.priceRequested.clear()
         self._refreshChoice()
         self._refreshGrid()
-        event.Skip()
-
-    def _onToggleAlwaysOnTop(self, event):
-        style = self.GetWindowStyleFlag()
-        if self.keepOnTop.GetValue():
-            style |= wx.STAY_ON_TOP
-        else:
-            style &= ~wx.STAY_ON_TOP
-        self.SetWindowStyleFlag(style)
-        self.Raise()
         event.Skip()
 
     def _onFitChanged(self, event):
