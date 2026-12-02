@@ -27,6 +27,8 @@ import gui.mainFrame
 from gui.auxWindow import AuxiliaryFrame
 from gui.utils.dark import bindBackgroundToTheme, themedColor
 from service.fit import Fit
+from service.price import Price
+from service.settings import MarketPriceSettings
 
 _t = wx.GetTranslation
 
@@ -66,6 +68,45 @@ def _totalDamage(getter):
     return wrapper
 
 
+def _resistance(tankType, damageType):
+    suffix = "%sDamageResonance" % damageType.capitalize()
+    attribute = suffix[0].lower() + suffix[1:] if tankType == "hull" else tankType + suffix
+
+    def getter(fit):
+        resonance = fit.ship.getModifiedItemAttr(attribute)
+        return (1 - resonance) * 100
+    return getter
+
+
+def _tankStat(name):
+    def getter(fit):
+        return fit.tank[name]
+    return getter
+
+
+def _remoteRep(kind):
+    def getter(fit):
+        return getattr(fit.getRemoteReps(), kind)
+    return getter
+
+
+def _fitPrice(fit):
+    settings = MarketPriceSettings.getInstance()
+    total = fit.ship.item.price.price or 0
+    for module in fit.modules:
+        if not module.isEmpty:
+            total += module.item.price.price or 0
+    if settings.get("drones"):
+        total += sum((drone.item.price.price or 0) * drone.amount for drone in fit.drones)
+        total += sum((fighter.item.price.price or 0) * fighter.amount for fighter in fit.fighters)
+    if settings.get("cargo"):
+        total += sum((cargo.item.price.price or 0) * cargo.amount for cargo in fit.cargo)
+    if settings.get("character"):
+        total += sum(booster.item.price.price or 0 for booster in fit.boosters)
+        total += sum(implant.item.price.price or 0 for implant in fit.appliedImplants)
+    return total
+
+
 class _Stat:
     def __init__(self, label, getter, direction=1, digits=0):
         self.label = label
@@ -75,13 +116,29 @@ class _Stat:
 
 
 STATS = (
-    _Stat(_t("DPS"), _totalDamage(lambda fit: fit.getTotalDps()), direction=1, digits=1),
+    _Stat(_t("Weapon DPS"), _totalDamage(lambda fit: fit.getWeaponDps()), direction=1, digits=1),
+    _Stat(_t("Drone DPS"), _totalDamage(lambda fit: fit.getDroneDps()), direction=1, digits=1),
+    _Stat(_t("Combined DPS"), _totalDamage(lambda fit: fit.getTotalDps()), direction=1, digits=1),
     _Stat(_t("Volley"), _totalDamage(lambda fit: fit.getTotalVolley()), direction=1, digits=0),
     _Stat(_t("EHP"), lambda fit: sum(v for v in fit.ehp.values() if v is not None), direction=1, digits=0),
     _Stat(_t("HP"), lambda fit: sum(v for v in fit.hp.values() if v is not None), direction=1, digits=0),
     _Stat(_t("Shield HP"), lambda fit: fit.hp["shield"], direction=1, digits=0),
     _Stat(_t("Armor HP"), lambda fit: fit.hp["armor"], direction=1, digits=0),
     _Stat(_t("Hull HP"), lambda fit: fit.hp["hull"], direction=1, digits=0),
+    _Stat(_t("Shield EM Resist (%)"), _resistance("shield", "em"), direction=1, digits=1),
+    _Stat(_t("Shield Thermal Resist (%)"), _resistance("shield", "thermal"), direction=1, digits=1),
+    _Stat(_t("Shield Kinetic Resist (%)"), _resistance("shield", "kinetic"), direction=1, digits=1),
+    _Stat(_t("Shield Explosive Resist (%)"), _resistance("shield", "explosive"), direction=1, digits=1),
+    _Stat(_t("Armor EM Resist (%)"), _resistance("armor", "em"), direction=1, digits=1),
+    _Stat(_t("Armor Thermal Resist (%)"), _resistance("armor", "thermal"), direction=1, digits=1),
+    _Stat(_t("Armor Kinetic Resist (%)"), _resistance("armor", "kinetic"), direction=1, digits=1),
+    _Stat(_t("Armor Explosive Resist (%)"), _resistance("armor", "explosive"), direction=1, digits=1),
+    _Stat(_t("Hull EM Resist (%)"), _resistance("hull", "em"), direction=1, digits=1),
+    _Stat(_t("Hull Thermal Resist (%)"), _resistance("hull", "thermal"), direction=1, digits=1),
+    _Stat(_t("Hull Kinetic Resist (%)"), _resistance("hull", "kinetic"), direction=1, digits=1),
+    _Stat(_t("Hull Explosive Resist (%)"), _resistance("hull", "explosive"), direction=1, digits=1),
+    _Stat(_t("Shield Recharge (HP/s)"), _tankStat("passiveShield"), direction=1, digits=1),
+    _Stat(_t("Armor Repair (HP/s)"), _tankStat("armorRepair"), direction=1, digits=1),
     _Stat(_t("Capacitor (GJ)"), _shipAttr("capacitorCapacity"), direction=1, digits=0),
     _Stat(_t("Cap Recharge (GJ/s)"), lambda fit: fit.capRecharge, direction=1, digits=2),
     _Stat(_t("Max Speed (m/s)"), lambda fit: fit.maxSpeed, direction=1, digits=1),
@@ -95,6 +152,11 @@ STATS = (
     _Stat(_t("Probe Size"), lambda fit: fit.probeSize, direction=-1, digits=3),
     _Stat(_t("Mining Yield (m\u00B3/s)"), lambda fit: fit.totalYield, direction=1, digits=2),
     _Stat(_t("Cargo Capacity (m\u00B3)"), _shipAttr("capacity"), direction=1, digits=0),
+    _Stat(_t("Remote Shield Rep (HP/s)"), _remoteRep("shield"), direction=1, digits=1),
+    _Stat(_t("Remote Armor Rep (HP/s)"), _remoteRep("armor"), direction=1, digits=1),
+    _Stat(_t("Remote Hull Rep (HP/s)"), _remoteRep("hull"), direction=1, digits=1),
+    _Stat(_t("Remote Cap Transfer (GJ/s)"), _remoteRep("capacitor"), direction=1, digits=1),
+    _Stat(_t("Total Price (ISK)"), _fitPrice, direction=-1, digits=0),
 )
 
 
@@ -113,6 +175,8 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         self.fitIDs = []
         self.choiceFitIDs = []
         self.selectedRow = 0
+        self.priceFetchPending = False
+        self.priceRequested = set()
 
         self.SetMinSize((720, 360))
         self.SetSize((1080, 520))
@@ -299,6 +363,7 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
                     continue
                 fits.append(fit)
 
+            self._updatePrices(fits)
             values = [[stat.getter(fit) for stat in STATS] for fit in fits]
             referenceValues = values[0] if values else None
 
@@ -358,6 +423,45 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         finally:
             self.grid.EndBatch()
         self._autoSizeAllColumns()
+
+    def _updatePrices(self, fits):
+        if self.priceFetchPending:
+            return
+        items = set()
+        for fit in fits:
+            try:
+                items.update(item for item in Fit.fitItemIter(fit) if item is not None)
+            except (KeyboardInterrupt, SystemExit):
+                raise
+            except Exception:
+                continue
+        pending = [
+            item for item in items
+            if item.ID not in self.priceRequested and not item.price.isValid()
+        ]
+        if not pending:
+            return
+
+        self.priceRequested.update(item.ID for item in pending)
+        self.priceFetchPending = True
+
+        def callback(_requests):
+            self.priceFetchPending = False
+            try:
+                if not self:
+                    return
+            except (KeyboardInterrupt, SystemExit):
+                raise
+            except Exception:
+                return
+            wx.CallAfter(self._refreshGrid)
+
+        try:
+            Price.getInstance().getPrices(pending, callback, fetchTimeout=30)
+        except (KeyboardInterrupt, SystemExit):
+            raise
+        except Exception:
+            self.priceFetchPending = False
 
     @staticmethod
     def _valuesDiffer(value, referenceValue, stat):
@@ -496,6 +600,7 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         event.Skip()
 
     def _onRefresh(self, event):
+        self.priceRequested.clear()
         self._refreshChoice()
         self._refreshGrid()
         event.Skip()
