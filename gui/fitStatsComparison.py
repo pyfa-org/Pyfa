@@ -252,6 +252,7 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         self.grid.Bind(wx.grid.EVT_GRID_SELECT_CELL, self._onSelectCell)
         self.grid.Bind(wx.grid.EVT_GRID_COL_AUTO_SIZE, self._onColAutoSize)
         self.grid.Bind(wx.grid.EVT_GRID_LABEL_LEFT_DCLICK, self._onLabelDoubleClick)
+        self.grid.GetGridWindow().Bind(wx.EVT_MOUSEWHEEL, self._onGridMouseWheel)
         mainSizer.Add(self.grid, 1, wx.EXPAND | wx.LEFT | wx.RIGHT, 6)
 
         self.statusLabel = wx.StaticText(self, wx.ID_ANY, "")
@@ -493,6 +494,28 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         if self.grid.GetNumberCols():
             for col in range(self.grid.GetNumberCols()):
                 self._autoSizeColumn(col)
+
+    def _onGridMouseWheel(self, event):
+        horizontalAxis = getattr(wx, "MOUSE_WHEEL_HORIZONTAL", -1)
+        if event.ShiftDown() or event.GetWheelAxis() == horizontalAxis:
+            delta = event.GetWheelDelta() or 120
+            self._scrollGridColumns(event.GetWheelRotation() / float(delta))
+            return
+        event.Skip()
+
+    def _scrollGridColumns(self, steps):
+        if self.grid.GetNumberRows() == 0:
+            return
+        columns = self.grid.GetNumberCols()
+        if columns <= 1:
+            return
+        amount = int(steps * 3)
+        if amount == 0:
+            amount = 1 if steps > 0 else -1
+        current = self.grid.GetFirstFullyVisibleColumn()
+        target = max(0, min(current + amount, columns - 1))
+        if target != current:
+            self.grid.MakeCellVisible(self.grid.GetFirstFullyVisibleRow(), target)
 
     def _onColAutoSize(self, event):
         self._autoSizeColumn(event.GetRowOrCol())
