@@ -100,7 +100,7 @@ query_groups = 'select distinct iconID from invgroups'
 query_cats = 'select distinct iconID from invcategories'
 query_market = 'select distinct iconID from invmarketgroups'
 query_attrib = 'select distinct iconID from dgmattribs'
-query_ships = 'select it.graphicID from invtypes as it inner join invgroups as ig on it.groupID = ig.groupID where ig.categoryID in (6, 65)'
+query_ships = 'select it.graphicID, it.iconID from invtypes as it inner join invgroups as ig on it.groupID = ig.groupID where ig.categoryID in (6, 65)'
 
 needed = set()
 existing = set()
@@ -139,15 +139,20 @@ def crop_image(img):
     return img.crop(box)
 
 
+def normalize_res_path(res_path):
+    res_path = res_path.lower()
+    res_path = res_path.replace('\\', '/')
+    res_path = res_path.replace('//', '/')  #1703
+    return res_path
+
+
 def get_icon_file(res_path, size):
     """
     Get the iconFile field value and find proper
     icon for it. Return as PIL image object down-
     scaled for use in pyfa.
     """
-    res_path = res_path.lower()
-    res_path = res_path.replace('\\', '/')
-    res_path = res_path.replace('//', '/')  #1703
+    res_path = normalize_res_path(res_path)
     if res_path not in res_index:
         return None
     res_icon = res_index[res_path]
@@ -230,8 +235,13 @@ needed.clear()
 existing.clear()
 toremove.clear()
 
+# Some ships (e.g. Boobook) have no renders for their graphic; EVE shows icon of the type instead
+# {graphicID: {iconIDs}}
+graphic_icons = {}
 for row in cursor.execute(query_ships):
     needed.add(row[0])
+    if row[1] is not None:
+        graphic_icons.setdefault(row[0], set()).add(row[1])
 
 toremove = existing.difference(needed)
 toupdate = existing.intersection(needed)
@@ -241,12 +251,19 @@ if toadd:
     print(('Adding {} renders...'.format(len(toadd))))
     missing = set()
     for fname in sorted(toadd):
+        keys = []
         try:
-            key = graphics_py_ob[int(fname)]
+            keys.append("{}/{}_64.png".format(graphics_py_ob[int(fname)], fname))
         except KeyError:
             print("Can't find graphicID {}".format(fname))
-
-        key = "{}/{}_64.png".format(key, fname)
+        for icon_id in sorted(graphic_icons.get(fname, ())):
+            icon = icon_json.get(str(icon_id), None)
+            if icon is not None:
+                keys.append(icon['iconFile'])
+        key = next((k for k in keys if normalize_res_path(k) in res_index), None)
+        if key is None:
+            missing.add(fname)
+            continue
 
         for i in range(2):
             scale = i+1
