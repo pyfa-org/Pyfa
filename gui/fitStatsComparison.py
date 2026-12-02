@@ -499,7 +499,9 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         horizontalAxis = getattr(wx, "MOUSE_WHEEL_HORIZONTAL", -1)
         if event.ShiftDown() or event.GetWheelAxis() == horizontalAxis:
             delta = event.GetWheelDelta() or 120
-            self._scrollGridColumns(event.GetWheelRotation() / float(delta))
+            # wx reports positive rotation for scrolling up; invert it so
+            # scrolling down reveals later columns.
+            self._scrollGridColumns(-event.GetWheelRotation() / float(delta))
             return
         event.Skip()
 
