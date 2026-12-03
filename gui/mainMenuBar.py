@@ -40,6 +40,7 @@ class MainMenuBar(wx.MenuBar):
         self.targetProfileEditorId = wx.NewId()
         self.implantSetEditorId = wx.NewId()
         self.graphFrameId = wx.NewId()
+        self.fitStatsComparisonId = wx.NewId()
         self.backupFitsId = wx.NewId()
         self.exportSkillsNeededId = wx.NewId()
         self.importCharacterId = wx.NewId()
@@ -98,6 +99,7 @@ class MainMenuBar(wx.MenuBar):
         fitMenu.Append(graphFrameItem)
         if not graphs.graphFrame_enabled:
             self.Enable(self.graphFrameId, False)
+        fitMenu.Append(self.fitStatsComparisonId, _t("Fit Stats &Comparison..."), _t("Compare stats of open fits"))
         self.ignoreRestrictionItem = fitMenu.Append(self.toggleIgnoreRestrictionID, _t("Disable Fitting Re&strictions"))
 
         fitMenu.AppendSeparator()
