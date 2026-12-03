@@ -90,20 +90,34 @@ def _remoteRep(kind):
     return getter
 
 
+def _shipPrice(fit):
+    return fit.ship.item.price.price or 0
+
+
+def _fittingPrice(fit):
+    return sum(module.item.price.price or 0 for module in fit.modules if not module.isEmpty)
+
+
+def _characterPrice(fit):
+    total = sum(booster.item.price.price or 0 for booster in fit.boosters)
+    total += sum(implant.item.price.price or 0 for implant in fit.appliedImplants)
+    return total
+
+
+def _cargoPrice(fit):
+    return sum((cargo.item.price.price or 0) * cargo.amount for cargo in fit.cargo)
+
+
 def _fitPrice(fit):
     settings = MarketPriceSettings.getInstance()
-    total = fit.ship.item.price.price or 0
-    for module in fit.modules:
-        if not module.isEmpty:
-            total += module.item.price.price or 0
+    total = _shipPrice(fit) + _fittingPrice(fit)
     if settings.get("drones"):
         total += sum((drone.item.price.price or 0) * drone.amount for drone in fit.drones)
         total += sum((fighter.item.price.price or 0) * fighter.amount for fighter in fit.fighters)
     if settings.get("cargo"):
-        total += sum((cargo.item.price.price or 0) * cargo.amount for cargo in fit.cargo)
+        total += _cargoPrice(fit)
     if settings.get("character"):
-        total += sum(booster.item.price.price or 0 for booster in fit.boosters)
-        total += sum(implant.item.price.price or 0 for implant in fit.appliedImplants)
+        total += _characterPrice(fit)
     return total
 
 
@@ -160,6 +174,10 @@ STATS = (
     _Stat(_t("Remote Armor Rep (HP/s)"), _remoteRep("armor"), direction=1, digits=1),
     _Stat(_t("Remote Hull Rep (HP/s)"), _remoteRep("hull"), direction=1, digits=1),
     _Stat(_t("Remote Cap Transfer (GJ/s)"), _remoteRep("capacitor"), direction=1, digits=1),
+    _Stat(_t("Ship Price (ISK)"), _shipPrice, direction=-1, digits=0),
+    _Stat(_t("Fit Price (ISK)"), _fittingPrice, direction=-1, digits=0),
+    _Stat(_t("Character Price (ISK)"), _characterPrice, direction=-1, digits=0),
+    _Stat(_t("Cargo Price (ISK)"), _cargoPrice, direction=-1, digits=0),
     _Stat(_t("Total Price (ISK)"), _fitPrice, direction=-1, digits=0),
 )
 
@@ -180,6 +198,7 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         self.selectedRow = 0
         self.priceFetchPending = False
         self.priceRequested = set()
+        self.hiddenStatIndexes = set()
 
         self.SetMinSize((720, 360))
         self.SetSize((1080, 520))
@@ -246,6 +265,7 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         self.grid.Bind(wx.grid.EVT_GRID_SELECT_CELL, self._onSelectCell)
         self.grid.Bind(wx.grid.EVT_GRID_COL_AUTO_SIZE, self._onColAutoSize)
         self.grid.Bind(wx.grid.EVT_GRID_LABEL_LEFT_DCLICK, self._onLabelDoubleClick)
+        self.grid.Bind(wx.grid.EVT_GRID_LABEL_RIGHT_CLICK, self._onLabelRightClick)
         self.grid.GetGridWindow().Bind(wx.EVT_MOUSEWHEEL, self._onGridMouseWheel)
         mainSizer.Add(self.grid, 1, wx.EXPAND | wx.LEFT | wx.RIGHT, 6)
 
@@ -366,7 +386,10 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
             values = [[stat.getter(fit) for stat in STATS] for fit in fits]
             referenceValues = values[0] if values else None
 
-            statIndexes = list(range(len(STATS)))
+            statIndexes = [
+                index for index in range(len(STATS))
+                if index not in self.hiddenStatIndexes
+            ]
             if self.onlyDifferent.GetValue() and len(fits) > 1:
                 statIndexes = [
                     index for index in statIndexes
@@ -414,7 +437,7 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
             hidden = len(STATS) - len(statIndexes)
             status = _t("Comparing {0} fit(s). Deltas are relative to the first row.").format(count)
             if hidden:
-                status = "%s %s" % (status, _t("Hidden {0} identical stat(s).").format(hidden))
+                status = "%s %s" % (status, _t("Hidden {0} stat(s).").format(hidden))
             self.statusLabel.SetLabel(status)
             self.referenceBtn.Enable(count > 1)
             self.removeBtn.Enable(count > 0)
@@ -529,6 +552,33 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         col = event.GetCol()
         if col >= 0:
             self._autoSizeColumn(col)
+        event.Skip()
+
+    def _onLabelRightClick(self, event):
+        menu = wx.Menu()
+        for index, stat in enumerate(STATS):
+            item = menu.AppendCheckItem(wx.ID_ANY, stat.label)
+            item.Check(index not in self.hiddenStatIndexes)
+            menu.Bind(wx.EVT_MENU, lambda _event, i=index: self._toggleStat(i), item)
+        menu.AppendSeparator()
+        showAll = menu.Append(wx.ID_ANY, _t("Show all columns"))
+        showAll.Enable(bool(self.hiddenStatIndexes))
+        menu.Bind(wx.EVT_MENU, self._onShowAllStats, showAll)
+        self.PopupMenu(menu)
+        menu.Destroy()
+        event.Skip()
+
+    def _toggleStat(self, index):
+        if index in self.hiddenStatIndexes:
+            self.hiddenStatIndexes.remove(index)
+        else:
+            self.hiddenStatIndexes.add(index)
+        self._refreshGrid()
+
+    def _onShowAllStats(self, event):
+        if self.hiddenStatIndexes:
+            self.hiddenStatIndexes.clear()
+            self._refreshGrid()
         event.Skip()
 
     def _formatCell(self, value, referenceValue, stat, isReference=False):
