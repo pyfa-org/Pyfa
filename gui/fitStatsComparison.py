@@ -28,7 +28,7 @@ from gui.auxWindow import AuxiliaryFrame
 from gui.utils.dark import bindBackgroundToTheme, themedColor
 from service.fit import Fit
 from service.price import Price
-from service.settings import MarketPriceSettings
+from service.settings import MarketPriceSettings, SettingsProvider
 
 _t = wx.GetTranslation
 
@@ -198,7 +198,9 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         self.selectedRow = 0
         self.priceFetchPending = False
         self.priceRequested = set()
-        self.hiddenStatIndexes = set()
+        self.settings = SettingsProvider.getInstance().getSettings(
+            "pyfaFitStatsComparisonSettings", {"hiddenColumns": {}})
+        self.hiddenStatIndexes = self._loadHiddenStatIndexes()
 
         self.SetMinSize((720, 360))
         self.SetSize((1080, 520))
@@ -568,16 +570,39 @@ class FitStatsComparisonFrame(AuxiliaryFrame):
         menu.Destroy()
         event.Skip()
 
+    def _loadHiddenStatIndexes(self):
+        hidden = set()
+        saved = self.settings["hiddenColumns"] or {}
+        if not isinstance(saved, dict):
+            return hidden
+        for index, label in saved.items():
+            try:
+                index = int(index)
+            except (TypeError, ValueError):
+                continue
+            if 0 <= index < len(STATS) and STATS[index].label == label:
+                hidden.add(index)
+        return hidden
+
+    def _saveHiddenStatIndexes(self):
+        self.settings["hiddenColumns"] = {
+            str(index): STATS[index].label
+            for index in sorted(self.hiddenStatIndexes)
+        }
+        self.settings.save()
+
     def _toggleStat(self, index):
         if index in self.hiddenStatIndexes:
             self.hiddenStatIndexes.remove(index)
         else:
             self.hiddenStatIndexes.add(index)
+        self._saveHiddenStatIndexes()
         self._refreshGrid()
 
     def _onShowAllStats(self, event):
         if self.hiddenStatIndexes:
             self.hiddenStatIndexes.clear()
+            self._saveHiddenStatIndexes()
             self._refreshGrid()
         event.Skip()
 
