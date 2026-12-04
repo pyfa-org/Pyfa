@@ -10,8 +10,9 @@ import base64
 import secrets
 import hashlib
 import json
-from jose import jwt
-from jose.exceptions import ExpiredSignatureError, JWTError, JWTClaimsError
+import jwt
+from jwt import PyJWK
+from jwt.exceptions import ExpiredSignatureError, InvalidIssuerError, InvalidTokenError, PyJWTError
 import os
 import datetime
 from service.const import EsiSsoMode, EsiEndpoints
@@ -251,24 +252,30 @@ class EsiAccess:
                   "payload did not have the expected key {}. \nPayload returned "
                   "from the SSO looks like: {}".format(e, self.jwks))
 
-        jwk_set = next((item for item in jwk_sets if item["alg"] == "RS256"))
+        jwk_set = next((item for item in jwk_sets if item["alg"] == "RS256"), None)
+        if jwk_set is None:
+            raise GenericSsoError("Something went wrong when retrieving the JWK set. The returned "
+                  "payload did not have an RS256 key. \nPayload returned "
+                  "from the SSO looks like: {}".format(self.jwks))
 
         try:
             return jwt.decode(
                 jwt_token,
-                jwk_set,
-                algorithms=jwk_set["alg"],
+                PyJWK(jwk_set, algorithm="RS256"),
+                algorithms=["RS256"],
                 issuer=[self.server_base.sso, "https://%s" % self.server_base.sso],
                 # ignore "aud" claim: https://tweetfleet.slack.com/archives/C30KX8UUX/p1648495011905969
                 options={"verify_aud": False, "verify_exp": self.settings.get("enforceJwtExpiration")}
             )
         except ExpiredSignatureError as e:
             raise GenericSsoError("The JWT token has expired: {}".format(str(e)))
-        except JWTError as e:
-            raise GenericSsoError("The JWT signature was invalid: {}".format(str(e)))
-        except JWTClaimsError as e:
+        except InvalidIssuerError as e:
             raise GenericSsoError("The issuer claim was not from login.eveonline.com or "
                 "https://login.eveonline.com: {}".format(str(e)))
+        except InvalidTokenError as e:
+            raise GenericSsoError("The JWT signature was invalid: {}".format(str(e)))
+        except PyJWTError as e:
+            raise GenericSsoError("The JWT token could not be validated: {}".format(str(e)))
 
     def _before_request(self, ssoChar):
         if ssoChar:
