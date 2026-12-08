@@ -119,7 +119,7 @@ class Effect4(BaseEffect):
     shieldBoosting
 
     Used by:
-    Modules from group: Shield Booster (94 of 94)
+    Modules from group: Shield Booster (97 of 97)
     """
 
     runTime = 'late'
@@ -181,7 +181,7 @@ class Effect21(BaseEffect):
     shieldCapacityBonusOnline
 
     Used by:
-    Modules from group: Shield Extender (36 of 36)
+    Modules from group: Shield Extender (39 of 39)
     Modules from group: Shield Resistance Amplifier (84 of 84)
     """
 
@@ -230,7 +230,7 @@ class Effect27(BaseEffect):
     armorRepair
 
     Used by:
-    Modules from group: Armor Repair Unit (105 of 105)
+    Modules from group: Armor Repair Unit (107 of 107)
     """
 
     runTime = 'late'
@@ -328,7 +328,7 @@ class Effect48(BaseEffect):
     powerBooster
 
     Used by:
-    Modules from group: Capacitor Booster (43 of 43)
+    Modules from group: Capacitor Booster (45 of 45)
     """
 
     type = 'active'
@@ -456,7 +456,7 @@ class Effect58(BaseEffect):
     Modules from group: Capacitor Flux Coil (7 of 7)
     Modules from group: Capacitor Power Relay (20 of 20)
     Modules from group: Power Diagnostic System (23 of 23)
-    Modules from group: Propulsion Module (73 of 147)
+    Modules from group: Propulsion Module (73 of 150)
     Modules from group: Reactor Control Unit (22 of 22)
     """
 
@@ -475,7 +475,7 @@ class Effect59(BaseEffect):
 
     Used by:
     Modules from group: Expanded Cargohold (8 of 8)
-    Modules from group: Overdrive Injector System (8 of 8)
+    Modules from group: Overdrive Injector System (9 of 9)
     Modules from group: Reinforced Bulkhead (8 of 8)
     """
 
@@ -1371,6 +1371,7 @@ class Effect446(BaseEffect):
     Implants named like: Festival only 'Rock' SH Dose (3 of 3)
     Implants named like: Halcyon G Booster (5 of 5)
     Implants named like: Serenity Limited 'Hardshell' Dose (3 of 3)
+    Implants named like: Wightstorm Nirvana Booster (4 of 4)
     Implants named like: Zainou 'Gnome' Shield Management SM (6 of 6)
     Modules named like: Caldari Navy Synchronizer (3 of 3)
     Modules named like: Core Defense Field Extender (8 of 8)
@@ -1396,6 +1397,7 @@ class Effect485(BaseEffect):
     Implants named like: Halcyon G Booster (5 of 5)
     Implants named like: Halcyon R Booster (5 of 5)
     Implants named like: Inherent Implants 'Squire' Capacitor Systems Operation EO (6 of 6)
+    Implants named like: Wightstorm Rapture Booster (4 of 4)
     Implants named like: grade Rapture (15 of 18)
     Modules named like: Capacitor Control Circuit (8 of 8)
     Implant: AIR Overclocker Booster III
@@ -6116,7 +6118,7 @@ class Effect2029(BaseEffect):
 
     Used by:
     Modules from group: Missile Launcher Bomb (2 of 2)
-    Modules from group: Shield Extender (36 of 36)
+    Modules from group: Shield Extender (39 of 39)
     """
 
     type = 'passive'
@@ -7554,7 +7556,7 @@ class Effect2670(BaseEffect):
     sensorBoosterActivePercentage
 
     Used by:
-    Modules from group: Sensor Booster (16 of 16)
+    Modules from group: Sensor Booster (17 of 17)
     """
 
     type = 'active'
@@ -7817,7 +7819,7 @@ class Effect2713(BaseEffect):
 
     Used by:
     Modules from group: Rig Drones (58 of 64)
-    Modules from group: Rig Synchronizer (27 of 27)
+    Modules from group: Rig Synchronizer (27 of 31)
     """
 
     type = 'passive'
@@ -8466,6 +8468,7 @@ class Effect2803(BaseEffect):
 
     Used by:
     Implants named like: Imperial Hardpoint Booster (3 of 3)
+    Implants named like: Wightstorm Vitarka Booster (4 of 4)
     Modules named like: Energy Collision Accelerator (8 of 8)
     Implant: Wisdom of Gheinok
     """
@@ -8720,7 +8723,7 @@ class Effect2865(BaseEffect):
     Used by:
     Modules from group: Entosis Link (6 of 6)
     Modules from group: Nanofiber Internal Structure (8 of 8)
-    Modules from group: Overdrive Injector System (8 of 8)
+    Modules from group: Overdrive Injector System (9 of 9)
     """
 
     type = 'passive'
@@ -9336,7 +9339,7 @@ class Effect3001(BaseEffect):
 
     Used by:
     Modules from group: Missile Launcher Torpedo (22 of 22)
-    Items from market group: Ship Equipment > Turrets & Launchers (446 of 945)
+    Items from market group: Ship Equipment > Turrets & Launchers (446 of 948)
     Module: Interdiction Sphere Launcher I
     """
 
@@ -9353,8 +9356,7 @@ class Effect3002(BaseEffect):
     overloadSelfDurationBonus
 
     Used by:
-    Modules from group: Armor Resistance Shift Hardener (2 of 2)
-    Modules from group: Capacitor Booster (43 of 43)
+    Modules from group: Capacitor Booster (45 of 45)
     Modules from group: Energy Neutralizer (58 of 58)
     Modules from group: Energy Nosferatu (59 of 59)
     Modules from group: Hull Repair Unit (25 of 25)
@@ -9362,6 +9364,7 @@ class Effect3002(BaseEffect):
     Modules from group: Remote Hull Repairer (8 of 8)
     Modules from group: Smart Bomb (137 of 137)
     Modules from group: Warp Disrupt Field Generator (8 of 8)
+    Modules named like: Reactive Hardener (3 of 3)
     """
 
     type = 'overheat'
@@ -9482,8 +9485,8 @@ class Effect3030(BaseEffect):
     overloadSelfThermalHardeningBonus
 
     Used by:
-    Variations of module: Thermal Armor Hardener I (37 of 37)
-    Variations of module: Thermal Shield Hardener I (20 of 20)
+    Variations of module: Thermal Armor Hardener I (38 of 38)
+    Variations of module: Thermal Shield Hardener I (21 of 21)
     Module: Civilian Thermal Shield Hardener
     """
 
@@ -9534,7 +9537,7 @@ class Effect3035(BaseEffect):
 
     Used by:
     Modules named like: Capital Flex Hardener (9 of 9)
-    Variations of module: Multispectrum Shield Hardener I (19 of 19)
+    Variations of module: Multispectrum Shield Hardener I (20 of 20)
     """
 
     type = 'overheat'
@@ -9670,7 +9673,7 @@ class Effect3174(BaseEffect):
 
     Used by:
     Modules from group: Stasis Grappler (8 of 8)
-    Modules from group: Stasis Web (21 of 21)
+    Modules from group: Stasis Web (22 of 22)
     Modules from group: Warp Scrambler (58 of 59)
     """
 
@@ -9687,7 +9690,7 @@ class Effect3175(BaseEffect):
     overloadSelfSpeedBonus
 
     Used by:
-    Modules from group: Propulsion Module (147 of 147)
+    Modules from group: Propulsion Module (150 of 150)
     """
 
     type = 'overheat'
@@ -9722,6 +9725,7 @@ class Effect3196(BaseEffect):
     thermodynamicsSkillDamageBonus
 
     Used by:
+    Implants named like: Wightstorm Sunyata Booster (4 of 4)
     Skill: Thermodynamics
     """
 
@@ -9741,7 +9745,7 @@ class Effect3200(BaseEffect):
 
     Used by:
     Modules from group: Ancillary Armor Repairer (12 of 12)
-    Modules from group: Armor Repair Unit (105 of 105)
+    Modules from group: Armor Repair Unit (107 of 107)
     Modules from group: Remote Armor Repairer (49 of 49)
     Modules named like: Remote Armor Repairer (58 of 58)
     """
@@ -9763,7 +9767,7 @@ class Effect3201(BaseEffect):
     Modules from group: Ancillary Remote Shield Booster (4 of 4)
     Modules from group: Ancillary Shield Booster (14 of 14)
     Modules from group: Remote Shield Booster (44 of 44)
-    Modules from group: Shield Booster (94 of 94)
+    Modules from group: Shield Booster (97 of 97)
     """
 
     type = 'overheat'
@@ -11205,7 +11209,7 @@ class Effect3655(BaseEffect):
     gunneryMaxRangeBonusOnline
 
     Used by:
-    Modules from group: Tracking Enhancer (11 of 11)
+    Modules from group: Tracking Enhancer (12 of 12)
     """
 
     type = 'passive'
@@ -11222,7 +11226,7 @@ class Effect3656(BaseEffect):
     gunneryTrackingSpeedBonusOnline
 
     Used by:
-    Modules from group: Tracking Enhancer (11 of 11)
+    Modules from group: Tracking Enhancer (12 of 12)
     """
 
     type = 'passive'
@@ -15152,7 +15156,7 @@ class Effect4527(BaseEffect):
     gunneryFalloffBonusOnline
 
     Used by:
-    Modules from group: Tracking Enhancer (11 of 11)
+    Modules from group: Tracking Enhancer (12 of 12)
     """
 
     type = 'passive'
@@ -15233,7 +15237,7 @@ class Effect4559(BaseEffect):
     gunneryMaxRangeFalloffTrackingSpeedBonus
 
     Used by:
-    Modules from group: Tracking Computer (11 of 11)
+    Modules from group: Tracking Computer (12 of 12)
     """
 
     type = 'active'
@@ -18014,6 +18018,7 @@ class Effect5189(BaseEffect):
     trackingSpeedBonusEffectLasers
 
     Used by:
+    Implants named like: Wightstorm Manasikara Booster (4 of 4)
     Modules named like: Energy Metastasis Adjuster (8 of 8)
     Modules named like: True Sansha Synchronizer (3 of 3)
     """
@@ -18448,7 +18453,7 @@ class Effect5230(BaseEffect):
 
     Used by:
     Modules from group: Flex Shield Hardener (5 of 5)
-    Modules from group: Shield Hardener (103 of 103)
+    Modules from group: Shield Hardener (105 of 105)
     """
 
     type = 'active'
@@ -18466,7 +18471,7 @@ class Effect5231(BaseEffect):
     modifyActiveArmorResonancePostPercent
 
     Used by:
-    Modules from group: Armor Hardener (148 of 148)
+    Modules from group: Armor Hardener (149 of 149)
     Modules from group: Flex Armor Hardener (4 of 4)
     """
 
@@ -21681,8 +21686,8 @@ class Effect5754(BaseEffect):
     overloadSelfTrackingModuleBonus
 
     Used by:
-    Modules named like: Tracking Computer (19 of 19)
-    Variations of module: Tracking Disruptor I (6 of 6)
+    Modules named like: Tracking Computer (20 of 20)
+    Variations of module: Tracking Disruptor I (7 of 7)
     """
 
     type = 'overheat'
@@ -21700,7 +21705,7 @@ class Effect5757(BaseEffect):
 
     Used by:
     Modules from group: Remote Sensor Booster (8 of 8)
-    Modules from group: Sensor Booster (16 of 16)
+    Modules from group: Sensor Booster (17 of 17)
     Modules from group: Sensor Dampener (6 of 6)
     """
 
@@ -21724,7 +21729,7 @@ class Effect5758(BaseEffect):
     overloadSelfPainterBonus
 
     Used by:
-    Modules from group: Target Painter (9 of 9)
+    Modules from group: Target Painter (10 of 10)
     """
 
     type = 'overheat'
@@ -24263,7 +24268,7 @@ class Effect6135(BaseEffect):
     missileGuidanceComputerBonus4
 
     Used by:
-    Modules from group: Missile Guidance Computer (5 of 5)
+    Modules from group: Missile Guidance Computer (6 of 6)
     """
 
     type = 'active'
@@ -24286,7 +24291,7 @@ class Effect6144(BaseEffect):
     overloadSelfMissileGuidanceBonus5
 
     Used by:
-    Modules from group: Missile Guidance Computer (5 of 5)
+    Modules from group: Missile Guidance Computer (6 of 6)
     """
 
     type = 'overheat'
@@ -26791,7 +26796,7 @@ class Effect6424(BaseEffect):
     shipModuleTrackingDisruptor
 
     Used by:
-    Variations of module: Tracking Disruptor I (6 of 6)
+    Variations of module: Tracking Disruptor I (7 of 7)
     """
 
     type = 'projected', 'active'
@@ -26821,7 +26826,7 @@ class Effect6425(BaseEffect):
     remoteTargetPaintFalloff
 
     Used by:
-    Modules from group: Target Painter (9 of 9)
+    Modules from group: Target Painter (10 of 10)
     """
 
     type = 'projected', 'active'
@@ -26845,7 +26850,7 @@ class Effect6426(BaseEffect):
 
     Used by:
     Modules from group: Stasis Grappler (8 of 8)
-    Modules from group: Stasis Web (21 of 21)
+    Modules from group: Stasis Web (22 of 22)
     Starbases from group: Stasis Webification Battery (3 of 3)
     """
 
@@ -31084,7 +31089,7 @@ class Effect6730(BaseEffect):
     moduleBonusMicrowarpdrive
 
     Used by:
-    Modules from group: Propulsion Module (73 of 147)
+    Modules from group: Propulsion Module (73 of 150)
     """
 
     runTime = 'late'
@@ -31108,7 +31113,7 @@ class Effect6731(BaseEffect):
     moduleBonusAfterburner
 
     Used by:
-    Modules from group: Propulsion Module (74 of 147)
+    Modules from group: Propulsion Module (77 of 150)
     """
 
     runTime = 'late'
@@ -37736,6 +37741,23 @@ class Effect8279(BaseEffect):
             skill='Industrial Command Ships', **kwargs)
 
 
+class Effect8291(BaseEffect):
+    """
+    afterburnerSpeedBoostBonusPassive
+
+    Used by:
+    Implants named like: Wightstorm Cetana Booster (4 of 4)
+    """
+
+    type = 'passive'
+
+    @staticmethod
+    def handler(fit, booster, context, projectionRange, **kwargs):
+        fit.modules.filteredItemBoost(
+            lambda mod: mod.item.requiresSkill('Afterburner'), 'speedFactor',
+            booster.getModifiedItemAttr('speedFBonus'), **kwargs)
+
+
 class Effect8294(BaseEffect):
     """
     industrialCommandBonusDroneOreMiningYield
@@ -44145,7 +44167,7 @@ class Effect12980(BaseEffect):
     rigEnergyWeaponDamageMultiplyPostPercent
 
     Used by:
-    Modules from group: Rig Synchronizer (9 of 27)
+    Modules from group: Rig Synchronizer (9 of 31)
     """
 
     type = 'passive'
@@ -44256,7 +44278,7 @@ class Effect12990(BaseEffect):
     rigSetTrueSanshaBonusModAddSetRigGroup
 
     Used by:
-    Modules named like: True Sansha (74 of 77)
+    Modules named like: True Sansha (81 of 85)
     """
 
     runTime = 'earliest'
@@ -44985,7 +45007,7 @@ class Effect13071(BaseEffect):
     synchronizerRigEnergyWeaponDamageMultiplyPostMulPassive
 
     Used by:
-    Modules from group: Rig Synchronizer (9 of 27)
+    Modules from group: Rig Synchronizer (9 of 31)
     """
 
     runTime = 'late'
