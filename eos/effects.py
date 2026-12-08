@@ -45354,3 +45354,15 @@ class Effect13095(BaseEffect):
         fit.modules.filteredItemIncrease(
             lambda mod: mod.item.group.name in Effect13094.groups, 'cryostormHeatDamageBonus',
             module.getModifiedItemAttr('rigCryostormHeatDamageBonus'), **kwargs)
+
+
+class Effect13098(BaseEffect):
+
+    runTime = 'earliest'
+    type = ('projected', 'passive')
+
+    @staticmethod
+    def handler(fit, source, context, projectionRange, **kwargs):
+        fit.modules.filteredItemIncrease(
+            lambda mod: mod.item.group.name == 'Rig Synchronizer', 'rigCryostormOverloadBonus',
+            source.getModifiedItemAttr('systemCryostormOverloadBonus'), **kwargs)
