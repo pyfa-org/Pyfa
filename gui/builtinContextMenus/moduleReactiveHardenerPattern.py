@@ -3,6 +3,7 @@ from collections import OrderedDict
 # noinspection PyPackageRequirements
 import wx
 
+from eos.utils.reactiveHardener import REACTIVE_HARDENER_GROUPS
 import gui.globalEvents as GE
 import gui.mainFrame
 from gui.builtinContextMenus.shared.patterns import DamagePatternMixin
@@ -12,7 +13,7 @@ from service.fit import Fit
 _t = wx.GetTranslation
 
 
-class ChangeRahPattern(ContextMenuSingle, DamagePatternMixin):
+class ChangeReactiveHardenerPattern(ContextMenuSingle, DamagePatternMixin):
 
     def __init__(self):
         self.mainFrame = gui.mainFrame.MainFrame.getInstance()
@@ -27,7 +28,7 @@ class ChangeRahPattern(ContextMenuSingle, DamagePatternMixin):
         if (mainItem is None or getattr(mainItem, "isEmpty", False)) and srcContext != "fittingShip":
             return False
 
-        if mainItem.item.group.name != 'Armor Resistance Shift Hardener':
+        if mainItem.item.group.name not in REACTIVE_HARDENER_GROUPS:
             return False
 
         self.module = mainItem
@@ -37,7 +38,7 @@ class ChangeRahPattern(ContextMenuSingle, DamagePatternMixin):
         return True
 
     def getText(self, callingWindow, itmContext, mainItem):
-        return _t('RAH Damage Pattern')
+        return _t('Reactive Hardener Damage Pattern')
 
     def _addPattern(self, parentMenu, pattern, name):
         id = ContextMenuSingle.nextID()
@@ -45,7 +46,7 @@ class ChangeRahPattern(ContextMenuSingle, DamagePatternMixin):
         menuItem = wx.MenuItem(parentMenu, id, name, kind=wx.ITEM_CHECK)
         parentMenu.Bind(wx.EVT_MENU, self.handlePatternSwitch, menuItem)
 
-        checked = self.module.rahPatternOverride is pattern
+        checked = self.module.reactiveHardenerPatternOverride is pattern
         return menuItem, checked
 
     def _addCategory(self, parentMenu, name):
@@ -90,8 +91,8 @@ class ChangeRahPattern(ContextMenuSingle, DamagePatternMixin):
             return
         sFit = Fit.getInstance()
         fitID = self.mainFrame.getActiveFit()
-        sFit.setRahPattern(fitID, self.module, pattern)
+        sFit.setReactiveHardenerPattern(fitID, self.module, pattern)
         wx.PostEvent(self.mainFrame, GE.FitChanged(fitIDs=(fitID,)))
 
 
-ChangeRahPattern.register()
+ChangeReactiveHardenerPattern.register()

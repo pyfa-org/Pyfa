@@ -60,7 +60,7 @@ class ModuleInfo:
 
     def __init__(
             self, itemID, baseItemID=None, mutaplasmidID=None, mutations=None, chargeID=None,
-            state=None, spoolType=None, spoolAmount=None, rahPattern=None):
+            state=None, spoolType=None, spoolAmount=None, reactiveHardenerPattern=None):
         self.itemID = itemID
         self.baseItemID = baseItemID
         self.mutaplasmidID = mutaplasmidID
@@ -69,7 +69,7 @@ class ModuleInfo:
         self.state = state
         self.spoolType = spoolType
         self.spoolAmount = spoolAmount
-        self.rahPattern = rahPattern
+        self.reactiveHardenerPattern = reactiveHardenerPattern
 
     @classmethod
     def fromModule(cls, mod, unmutate=False):
@@ -85,7 +85,7 @@ class ModuleInfo:
                 state=mod.state,
                 spoolType=mod.spoolType,
                 spoolAmount=mod.spoolAmount,
-                rahPattern=mod.rahPatternOverride)
+                reactiveHardenerPattern=mod.reactiveHardenerPatternOverride)
         else:
             info = cls(
                 itemID=mod.itemID,
@@ -96,7 +96,7 @@ class ModuleInfo:
                 state=mod.state,
                 spoolType=mod.spoolType,
                 spoolAmount=mod.spoolAmount,
-                rahPattern=mod.rahPatternOverride)
+                reactiveHardenerPattern=mod.reactiveHardenerPatternOverride)
         return info
 
     def toModule(self, fallbackState=None):
@@ -124,7 +124,7 @@ class ModuleInfo:
             mod.spoolType = self.spoolType
             mod.spoolAmount = self.spoolAmount
 
-        mod.rahPatternOverride = self.rahPattern
+        mod.reactiveHardenerPatternOverride = self.reactiveHardenerPattern
 
         if self.state is not None:
             if mod.isValidState(self.state):
@@ -156,12 +156,12 @@ class ModuleInfo:
             self.state == other.state,
             self.spoolType == other.spoolType,
             self.spoolAmount == other.spoolAmount,
-            self.rahPattern == other.rahPattern))
+            self.reactiveHardenerPattern == other.reactiveHardenerPattern))
 
     def __repr__(self):
         return makeReprStr(self, [
             'itemID', 'baseItemID', 'mutaplasmidID', 'mutations',
-            'chargeID', 'state', 'spoolType', 'spoolAmount', 'rahPattern'])
+            'chargeID', 'state', 'spoolType', 'spoolAmount', 'reactiveHardenerPattern'])
 
 
 class DroneInfo:

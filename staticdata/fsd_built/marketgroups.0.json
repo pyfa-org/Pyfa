@@ -25312,13 +25312,13 @@
   }, 
   "1416": {
     "description": {
-      "de": "Panzerungsverstärker, der die Beständigkeit dem zugefügten Schaden anpasst.", 
-      "en-us": "Armor Hardeners that shift resistance based on damaged received.", 
+      "de": "Panzerungshärter, die ihre Resistenz basierend auf erlittenem Schaden verändern.", 
+      "en-us": "Armor Hardeners that shift resistance based on damage received.", 
       "es": "Endurecedores de blindaje que alteran la resistencia en función del daño recibido.", 
-      "fr": "Renforts de blindage qui modifient la résistance selon les dégâts reçus.", 
-      "ja": "受けたダメージの強度に応じて抵抗力をシフトするアーマーハードナー。", 
-      "ko": "받은 피해량에 따라 변화하는 장갑 강화장치입니다.", 
-      "ru": "Система укрепления брони, изменяющая сопротивляемость в зависимости от различных видов ущерба.", 
+      "fr": "Renforcements de blindage qui ajustent la résistance selon les dégâts reçus.", 
+      "ja": "受けたダメージに応じてレジスタンスが変化するアーマー強化。", 
+      "ko": "받은 피해량에 따라 저항력이 변화하는 장갑 강화장치입니다.", 
+      "ru": "Укрепители брони, которые подстраивают сопротивляемость под характер повреждений.", 
       "zh": "根据受到的伤害类型而自行变换抗性的装甲增强器。"
     }, 
     "descriptionID": 277853, 
@@ -51370,5 +51370,41 @@
     }, 
     "nameID": 1056735, 
     "parentGroupID": 3888
+  }, 
+  "3891": {
+    "description": {
+      "de": "Schildhärter, die ihre Resistenz basierend auf erlittenem Schaden verändern.", 
+      "en-us": "Shield Hardeners that shift resistance based on damage received.", 
+      "es": "Endurecedores de escudo que alteran la resistencia en función del daño recibido.", 
+      "fr": "Renforcements de bouclier qui adaptent la résistance aux dégâts reçus.", 
+      "ja": "受けたダメージに応じてレジスタンスを切り替えるシールドハードナー。", 
+      "ko": "받은 피해량에 따라 저항력이 변화하는 실드 강화장치입니다.", 
+      "ru": "Модуляторы щитов, которые подстраивают сопротивляемость под характер повреждений.", 
+      "zh": "根据受到的伤害类型而自行变换抗性的护盾增强系统。"
+    }, 
+    "descriptionID": 1062531, 
+    "hasTypes": 1, 
+    "iconID": 81, 
+    "name": {
+      "de": "Reaktive Schildhärter", 
+      "en-us": "Reactive Shield Hardeners", 
+      "es": "Endurecedores de escudo reactivos", 
+      "fr": "Renforcements de bouclier réactifs", 
+      "ja": "リアクティブシールドハードナー", 
+      "ko": "반응성 실드 강화장치", 
+      "ru": "Реактивные модуляторы щитов", 
+      "zh": "反应式护盾增强系统"
+    }, 
+    "nameID": 1062532, 
+    "parentGroupID": 553
+  }, 
+  "3892": {
+    "hasTypes": 1, 
+    "iconID": 20967, 
+    "name": {
+      "en-us": "Gallente"
+    }, 
+    "nameID": 1066100, 
+    "parentGroupID": 3871
   }
 }

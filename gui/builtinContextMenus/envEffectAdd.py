@@ -127,6 +127,7 @@ class AddEnvironmentEffect(ContextMenuUnconditional):
         data.groups[_t('Triglavian Invasion')] = self.getInvasionBeacons()
         data.groups[_t('FW/Insurgency')] = self.getFwEffects()
         data.groups[_t('IHub Upgrades')] = self.getIHubEffects()
+        data.groups[_t('Event')] = self.getEventEffects()
         return data
 
     def getEffectBeacons(self, *groups, extra_garbage=()):
@@ -267,6 +268,14 @@ class AddEnvironmentEffect(ContextMenuUnconditional):
         # Gamma
         item = Market.getInstance().getItem(87815)
         data.items.append(Entry(item.ID, item.name, _t('Gamma')))
+        return data
+
+    def getEventEffects(self):
+        data = Group()
+        # Volatile Ice Storm, weak and strong
+        for typeID in (56997, 56967):
+            item = Market.getInstance().getItem(typeID)
+            data.items.append(Entry(item.ID, item.name, item.name))
         return data
 
 AddEnvironmentEffect.register()

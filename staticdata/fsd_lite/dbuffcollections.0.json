@@ -9631,5 +9631,94 @@
     ], 
     "operationName": "PostPercent", 
     "showOutputValueInUI": "ShowNormal"
+  }, 
+  "2718": {
+    "aggregateMode": "Maximum", 
+    "developerDescription": "Volatile Ice Storm - Perseverance - Warp Speed Bonus", 
+    "displayName": {
+      "de": "Warpgeschwindigkeitsbonus", 
+      "en-us": "Warp Speed Bonus", 
+      "es": "Bonificación de velocidad de warp", 
+      "fr": "Bonus de vitesse de warp", 
+      "ja": "ワープ速度ボーナス", 
+      "ko": "워프 속도 증가", 
+      "ru": "Повышение скорости варп-прыжка", 
+      "zh": "跃迁速度加成"
+    }, 
+    "displayNameID": 1062666, 
+    "itemModifiers": [
+      {
+        "dogmaAttributeID": 600
+      }
+    ], 
+    "locationGroupModifiers": [], 
+    "locationModifiers": [], 
+    "locationRequiredSkillModifiers": [], 
+    "operationName": "PostPercent", 
+    "showOutputValueInUI": "ShowNormal"
+  }, 
+  "2719": {
+    "aggregateMode": "Maximum", 
+    "developerDescription": "Volatile Ice Storm - Perseverance - Overload Bonus", 
+    "displayName": {
+      "de": "Erhöhung des Überlastungsbonus", 
+      "en-us": "Overload Bonus Increase", 
+      "es": "Aumento de bonificación de sobrecarga", 
+      "fr": "Augmentation du bonus de surcharge", 
+      "ja": "オーバーロードボーナス増加", 
+      "ko": "과부하 효과 증가", 
+      "ru": "Усиление бонуса к перегрузке модулей", 
+      "zh": "超载加成提升"
+    }, 
+    "displayNameID": 1062667, 
+    "itemModifiers": [], 
+    "locationGroupModifiers": [], 
+    "locationModifiers": [
+      {
+        "dogmaAttributeID": 1181
+      }, 
+      {
+        "dogmaAttributeID": 1205
+      }, 
+      {
+        "dogmaAttributeID": 1206
+      }, 
+      {
+        "dogmaAttributeID": 1208
+      }, 
+      {
+        "dogmaAttributeID": 1210
+      }, 
+      {
+        "dogmaAttributeID": 1222
+      }, 
+      {
+        "dogmaAttributeID": 1223
+      }, 
+      {
+        "dogmaAttributeID": 1225
+      }, 
+      {
+        "dogmaAttributeID": 1226
+      }, 
+      {
+        "dogmaAttributeID": 1230
+      }, 
+      {
+        "dogmaAttributeID": 1231
+      }, 
+      {
+        "dogmaAttributeID": 1935
+      }, 
+      {
+        "dogmaAttributeID": 1936
+      }, 
+      {
+        "dogmaAttributeID": 1937
+      }
+    ], 
+    "locationRequiredSkillModifiers": [], 
+    "operationName": "PostPercent", 
+    "showOutputValueInUI": "ShowNormal"
   }
 }
