@@ -1397,11 +1397,10 @@ class Effect485(BaseEffect):
     Implants named like: Halcyon G Booster (5 of 5)
     Implants named like: Halcyon R Booster (5 of 5)
     Implants named like: Inherent Implants 'Squire' Capacitor Systems Operation EO (6 of 6)
-    Implants named like: Wightstorm Rapture Booster (4 of 4)
+    Implants named like: Rapture Booster (5 of 5)
     Implants named like: grade Rapture (15 of 18)
     Modules named like: Capacitor Control Circuit (8 of 8)
     Implant: AIR Overclocker Booster III
-    Implant: AIR Rapture Booster II
     Implant: Basic Capsuleer Engineering Augmentation Chip
     Implant: Genolution Core Augmentation CA-2
     Implant: Quafe Zero Green Apple
@@ -45107,3 +45106,251 @@ class Effect13076(BaseEffect):
         fit.modules.filteredChargeBoost(
             lambda mod: mod.charge.requiresSkill('Light Missiles') or mod.charge.requiresSkill('Rockets'),
             'thermalDamage', src.getModifiedItemAttr('shipBonusCF'), skill='Caldari Frigate', **kwargs)
+
+
+class Effect13082(BaseEffect):
+    """
+    cryostormSetModuleModAddSetRigGroup
+
+    Used by:
+    Modules named like: Cryonic (16 of 20)
+    """
+
+    runTime = 'earliest'
+    type = 'offline'
+
+    @staticmethod
+    def handler(fit, module, context, projectionRange, **kwargs):
+        fit.modules.filteredItemIncrease(
+            lambda mod: mod.item.group.name == 'Rig Synchronizer', 'rigSetCryostormBonus',
+            module.getModifiedItemAttr('cryostormSetModule'), **kwargs)
+
+
+class Effect13083(BaseEffect):
+    """
+    cryostormOverloadHardeningBonusPostPercent
+
+    Used by:
+    Modules named like: Cryonic Thermal Hardener (2 of 2)
+    """
+
+    runTime = 'early'
+    type = 'passive'
+
+    @staticmethod
+    def handler(fit, module, context, projectionRange, **kwargs):
+        module.boostItemAttr('overloadHardeningBonus', module.getModifiedItemAttr('cryostormOverloadBonus'), **kwargs)
+        module.boostItemAttr('heatDamage', module.getModifiedItemAttr('cryostormHeatDamageBonus'), **kwargs)
+
+
+class Effect13084(BaseEffect):
+    """
+    cryostormOverloadPainterBonusPostPercent
+
+    Used by:
+    Module: Cryonic Target Painter
+    """
+
+    runTime = 'early'
+    type = 'passive'
+
+    @staticmethod
+    def handler(fit, module, context, projectionRange, **kwargs):
+        module.boostItemAttr('overloadPainterStrengthBonus', module.getModifiedItemAttr('cryostormOverloadBonus'), **kwargs)
+        module.boostItemAttr('heatDamage', module.getModifiedItemAttr('cryostormHeatDamageBonus'), **kwargs)
+
+
+class Effect13085(BaseEffect):
+    """
+    cryostormOverloadTrackingModuleBonusPostPercent
+
+    Used by:
+    Module: Cryonic Missile Guidance Computer
+    Module: Cryonic Tracking Computer
+    """
+
+    runTime = 'early'
+    type = 'passive'
+
+    @staticmethod
+    def handler(fit, module, context, projectionRange, **kwargs):
+        module.boostItemAttr('overloadTrackingModuleStrengthBonus', module.getModifiedItemAttr('cryostormOverloadBonus'), **kwargs)
+        module.boostItemAttr('heatDamage', module.getModifiedItemAttr('cryostormHeatDamageBonus'), **kwargs)
+
+
+class Effect13086(BaseEffect):
+    """
+    cryostormOverloadSensorModuleBonusPostPercent
+
+    Used by:
+    Module: Cryonic Sensor Booster
+    """
+
+    runTime = 'early'
+    type = 'passive'
+
+    @staticmethod
+    def handler(fit, module, context, projectionRange, **kwargs):
+        module.boostItemAttr('overloadSensorModuleStrengthBonus', module.getModifiedItemAttr('cryostormOverloadBonus'), **kwargs)
+        module.boostItemAttr('heatDamage', module.getModifiedItemAttr('cryostormHeatDamageBonus'), **kwargs)
+
+
+class Effect13087(BaseEffect):
+    """
+    cryostormOverloadRangeBonusPostPercent
+
+    Used by:
+    Module: Cryonic Stasis Webifier
+    """
+
+    runTime = 'early'
+    type = 'passive'
+
+    @staticmethod
+    def handler(fit, module, context, projectionRange, **kwargs):
+        module.boostItemAttr('overloadRangeBonus', module.getModifiedItemAttr('cryostormOverloadBonus'), **kwargs)
+        module.boostItemAttr('heatDamage', module.getModifiedItemAttr('cryostormHeatDamageBonus'), **kwargs)
+
+
+class Effect13088(BaseEffect):
+    """
+    cryostormOverloadSpeedFactorBonusPostPercent
+
+    Used by:
+    Modules named like: Cryonic Afterburner (2 of 2)
+    """
+
+    runTime = 'early'
+    type = 'passive'
+
+    @staticmethod
+    def handler(fit, module, context, projectionRange, **kwargs):
+        module.boostItemAttr('overloadSpeedFactorBonus', module.getModifiedItemAttr('cryostormOverloadBonus'), **kwargs)
+        module.boostItemAttr('heatDamage', module.getModifiedItemAttr('cryostormHeatDamageBonus'), **kwargs)
+
+
+class Effect13089(BaseEffect):
+    """
+    cryostormOverloadArmorRepairBonusPostPercent
+
+    Used by:
+    Modules named like: Cryonic Armor Repairer (2 of 2)
+    """
+
+    runTime = 'early'
+    type = 'passive'
+
+    @staticmethod
+    def handler(fit, module, context, projectionRange, **kwargs):
+        for attr in ('overloadSelfDurationBonus', 'overloadArmorDamageAmount'):
+            module.boostItemAttr(attr, module.getModifiedItemAttr('cryostormOverloadBonus'), **kwargs)
+        module.boostItemAttr('heatDamage', module.getModifiedItemAttr('cryostormHeatDamageBonus'), **kwargs)
+
+
+class Effect13090(BaseEffect):
+    """
+    cryostormOverloadShieldBoostBonusPostPercent
+
+    Used by:
+    Modules named like: Cryonic Shield Booster (3 of 3)
+    """
+
+    runTime = 'early'
+    type = 'passive'
+
+    @staticmethod
+    def handler(fit, module, context, projectionRange, **kwargs):
+        for attr in ('overloadSelfDurationBonus', 'overloadShieldBonus'):
+            module.boostItemAttr(attr, module.getModifiedItemAttr('cryostormOverloadBonus'), **kwargs)
+        module.boostItemAttr('heatDamage', module.getModifiedItemAttr('cryostormHeatDamageBonus'), **kwargs)
+
+
+class Effect13091(BaseEffect):
+    """
+    cryostormOverloadDurationBonusPostPercent
+
+    Used by:
+    Modules named like: Cryonic Capacitor Booster (2 of 2)
+    """
+
+    runTime = 'early'
+    type = 'passive'
+
+    @staticmethod
+    def handler(fit, module, context, projectionRange, **kwargs):
+        module.boostItemAttr('overloadSelfDurationBonus', module.getModifiedItemAttr('cryostormOverloadBonus'), **kwargs)
+        module.boostItemAttr('heatDamage', module.getModifiedItemAttr('cryostormHeatDamageBonus'), **kwargs)
+
+
+class Effect13092(BaseEffect):
+    """
+    rigCryostormPerModuleBonusPostMulSetCount
+
+    Used by:
+    Modules named like: Cryonic Synchronizer (4 of 4)
+    """
+
+    runTime = 'early'
+    type = 'passive'
+
+    @staticmethod
+    def handler(fit, module, context, projectionRange, **kwargs):
+        module.multiplyItemAttr(
+            'rigCryostormOverloadBonusPerModule', module.getModifiedItemAttr('rigSetCryostormBonus'), **kwargs)
+
+
+class Effect13093(BaseEffect):
+    """
+    rigCryostormOverloadBonusModAddPerModule
+
+    Used by:
+    Modules named like: Cryonic Synchronizer (4 of 4)
+    """
+
+    runTime = 'early'
+    type = 'passive'
+
+    @staticmethod
+    def handler(fit, module, context, projectionRange, **kwargs):
+        module.increaseItemAttr(
+            'rigCryostormOverloadBonus', module.getModifiedItemAttr('rigCryostormOverloadBonusPerModule'), **kwargs)
+
+
+class Effect13094(BaseEffect):
+    """
+    rigCryostormOverloadBonusModAddModuleGroups
+
+    Used by:
+    Modules named like: Cryonic Synchronizer (4 of 4)
+    """
+
+    runTime = 'early'
+    type = 'passive'
+    groups = (
+        'Shield Booster', 'Propulsion Module', 'Armor Repair Unit', 'Stasis Web', 'Capacitor Booster',
+        'Shield Hardener', 'Sensor Booster', 'Tracking Computer', 'Armor Hardener', 'Target Painter',
+        'Missile Guidance Computer')
+
+    @classmethod
+    def handler(cls, fit, module, context, projectionRange, **kwargs):
+        fit.modules.filteredItemIncrease(
+            lambda mod: mod.item.group.name in cls.groups, 'cryostormOverloadBonus',
+            module.getModifiedItemAttr('rigCryostormOverloadBonus'), **kwargs)
+
+
+class Effect13095(BaseEffect):
+    """
+    rigCryostormHeatDamageBonusModAddModuleGroups
+
+    Used by:
+    Modules named like: Kattar's Modified Cryonic Synchronizer (2 of 2)
+    """
+
+    runTime = 'early'
+    type = 'passive'
+
+    @staticmethod
+    def handler(fit, module, context, projectionRange, **kwargs):
+        fit.modules.filteredItemIncrease(
+            lambda mod: mod.item.group.name in Effect13094.groups, 'cryostormHeatDamageBonus',
+            module.getModifiedItemAttr('rigCryostormHeatDamageBonus'), **kwargs)
