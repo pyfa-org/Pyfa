@@ -29,6 +29,7 @@ from gui.bitmap_loader import BitmapLoader
 from gui.utils.numberFormatter import formatAmount
 from gui.utils.listFormatter import formatList
 from eos.utils.float import floatUnerr
+from eos.utils.reactiveHardener import REACTIVE_HARDENER_GROUPS
 from eos.utils.spoolSupport import SpoolType, SpoolOptions
 import eos.config
 
@@ -786,24 +787,14 @@ class Miscellanea(ViewColumn):
             )
 
             return text, tooltip
-        elif itemGroup == "Armor Resistance Shift Hardener":
-            itemArmorResistanceShiftHardenerEM = (1 - stuff.getModifiedItemAttr("armorEmDamageResonance")) * 100
-            itemArmorResistanceShiftHardenerTherm = (1 - stuff.getModifiedItemAttr("armorThermalDamageResonance")) * 100
-            itemArmorResistanceShiftHardenerKin = (1 - stuff.getModifiedItemAttr("armorKineticDamageResonance")) * 100
-            itemArmorResistanceShiftHardenerExp = (1 - stuff.getModifiedItemAttr("armorExplosiveDamageResonance")) * 100
-
-            text = "{0}% | {1}% | {2}% | {3}%".format(
-                formatAmount(itemArmorResistanceShiftHardenerEM, 3, 0, 3),
-                formatAmount(itemArmorResistanceShiftHardenerTherm, 3, 0, 3),
-                formatAmount(itemArmorResistanceShiftHardenerKin, 3, 0, 3),
-                formatAmount(itemArmorResistanceShiftHardenerExp, 3, 0, 3),
-            )
+        elif itemGroup in REACTIVE_HARDENER_GROUPS:
+            layer = REACTIVE_HARDENER_GROUPS[itemGroup]
+            resists = [
+                (1 - stuff.getModifiedItemAttr("{}{}DamageResonance".format(layer, damageType))) * 100
+                for damageType in ("Em", "Thermal", "Kinetic", "Explosive")]
+            text = "{0}% | {1}% | {2}% | {3}%".format(*(formatAmount(r, 3, 0, 3) for r in resists))
             tooltip = "Resistances shifted to damage profile:\n{0}% EM | {1}% Therm | {2}% Kin | {3}% Exp".format(
-                formatAmount(itemArmorResistanceShiftHardenerEM, 3, 0, 3),
-                formatAmount(itemArmorResistanceShiftHardenerTherm, 3, 0, 3),
-                formatAmount(itemArmorResistanceShiftHardenerKin, 3, 0, 3),
-                formatAmount(itemArmorResistanceShiftHardenerExp, 3, 0, 3),
-            )
+                *(formatAmount(r, 3, 0, 3) for r in resists))
             return text, tooltip
         elif itemGroup in ("Cargo Scanner", "Ship Scanner"):
             duration = stuff.getModifiedItemAttr("duration")

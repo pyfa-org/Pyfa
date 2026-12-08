@@ -20067,11 +20067,12 @@
         "modifiedAttributeID": 654, 
         "modifyingAttributeID": 1149, 
         "operation": 6, 
-        "skillTypeID": 3452
+        "skillTypeID": 3319
       }
     ], 
     "propulsionChance": 0, 
     "published": 0, 
+    "rangeAttributeID": 54, 
     "rangeChance": 0
   }, 
   "2792": {
@@ -105863,6 +105864,593 @@
     "propulsionChance": 0, 
     "published": 0, 
     "rangeAttributeID": 54, 
+    "rangeChance": 0
+  }, 
+  "13082": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13082, 
+    "effectName": "cryostormSetModuleModAddSetRigGroup", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 5140, 
+        "modifiedAttributeID": 6540, 
+        "modifyingAttributeID": 6539, 
+        "operation": 2
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13083": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13083, 
+    "effectName": "cryostormOverloadHardeningBonusPostPercent", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1208, 
+        "modifyingAttributeID": 6544, 
+        "operation": 6
+      }, 
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1211, 
+        "modifyingAttributeID": 6546, 
+        "operation": 6
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13084": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13084, 
+    "effectName": "cryostormOverloadPainterBonusPostPercent", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1937, 
+        "modifyingAttributeID": 6544, 
+        "operation": 6
+      }, 
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1211, 
+        "modifyingAttributeID": 6546, 
+        "operation": 6
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13085": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13085, 
+    "effectName": "cryostormOverloadTrackingModuleBonusPostPercent", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1935, 
+        "modifyingAttributeID": 6544, 
+        "operation": 6
+      }, 
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1211, 
+        "modifyingAttributeID": 6546, 
+        "operation": 6
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13086": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13086, 
+    "effectName": "cryostormOverloadSensorModuleBonusPostPercent", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1936, 
+        "modifyingAttributeID": 6544, 
+        "operation": 6
+      }, 
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1211, 
+        "modifyingAttributeID": 6546, 
+        "operation": 6
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13087": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13087, 
+    "effectName": "cryostormOverloadRangeBonusPostPercent", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1222, 
+        "modifyingAttributeID": 6544, 
+        "operation": 6
+      }, 
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1211, 
+        "modifyingAttributeID": 6546, 
+        "operation": 6
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13088": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13088, 
+    "effectName": "cryostormOverloadSpeedFactorBonusPostPercent", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1223, 
+        "modifyingAttributeID": 6544, 
+        "operation": 6
+      }, 
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1211, 
+        "modifyingAttributeID": 6546, 
+        "operation": 6
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13089": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13089, 
+    "effectName": "cryostormOverloadArmorRepairBonusPostPercent", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1206, 
+        "modifyingAttributeID": 6544, 
+        "operation": 6
+      }, 
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1230, 
+        "modifyingAttributeID": 6544, 
+        "operation": 6
+      }, 
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1211, 
+        "modifyingAttributeID": 6546, 
+        "operation": 6
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13090": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13090, 
+    "effectName": "cryostormOverloadShieldBoostBonusPostPercent", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1206, 
+        "modifyingAttributeID": 6544, 
+        "operation": 6
+      }, 
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1231, 
+        "modifyingAttributeID": 6544, 
+        "operation": 6
+      }, 
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1211, 
+        "modifyingAttributeID": 6546, 
+        "operation": 6
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13091": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13091, 
+    "effectName": "cryostormOverloadDurationBonusPostPercent", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1206, 
+        "modifyingAttributeID": 6544, 
+        "operation": 6
+      }, 
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 1211, 
+        "modifyingAttributeID": 6546, 
+        "operation": 6
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13092": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13092, 
+    "effectName": "rigCryostormPerModuleBonusPostMulSetCount", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 6542, 
+        "modifyingAttributeID": 6540, 
+        "operation": 4
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13093": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13093, 
+    "effectName": "rigCryostormOverloadBonusModAddPerModule", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "itemID", 
+        "func": "ItemModifier", 
+        "modifiedAttributeID": 6543, 
+        "modifyingAttributeID": 6542, 
+        "operation": 2
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13094": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13094, 
+    "effectName": "rigCryostormOverloadBonusModAddModuleGroups", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 40, 
+        "modifiedAttributeID": 6544, 
+        "modifyingAttributeID": 6543, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 46, 
+        "modifiedAttributeID": 6544, 
+        "modifyingAttributeID": 6543, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 62, 
+        "modifiedAttributeID": 6544, 
+        "modifyingAttributeID": 6543, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 65, 
+        "modifiedAttributeID": 6544, 
+        "modifyingAttributeID": 6543, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 76, 
+        "modifiedAttributeID": 6544, 
+        "modifyingAttributeID": 6543, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 77, 
+        "modifiedAttributeID": 6544, 
+        "modifyingAttributeID": 6543, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 212, 
+        "modifiedAttributeID": 6544, 
+        "modifyingAttributeID": 6543, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 213, 
+        "modifiedAttributeID": 6544, 
+        "modifyingAttributeID": 6543, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 328, 
+        "modifiedAttributeID": 6544, 
+        "modifyingAttributeID": 6543, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 379, 
+        "modifiedAttributeID": 6544, 
+        "modifyingAttributeID": 6543, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 1396, 
+        "modifiedAttributeID": 6544, 
+        "modifyingAttributeID": 6543, 
+        "operation": 2
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13095": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 0, 
+    "effectID": 13095, 
+    "effectName": "rigCryostormHeatDamageBonusModAddModuleGroups", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 40, 
+        "modifiedAttributeID": 6546, 
+        "modifyingAttributeID": 6545, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 46, 
+        "modifiedAttributeID": 6546, 
+        "modifyingAttributeID": 6545, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 62, 
+        "modifiedAttributeID": 6546, 
+        "modifyingAttributeID": 6545, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 65, 
+        "modifiedAttributeID": 6546, 
+        "modifyingAttributeID": 6545, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 76, 
+        "modifiedAttributeID": 6546, 
+        "modifyingAttributeID": 6545, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 77, 
+        "modifiedAttributeID": 6546, 
+        "modifyingAttributeID": 6545, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 212, 
+        "modifiedAttributeID": 6546, 
+        "modifyingAttributeID": 6545, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 213, 
+        "modifiedAttributeID": 6546, 
+        "modifyingAttributeID": 6545, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 328, 
+        "modifiedAttributeID": 6546, 
+        "modifyingAttributeID": 6545, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 379, 
+        "modifiedAttributeID": 6546, 
+        "modifyingAttributeID": 6545, 
+        "operation": 2
+      }, 
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 1396, 
+        "modifiedAttributeID": 6546, 
+        "modifyingAttributeID": 6545, 
+        "operation": 2
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
+    "rangeChance": 0
+  }, 
+  "13096": {
+    "disallowAutoRepeat": 0, 
+    "dischargeAttributeID": 6, 
+    "durationAttributeID": 73, 
+    "effectCategory": 1, 
+    "effectID": 13096, 
+    "effectName": "adaptiveShieldHardener", 
+    "electronicChance": 0, 
+    "guid": "effects.ModifyShieldResonance", 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 1, 
+    "propulsionChance": 0, 
+    "published": 1, 
+    "rangeChance": 0
+  }, 
+  "13098": {
+    "disallowAutoRepeat": 0, 
+    "effectCategory": 7, 
+    "effectID": 13098, 
+    "effectName": "systemCryostormOverloadBonus", 
+    "electronicChance": 0, 
+    "isAssistance": 0, 
+    "isOffensive": 0, 
+    "isWarpSafe": 0, 
+    "modifierInfo": [
+      {
+        "domain": "shipID", 
+        "func": "LocationGroupModifier", 
+        "groupID": 5140, 
+        "modifiedAttributeID": 6543, 
+        "modifyingAttributeID": 6548, 
+        "operation": 2
+      }
+    ], 
+    "propulsionChance": 0, 
+    "published": 0, 
     "rangeChance": 0
   }
 }

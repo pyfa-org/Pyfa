@@ -33054,6 +33054,26 @@
     "published": 1, 
     "useBasePrice": 0
   }, 
+  "5272": {
+    "anchorable": 0, 
+    "anchored": 0, 
+    "categoryID": 7, 
+    "fittableNonSingleton": 0, 
+    "groupID": 5272, 
+    "groupName": {
+      "de": "Reaktiver Schildhärter", 
+      "en-us": "Reactive Shield Hardener", 
+      "es": "Endurecedor de escudo reactivo", 
+      "fr": "Renforcement de bouclier réactif", 
+      "ja": "リアクティブシールドハードナー", 
+      "ko": "반응성 실드 강화장치", 
+      "ru": "Реактивный модулятор щитов", 
+      "zh": "反应式护盾增强器"
+    }, 
+    "groupNameID": 1062530, 
+    "published": 1, 
+    "useBasePrice": 0
+  }, 
   "350858": {
     "anchorable": 0, 
     "anchored": 0, 

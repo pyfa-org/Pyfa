@@ -34977,16 +34977,8 @@
         "role": {
           "bonuses": [
             {
-              "number": "100%", 
-              "text": "Bonus auf die HP der Schilderweiterung"
-            }, 
-            {
-              "number": "50%", 
-              "text": "Bonus auf die HP der Panzerplatte"
-            }, 
-            {
-              "number": "5%", 
-              "text": "zusätzlicher Bonus auf HP der Verstärkten Schottwand"
+              "number": "25%", 
+              "text": "Bonus auf die Maximalgeschwindigkeit von Drohnen"
             }
           ], 
           "header": "Funktionsbonus:"
@@ -34995,15 +34987,19 @@
           {
             "bonuses": [
               {
-                "number": "5%", 
-                "text": "Bonus auf den Schaden von großen Hybridgeschütztürmen"
+                "number": "10%", 
+                "text": "Bonus auf die HP und den Schaden von Drohnen"
               }, 
               {
-                "number": "7.5%", 
-                "text": "Bonus auf die Nachführungsgeschwindigkeit von großen Hybridgeschütztürmen"
+                "number": "20%", 
+                "text": "Bonus auf die optimale Reichweite von Nosferatu- und Energieneutralisierer-Modulen"
+              }, 
+              {
+                "number": "10%", 
+                "text": "Bonus auf die Präzisionsabfallreichweite von Nosferatu- und Energieneutralisierer-Modulen"
               }
             ], 
-            "header": "Gallente Battleship Boni (je Skillstufe):"
+            "header": "Amarr Destroyer Boni (je Skillstufe):"
           }
         ]
       }, 
@@ -35011,16 +35007,8 @@
         "role": {
           "bonuses": [
             {
-              "number": "100%", 
-              "text": "bonus to Shield Extender hitpoints"
-            }, 
-            {
-              "number": "50%", 
-              "text": "bonus to Armor Plate hitpoints"
-            }, 
-            {
-              "number": "5%", 
-              "text": "additional bonus to Reinforced Bulkhead hitpoints"
+              "number": "25%", 
+              "text": "bonus to Drone max velocity"
             }
           ], 
           "header": "Role Bonus:"
@@ -35029,15 +35017,19 @@
           {
             "bonuses": [
               {
-                "number": "5%", 
-                "text": "bonus to Large Hybrid Turret damage"
+                "number": "10%", 
+                "text": "bonus to Drone hitpoints and damage"
               }, 
               {
-                "number": "7.5%", 
-                "text": "bonus to Large Hybrid Turret tracking speed"
+                "number": "20%", 
+                "text": "bonus to Energy Nosferatu and Energy Neutralizer optimal range"
+              }, 
+              {
+                "number": "10%", 
+                "text": "bonus to Energy Nosferatu and Energy Neutralizer falloff range"
               }
             ], 
-            "header": "Gallente Battleship bonuses (per skill level):"
+            "header": "Amarr Destroyer bonuses (per skill level):"
           }
         ]
       }, 
@@ -35045,16 +35037,8 @@
         "role": {
           "bonuses": [
             {
-              "number": "100%", 
-              "text": "de bonificación a los puntos de vida del extensor de escudo."
-            }, 
-            {
-              "number": "50%", 
-              "text": "de bonificación a los puntos de vida de las placas de blindaje."
-            }, 
-            {
-              "number": "5%", 
-              "text": "de bonificación adicional a los puntos de vida del mamparo reforzado."
+              "number": "25%", 
+              "text": "de bonificación a la velocidad máxima de los drones."
             }
           ], 
           "header": "Bonificación por función:"
@@ -35063,15 +35047,19 @@
           {
             "bonuses": [
               {
-                "number": "5%", 
-                "text": "de bonificación al daño de la torreta híbrida grande."
+                "number": "10%", 
+                "text": "de bonificación a los puntos de vida y el daño de los drones."
               }, 
               {
-                "number": "7.5%", 
-                "text": "de bonificación a la velocidad de rastreo de la torreta híbrida grande."
+                "number": "20%", 
+                "text": "de bonificación al alcance óptimo del nosferatu de energía y el neutralizador energético."
+              }, 
+              {
+                "number": "10%", 
+                "text": "de bonificación al alcance efectivo del nosferatu de energía y el neutralizador energético."
               }
             ], 
-            "header": "Bonificaciones de Acorazado gallente (por nivel de habilidad):"
+            "header": "Bonificaciones de Destructor amarriano (por nivel de habilidad):"
           }
         ]
       }, 
@@ -35079,16 +35067,8 @@
         "role": {
           "bonuses": [
             {
-              "number": "100%", 
-              "text": "de bonus aux points de vie de l'extenseur de bouclier"
-            }, 
-            {
-              "number": "50%", 
-              "text": "de bonus aux points de vie du revêtement de blindage"
-            }, 
-            {
-              "number": "5%", 
-              "text": "de bonus supplémentaire aux points de vie de la cloison renforcée"
+              "number": "25%", 
+              "text": "de bonus à la vitesse maximale des drones"
             }
           ], 
           "header": "Bonus de rôle :"
@@ -35097,15 +35077,19 @@
           {
             "bonuses": [
               {
-                "number": "5%", 
-                "text": "de bonus aux dégâts des grandes tourelles hybrides"
+                "number": "10%", 
+                "text": "de bonus aux dégâts et aux PV des drones"
               }, 
               {
-                "number": "7.5%", 
-                "text": "de bonus à la vitesse de poursuite des grandes tourelles hybrides"
+                "number": "20%", 
+                "text": "de bonus à la portée optimale du nosferatu à énergie et du neutraliseur d'énergie"
+              }, 
+              {
+                "number": "10%", 
+                "text": "de bonus à la perte du nosferatu à énergie et du neutraliseur d'énergie"
               }
             ], 
-            "header": " Bonus (par niveau de compétence) Cuirassé gallente :"
+            "header": " Bonus (par niveau de compétence) Destroyer amarr :"
           }
         ]
       }, 
@@ -35113,16 +35097,8 @@
         "role": {
           "bonuses": [
             {
-              "number": "100%", 
-              "text": "bonus to Shield Extender hitpoints"
-            }, 
-            {
-              "number": "50%", 
-              "text": "bonus to Armor Plate hitpoints"
-            }, 
-            {
-              "number": "5%", 
-              "text": "additional bonus to Reinforced Bulkhead hitpoints"
+              "number": "25%", 
+              "text": "bonus to Drone max velocity"
             }
           ], 
           "header": "Role Bonus:"
@@ -35131,15 +35107,19 @@
           {
             "bonuses": [
               {
-                "number": "5%", 
-                "text": "bonus to Large Hybrid Turret damage"
+                "number": "10%", 
+                "text": "bonus to Drone hitpoints and damage"
               }, 
               {
-                "number": "7.5%", 
-                "text": "bonus to Large Hybrid Turret tracking speed"
+                "number": "20%", 
+                "text": "bonus to Energy Nosferatu and Energy Neutralizer optimal range"
+              }, 
+              {
+                "number": "10%", 
+                "text": "bonus to Energy Nosferatu and Energy Neutralizer falloff range"
               }
             ], 
-            "header": "Gallente Battleship bonuses (per skill level):"
+            "header": "Amarr Destroyer bonuses (per skill level):"
           }
         ]
       }, 
@@ -35147,16 +35127,8 @@
         "role": {
           "bonuses": [
             {
-              "number": "100%", 
-              "text": "シールドエクステンダーHPが増加"
-            }, 
-            {
-              "number": "50%", 
-              "text": "アーマープレートHPが増加"
-            }, 
-            {
-              "number": "5%", 
-              "text": "強化隔壁HPがさらに増加"
+              "number": "25%", 
+              "text": "ドローンの最高速度が上昇"
             }
           ], 
           "header": "性能ボーナス："
@@ -35165,15 +35137,19 @@
           {
             "bonuses": [
               {
-                "number": "5%", 
-                "text": "大型ハイブリッドタレットのダメージが増加"
+                "number": "10%", 
+                "text": "ドローンのヒットポイントとダメージが増加"
               }, 
               {
-                "number": "7.5%", 
-                "text": "大型ハイブリッドタレットの追跡速度が上昇"
+                "number": "20%", 
+                "text": "エネルギーノスフェラトゥおよびエネルギーニュートライザーの最適射程距離が拡大"
+              }, 
+              {
+                "number": "10%", 
+                "text": "エネルギーノスフェラトゥおよびエネルギーニュートライザーの精度低下範囲が改善"
               }
             ], 
-            "header": "ガレンテ戦艦ボーナス(スキルレベルごとに):"
+            "header": "アマー駆逐艦ボーナス(スキルレベルごとに):"
           }
         ]
       }, 
@@ -35181,16 +35157,8 @@
         "role": {
           "bonuses": [
             {
-              "number": "100%", 
-              "text": "실드 확장장치 실드량 증가"
-            }, 
-            {
-              "number": "50%", 
-              "text": "장갑 플레이트 내구도 증가"
-            }, 
-            {
-              "number": "5%", 
-              "text": "강화 격벽 내구도 증가"
+              "number": "25%", 
+              "text": "드론 최대속도 증가"
             }
           ], 
           "header": "역할 보너스:"
@@ -35199,15 +35167,19 @@
           {
             "bonuses": [
               {
-                "number": "5%", 
-                "text": "대형 하이브리드 터렛 피해량 증가"
+                "number": "10%", 
+                "text": "드론 내구도 및 피해량 증가"
               }, 
               {
-                "number": "7.5%", 
-                "text": "대형 하이브리드 터렛 트래킹 속도 증가"
+                "number": "20%", 
+                "text": "에너지 노스페라투 및 에너지 뉴트럴라이저 최적사거리 증가"
+              }, 
+              {
+                "number": "10%", 
+                "text": "에너지 노스페라투 및 에너지 뉴트럴라이저 유효사거리 증가"
               }
             ], 
-            "header": "갈란테 배틀쉽 보너스 (스킬 레벨당):"
+            "header": "아마르 디스트로이어 보너스 (스킬 레벨당):"
           }
         ]
       }, 
@@ -35215,16 +35187,8 @@
         "role": {
           "bonuses": [
             {
-              "number": "на 100%", 
-              "text": "бонус к прочности расширителя щитов"
-            }, 
-            {
-              "number": "на 50%", 
-              "text": "бонус к прочности бронеплиты"
-            }, 
-            {
-              "number": "на 5%", 
-              "text": "дополнительный бонус к прочности укреплённой переборки"
+              "number": "на 25%", 
+              "text": "повышается скорость полного хода дронов"
             }
           ], 
           "header": "Профильные особенности проекта:"
@@ -35233,15 +35197,19 @@
           {
             "bonuses": [
               {
-                "number": "на 5%", 
-                "text": "увеличивается урон боеприпасов больших гибридных орудий"
+                "number": "на 10%", 
+                "text": "увеличивается урон бортового оружия дронов; увеличивается запас их прочности"
               }, 
               {
-                "number": "на 7.5%", 
-                "text": "повышается скорость наводки на цель больших гибридных орудий"
+                "number": "на 20%", 
+                "text": "увеличивается оптимальная дальность действия дистанционных нейтрализаторов заряда и устройств паразитной подзарядки накопителя"
+              }, 
+              {
+                "number": "на 10%", 
+                "text": "увеличивается добавочная дальность действия дистанционных нейтрализаторов заряда и устройств паразитной подзарядки накопителя"
               }
             ], 
-            "header": "За каждую степень освоения навыка Галлентские линкоры:"
+            "header": "За каждую степень освоения навыка Амаррские эсминцы:"
           }
         ]
       }, 
@@ -35249,16 +35217,8 @@
         "role": {
           "bonuses": [
             {
-              "number": "100%", 
-              "text": "护盾扩展装置护盾值加成"
-            }, 
-            {
-              "number": "50%", 
-              "text": "装甲附甲板装甲值加成"
-            }, 
-            {
-              "number": "5%", 
-              "text": "强化舱隔壁结构值加成"
+              "number": "25%", 
+              "text": "无人机最大速度加成"
             }
           ], 
           "header": "特有加成："
@@ -35267,20 +35227,24 @@
           {
             "bonuses": [
               {
-                "number": "5%", 
-                "text": "大型混合炮台伤害加成"
+                "number": "10%", 
+                "text": "无人机伤害和HP加成"
               }, 
               {
-                "number": "7.5%", 
-                "text": "大型混合炮台跟踪速度加成"
+                "number": "20%", 
+                "text": "掠能器和能量中和器最佳射程加成"
+              }, 
+              {
+                "number": "10%", 
+                "text": "掠能器和能量中和器失准范围加成"
               }
             ], 
-            "header": "盖伦特战列舰操作每升一级："
+            "header": "艾玛驱逐舰操作每升一级："
           }
         ]
       }
     }, 
-    "typeID": 13202
+    "typeID": 32874
   }, 
   {
     "traits": {
@@ -37886,772 +37850,106 @@
   {
     "traits": {
       "de": {
-        "role": {
+        "misc": {
           "bonuses": [
             {
-              "text": "·Es können Vernetzte Sensoranlagen eingebaut werden"
-            }, 
-            {
-              "text": "·Es können Pulsprojektoren eingebaut werden"
-            }, 
-            {
-              "text": "·Kann zwei Kommandostrahl-Module verwenden"
-            }, 
-            {
-              "number": "200%", 
-              "text": "Bonus auf die Reichweite des Wirkungsbereichs von Kommandostrahlen"
-            }, 
-            {
-              "text": "·Kann leichte und schwere Jäger starten"
-            }, 
-            {
-              "text": "·Kann Ziele auf größere Entfernungen erfassen"
-            }, 
-            {
-              "number": "400%", 
-              "text": "Bonus auf Panzerplatten und Schilderweiterungen"
-            }, 
-            {
-              "number": "50%", 
-              "text": "Bonus auf den Widerstand gegen Sensorferndämpfer"
-            }, 
-            {
-              "number": "50%", 
-              "text": "Bonus auf den Widerstand gegen Stasis-Effekte"
-            }, 
-            {
-              "number": "50%", 
-              "text": "Erhöhung der Fernunterstützungsimpedanz auf Elektronik"
-            }, 
-            {
-              "text": "·Gruppensprung-fähig"
-            }, 
-            {
-              "number": "5x", 
-              "text": "Abzug auf die Dauer von Entosis-Netzwerken"
+              "number": "10%", 
+              "text": "penalty to Core and Combat Scanner Probe strength"
             }
           ], 
-          "header": "Funktionsbonus:"
-        }, 
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "Bonus auf den Schaden von Jägern"
-              }, 
-              {
-                "number": "20%", 
-                "text": "Bonus auf den Geschwindigkeitsbonus von Nachbrennern"
-              }, 
-              {
-                "number": "3+", 
-                "text": "Bonus auf die Warpkernstärke des Schiffs"
-              }
-            ], 
-            "header": "Caldari Carrier Boni (je Skillstufe):"
-          }, 
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "Bonus auf den Schaden von Jägern"
-              }, 
-              {
-                "number": "5%", 
-                "text": "Bonus auf den Explosionsradius und die Explosionsgeschwindigkeit von Jägerwaffen"
-              }, 
-              {
-                "number": "3+", 
-                "text": "Bonus auf die Warpkernstärke des Schiffs"
-              }
-            ], 
-            "header": "Amarr Carrier Boni (je Skillstufe):"
-          }
-        ]
+          "header": "Verschiedene Boni:"
+        }
       }, 
       "en-us": {
-        "role": {
+        "misc": {
           "bonuses": [
             {
-              "text": "·Can fit Networked Sensor Array"
-            }, 
-            {
-              "text": "·Can fit Burst Projectors"
-            }, 
-            {
-              "text": "·Can use two Command Burst modules"
-            }, 
-            {
-              "number": "200%", 
-              "text": "bonus to Command Burst area of effect range"
-            }, 
-            {
-              "text": "·Can launch Light and Heavy Fighters"
-            }, 
-            {
-              "text": "·Can lock at extended ranges"
-            }, 
-            {
-              "number": "400%", 
-              "text": "bonus to Armor Plates and Shield Extenders"
-            }, 
-            {
-              "number": "50%", 
-              "text": "bonus to Remote Sensor Dampener resistance"
-            }, 
-            {
-              "number": "50%", 
-              "text": "bonus to Stasis effect resistance"
-            }, 
-            {
-              "number": "50%", 
-              "text": "increase to Remote Electronic Assistance impedance"
-            }, 
-            {
-              "text": "·Conduit Jump capable"
-            }, 
-            {
-              "number": "5x", 
-              "text": "penalty to Entosis Link duration"
+              "number": "10%", 
+              "text": "penalty to Core and Combat Scanner Probe strength"
             }
           ], 
-          "header": "Role Bonus:"
-        }, 
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "bonus to Fighter damage"
-              }, 
-              {
-                "number": "20%", 
-                "text": "bonus to Afterburner velocity bonus"
-              }, 
-              {
-                "number": "3+", 
-                "text": "bonus to ship warp core strength"
-              }
-            ], 
-            "header": "Caldari Carrier bonuses (per skill level):"
-          }, 
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "bonus to Fighter damage"
-              }, 
-              {
-                "number": "5%", 
-                "text": "bonus to Fighter weapon explosion radius and explosion velocity"
-              }, 
-              {
-                "number": "3+", 
-                "text": "bonus to ship warp core strength"
-              }
-            ], 
-            "header": "Amarr Carrier bonuses (per skill level):"
-          }
-        ]
+          "header": "Misc bonus:"
+        }
       }, 
       "es": {
-        "role": {
+        "misc": {
           "bonuses": [
             {
-              "text": "·Es posible equipar una red de sensores conectados."
-            }, 
-            {
-              "text": "·Es posible equipar proyectores de estallido."
-            }, 
-            {
-              "text": "·Es posible equipar dos módulos de estallido de mando."
-            }, 
-            {
-              "number": "200%", 
-              "text": "de bonificación al alcance del radio de acción del estallido de mando."
-            }, 
-            {
-              "text": "·Puede lanzar cazas ligeros y pesados."
-            }, 
-            {
-              "text": "·Puede fijar objetivos a mayores distancias."
-            }, 
-            {
-              "number": "400%", 
-              "text": "de bonificación a las placas de blindaje y los extensores de escudo."
-            }, 
-            {
-              "number": "50%", 
-              "text": "de bonificación a la resistencia de atenuador de sensor remoto."
-            }, 
-            {
-              "number": "50%", 
-              "text": "de bonificación a la resistencia al efecto ralentizador."
-            }, 
-            {
-              "number": "50%", 
-              "text": "de aumento de la impedancia de asistencia electrónica remota."
-            }, 
-            {
-              "text": "·Capaz de salto conductivo."
-            }, 
-            {
-              "number": "5x", 
-              "text": "de penalización a la duración del enlace de entosis."
+              "number": "10%", 
+              "text": "penalty to Core and Combat Scanner Probe strength"
             }
           ], 
-          "header": "Bonificación por función:"
-        }, 
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "de bonificación al daño de los cazas."
-              }, 
-              {
-                "number": "20%", 
-                "text": "de bonificación a la velocidad del posquemador."
-              }, 
-              {
-                "number": "3+", 
-                "text": "de bonificación a la intensidad del núcleo de warp de la nave."
-              }
-            ], 
-            "header": "Bonificaciones de Portanaves caldari (por nivel de habilidad):"
-          }, 
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "de bonificación al daño de los cazas."
-              }, 
-              {
-                "number": "5%", 
-                "text": "de bonificación al radio de explosión y la velocidad de explosión del armamento de los cazas."
-              }, 
-              {
-                "number": "3+", 
-                "text": "de bonificación a la intensidad del núcleo de warp de la nave."
-              }
-            ], 
-            "header": "Bonificaciones de Portanaves amarriano (por nivel de habilidad):"
-          }
-        ]
+          "header": "Bonificación misc.:"
+        }
       }, 
       "fr": {
-        "role": {
+        "misc": {
           "bonuses": [
             {
-              "text": "·Peut être équipé d'un réseau matriciel de détection"
-            }, 
-            {
-              "text": "·Peut être équipé de projecteurs à salves"
-            }, 
-            {
-              "text": "·Peut utiliser deux salves de commandement."
-            }, 
-            {
-              "number": "200%", 
-              "text": "de bonus à la portée de l'effet de zone des salves de commandement."
-            }, 
-            {
-              "text": "·Peut lancer des chasseurs légers et lourds"
-            }, 
-            {
-              "text": "·Peut verrouiller des cibles à plus grande distance"
-            }, 
-            {
-              "number": "400%", 
-              "text": "de bonus aux revêtements de blindage et aux extenseurs de bouclier"
-            }, 
-            {
-              "number": "50%", 
-              "text": "de bonus de résistance aux atténuateurs de détection à distance"
-            }, 
-            {
-              "number": "50%", 
-              "text": "de bonus de résistance aux effets de stase"
-            }, 
-            {
-              "number": "50%", 
-              "text": "d'amplification de l'impédance du soutien électronique à distance"
-            }, 
-            {
-              "text": "·Capacité de saut de groupe"
-            }, 
-            {
-              "number": "5x", 
-              "text": "d'allongement du temps de cycle des interfaces Entosis"
+              "number": "10%", 
+              "text": "penalty to Core and Combat Scanner Probe strength"
             }
           ], 
-          "header": "Bonus de rôle :"
-        }, 
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "de bonus aux dégâts des chasseurs"
-              }, 
-              {
-                "number": "20%", 
-                "text": "de bonus à la puissance d'accélération des systèmes de post-combustion"
-              }, 
-              {
-                "number": "3+", 
-                "text": "de bonus à la puissance du réacteur de warp"
-              }
-            ], 
-            "header": " Bonus (par niveau de compétence) Porte-vaisseaux caldari :"
-          }, 
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "de bonus aux dégâts des chasseurs"
-              }, 
-              {
-                "number": "5%", 
-                "text": "de bonus au rayon d'explosion et à la vitesse d'explosion des armes des chasseurs"
-              }, 
-              {
-                "number": "3+", 
-                "text": "de bonus à la puissance du réacteur de warp"
-              }
-            ], 
-            "header": " Bonus (par niveau de compétence) Porte-vaisseaux amarr :"
-          }
-        ]
+          "header": "Bonus divers :"
+        }
       }, 
       "it": {
-        "role": {
+        "misc": {
           "bonuses": [
             {
-              "text": "·Can fit Networked Sensor Array"
-            }, 
-            {
-              "text": "·Can fit Burst Projectors"
-            }, 
-            {
-              "text": "·Can use two Command Burst modules"
-            }, 
-            {
-              "number": "200%", 
-              "text": "bonus to Command Burst area of effect range"
-            }, 
-            {
-              "text": "·Can launch Light and Heavy Fighters"
-            }, 
-            {
-              "text": "·Can lock at extended ranges"
-            }, 
-            {
-              "number": "400%", 
-              "text": "bonus to Armor Plates and Shield Extenders"
-            }, 
-            {
-              "number": "50%", 
-              "text": "bonus to Remote Sensor Dampener resistance"
-            }, 
-            {
-              "number": "50%", 
-              "text": "bonus to Stasis effect resistance"
-            }, 
-            {
-              "number": "50%", 
-              "text": "increase to Remote Electronic Assistance impedance"
-            }, 
-            {
-              "text": "·Conduit Jump capable"
-            }, 
-            {
-              "number": "5x", 
-              "text": "penalty to Entosis Link duration"
+              "number": "10%", 
+              "text": "penalty to Core and Combat Scanner Probe strength"
             }
           ], 
-          "header": "Role Bonus:"
-        }, 
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "bonus to Fighter damage"
-              }, 
-              {
-                "number": "20%", 
-                "text": "bonus to Afterburner velocity bonus"
-              }, 
-              {
-                "number": "3+", 
-                "text": "bonus to ship warp core strength"
-              }
-            ], 
-            "header": "Caldari Carrier bonuses (per skill level):"
-          }, 
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "bonus to Fighter damage"
-              }, 
-              {
-                "number": "5%", 
-                "text": "bonus to Fighter weapon explosion radius and explosion velocity"
-              }, 
-              {
-                "number": "3+", 
-                "text": "bonus to ship warp core strength"
-              }
-            ], 
-            "header": "Amarr Carrier bonuses (per skill level):"
-          }
-        ]
+          "header": "Misc bonus:"
+        }
       }, 
       "ja": {
-        "role": {
+        "misc": {
           "bonuses": [
             {
-              "text": "·ネットワーク式センサー施設を装備可能"
-            }, 
-            {
-              "text": "·バーストプロジェクターを装備可能"
-            }, 
-            {
-              "text": "·コマンドバーストモジュールは2個使用可能です"
-            }, 
-            {
-              "number": "200%", 
-              "text": "コマンドバースト効果範囲にボーナス"
-            }, 
-            {
-              "text": "·軽・重戦闘機が発艦可能"
-            }, 
-            {
-              "text": "·長距離からロックオン可能"
-            }, 
-            {
-              "number": "400%", 
-              "text": "アーマープレートとシールド拡張器にボーナス"
-            }, 
-            {
-              "number": "50%", 
-              "text": "リモートセンサーダンプナーのレジスタンスが増加"
-            }, 
-            {
-              "number": "50%", 
-              "text": "ステイシス効果レジスタンスが増加"
-            }, 
-            {
-              "number": "50%", 
-              "text": "リモート電子アシスタンスインピーダンスが増加"
-            }, 
-            {
-              "text": "·コンジットジャンプに対応"
-            }, 
-            {
-              "number": "5x", 
-              "text": "エントーシスリンク持続時間にペナルティ"
+              "number": "10%", 
+              "text": "penalty to Core and Combat Scanner Probe strength"
             }
           ], 
-          "header": "性能ボーナス："
-        }, 
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "戦闘機ダメージが増加"
-              }, 
-              {
-                "number": "20%", 
-                "text": "アフターバーナーの速度ボーナスが上昇"
-              }, 
-              {
-                "number": "3+", 
-                "text": "艦船のワープコアを強化"
-              }
-            ], 
-            "header": "カルダリ艦載機母艦ボーナス(スキルレベルごとに):"
-          }, 
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "戦闘機ダメージが増加"
-              }, 
-              {
-                "number": "5%", 
-                "text": "戦闘機兵器の爆発半径と爆発速度が増加"
-              }, 
-              {
-                "number": "3+", 
-                "text": "艦船のワープコアを強化"
-              }
-            ], 
-            "header": "アマー艦載機母艦ボーナス(スキルレベルごとに):"
-          }
-        ]
+          "header": "その他のボーナス："
+        }
       }, 
       "ko": {
-        "role": {
+        "misc": {
           "bonuses": [
             {
-              "text": "·네트워크 센서 장비 장착 가능"
-            }, 
-            {
-              "text": "·버스트 프로젝터 장착 가능"
-            }, 
-            {
-              "text": "·두개의 커맨드 버스트 모듈 사용 가능"
-            }, 
-            {
-              "number": "200%", 
-              "text": "커맨드 버스트 효과 반경 증가"
-            }, 
-            {
-              "text": "·파이터 (라이트 파이터 및 헤비 파이터) 사출 가능"
-            }, 
-            {
-              "text": "·타겟 거리 증가"
-            }, 
-            {
-              "number": "400%", 
-              "text": "장갑 플레이트 및 실드 확장장치 성능 향상"
-            }, 
-            {
-              "number": "50%", 
-              "text": "원격 센서 댐프너 저항력 증가"
-            }, 
-            {
-              "number": "50%", 
-              "text": "스테이시스 웹 저항력 증가"
-            }, 
-            {
-              "number": "50%", 
-              "text": "원격 전자 지원 임피던스 증가"
-            }, 
-            {
-              "text": "·점프 필드 생성 가능"
-            }, 
-            {
-              "number": "5x", 
-              "text": "엔토시스 링크 지속시간 감소"
+              "number": "10%", 
+              "text": "penalty to Core and Combat Scanner Probe strength"
             }
           ], 
-          "header": "역할 보너스:"
-        }, 
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "파이터 피해량 증가"
-              }, 
-              {
-                "number": "20%", 
-                "text": "애프터버너 속도 보너스 증가"
-              }, 
-              {
-                "number": "3+", 
-                "text": "워프 코어 출력 증가"
-              }
-            ], 
-            "header": "칼다리 캐리어 보너스 (스킬 레벨당):"
-          }, 
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "파이터 피해량 증가"
-              }, 
-              {
-                "number": "5%", 
-                "text": "파이터 무기 폭발반경 감소 및 폭발속도 증가"
-              }, 
-              {
-                "number": "3+", 
-                "text": "워프 코어 출력 증가"
-              }
-            ], 
-            "header": "아마르 캐리어 보너스 (스킬 레벨당):"
-          }
-        ]
+          "header": "기타 보너스:"
+        }
       }, 
       "ru": {
-        "role": {
+        "misc": {
           "bonuses": [
             {
-              "text": "·Корабли этого типа могут оснащаться сверхмощными активными усилителями систем захвата целей (Networked Sensor Array)"
-            }, 
-            {
-              "text": "·Корабли этого типа могут оснащаться проекторами объёмных помех"
-            }, 
-            {
-              "text": "·Корабли этого типа могут включать до двух импульсных оптимизаторов"
-            }, 
-            {
-              "number": "на 200%", 
-              "text": "увеличивается радиус импульсов, генерируемых импульсными оптимизаторами"
-            }, 
-            {
-              "text": "·Подходит для запуска лёгких и тяжёлых истребителей"
-            }, 
-            {
-              "text": "·Повышена дальность захвата целей"
-            }, 
-            {
-              "number": "на 400%", 
-              "text": "увеличивается запас прочности, обеспечиваемый бронеплитами и дополнительными источниками щитов"
-            }, 
-            {
-              "number": "на 50%", 
-              "text": "увеличивается сопротивление подавлению захвата целей"
-            }, 
-            {
-              "number": "на 50%", 
-              "text": "увеличивается сопротивление воздействию стазиса"
-            }, 
-            {
-              "number": "на 50%", 
-              "text": "увеличивается коэффициент ослабления получаемой дистанционной радиоэлектронной поддержки"
-            }, 
-            {
-              "text": "·Может совершить групповой прыжок"
-            }, 
-            {
-              "number": "на 5х", 
-              "text": "увеличивается длительность рабочего цикла энтоз-передатчиков"
+              "number": "на 10%", 
+              "text": "penalty to Core and Combat Scanner Probe strength"
             }
           ], 
-          "header": "Профильные особенности проекта:"
-        }, 
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "на 5%", 
-                "text": "увеличивается урон бортового оружия истребителей"
-              }, 
-              {
-                "number": "на 20%", 
-                "text": "повышается влияние форсажных ускорителей на скорость полёта корабля"
-              }, 
-              {
-                "number": "на 3+", 
-                "text": "повышается степень помехозащищённости варп-двигателя корабля"
-              }
-            ], 
-            "header": "За каждую степень освоения навыка Калдарские КАРы:"
-          }, 
-          {
-            "bonuses": [
-              {
-                "number": "на 5%", 
-                "text": "увеличивается урон бортового оружия истребителей"
-              }, 
-              {
-                "number": "на 5%", 
-                "text": "уменьшается разброс при поражении целей и повышается скорость распространения фронта бортового оружия истребителей"
-              }, 
-              {
-                "number": "на 3+", 
-                "text": "повышается степень помехозащищённости варп-двигателя корабля"
-              }
-            ], 
-            "header": "За каждую степень освоения навыка Амаррские КАРы:"
-          }
-        ]
+          "header": "Прочие особенности проекта:"
+        }
       }, 
       "zh": {
-        "role": {
+        "misc": {
           "bonuses": [
             {
-              "text": "·可装配联网感应器阵列"
-            }, 
-            {
-              "text": "·可装配脉冲波投射器"
-            }, 
-            {
-              "text": "·可以装配两个指挥脉冲波装备"
-            }, 
-            {
-              "number": "200%", 
-              "text": "指挥脉冲波效果范围加成"
-            }, 
-            {
-              "text": "·可释放轻型和重型 铁骑舰载机"
-            }, 
-            {
-              "text": "·可在更大范围内锁定"
-            }, 
-            {
-              "number": "400%", 
-              "text": "装甲附甲板和护盾扩展装置加成"
-            }, 
-            {
-              "number": "50%", 
-              "text": "远程感应抑阻器抗性加成"
-            }, 
-            {
-              "number": "50%", 
-              "text": "停滞效果抗性加成"
-            }, 
-            {
-              "number": "50%", 
-              "text": "增加到远程电子辅助阻抗"
-            }, 
-            {
-              "text": "·可以进行导管跳跃"
-            }, 
-            {
-              "number": "5x", 
-              "text": "侵噬链接运转周期惩罚"
+              "number": "10%", 
+              "text": "penalty to Core and Combat Scanner Probe strength"
             }
           ], 
-          "header": "特有加成："
-        }, 
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "铁骑舰载机伤害加成"
-              }, 
-              {
-                "number": "20%", 
-                "text": "加力燃烧器速度增益加成"
-              }, 
-              {
-                "number": "3+", 
-                "text": "舰船跃迁核心强度加成"
-              }
-            ], 
-            "header": "加达里航空母舰操作每升一级："
-          }, 
-          {
-            "bonuses": [
-              {
-                "number": "5%", 
-                "text": "铁骑舰载机伤害加成"
-              }, 
-              {
-                "number": "5%", 
-                "text": "铁骑舰载机武器爆炸半径和爆炸速度加成"
-              }, 
-              {
-                "number": "3+", 
-                "text": "舰船跃迁核心强度加成"
-              }
-            ], 
-            "header": "艾玛航空母舰操作每升一级："
-          }
-        ]
+          "header": "其它加成："
+        }
       }
     }, 
-    "typeID": 3514
+    "typeID": 99295
   }, 
   {
     "traits": {
@@ -79574,6 +78872,10 @@
             {
               "number": "4%", 
               "text": "Erhöhung der Thermalresistenz des Schiffs"
+            }, 
+            {
+              "number": "5%", 
+              "text": "Erhöhung des Überlastungsbonus des Kryonik-Synchronisators"
             }
           ], 
           "header": "Verschiedene Boni:"
@@ -79589,6 +78891,10 @@
             {
               "number": "4%", 
               "text": "increase in ship thermal resistances"
+            }, 
+            {
+              "number": "5%", 
+              "text": "increase in Cryonic Synchronizer overload bonus"
             }
           ], 
           "header": "Misc bonus:"
@@ -79604,6 +78910,10 @@
             {
               "number": "4%", 
               "text": "de aumento de las resistencias térmicas de la nave."
+            }, 
+            {
+              "number": "5%", 
+              "text": "de aumento a la bonificación de sobrecarga del sincronizador criónico."
             }
           ], 
           "header": "Bonificación misc.:"
@@ -79619,6 +78929,10 @@
             {
               "number": "4%", 
               "text": "d'augmentation des résistances thermiques du vaisseau"
+            }, 
+            {
+              "number": "5%", 
+              "text": "d'augmentation du bonus de surcharge du synchroniseur cryonique"
             }
           ], 
           "header": "Bonus divers :"
@@ -79634,6 +78948,10 @@
             {
               "number": "4%", 
               "text": "increase in ship thermal resistances"
+            }, 
+            {
+              "number": "5%", 
+              "text": "increase in Cryonic Synchronizer overload bonus"
             }
           ], 
           "header": "Misc bonus:"
@@ -79649,6 +78967,10 @@
             {
               "number": "4%", 
               "text": "艦船サーマルレジスタンスが増加"
+            }, 
+            {
+              "number": "5%", 
+              "text": "クライオニック・シンクロナイザーのオーバーロードボーナス増加"
             }
           ], 
           "header": "その他のボーナス："
@@ -79664,6 +78986,10 @@
             {
               "number": "4%", 
               "text": "열 저항력 증가"
+            }, 
+            {
+              "number": "5%", 
+              "text": "크라이오닉 동기화 장치의 과부하 효과 상승"
             }
           ], 
           "header": "기타 보너스:"
@@ -79679,6 +79005,10 @@
             {
               "number": "на 4%", 
               "text": "увеличение сопротивляемости корабля термальному урону"
+            }, 
+            {
+              "number": "на 5%", 
+              "text": "Увеличение бонуса при перегрузке от синхронизируемой надстройки «Крионик»"
             }
           ], 
           "header": "Прочие особенности проекта:"
@@ -79694,6 +79024,10 @@
             {
               "number": "4%", 
               "text": "舰船热能抗性提升’"
+            }, 
+            {
+              "number": "5%", 
+              "text": "低温同步器超载加成增加"
             }
           ], 
           "header": "其它加成："
@@ -103521,6 +102855,10 @@
             {
               "number": "10%", 
               "text": "Erhöhung der Thermalresistenz des Schiffs"
+            }, 
+            {
+              "number": "10%", 
+              "text": "Erhöhung des Überlastungsbonus des Kryonik-Synchronisators"
             }
           ], 
           "header": "Verschiedene Boni:"
@@ -103536,6 +102874,10 @@
             {
               "number": "10%", 
               "text": "increase in ship thermal resistances"
+            }, 
+            {
+              "number": "10%", 
+              "text": "increase in Cryonic Synchronizer overload bonus"
             }
           ], 
           "header": "Misc bonus:"
@@ -103551,6 +102893,10 @@
             {
               "number": "10%", 
               "text": "de aumento de las resistencias térmicas de la nave."
+            }, 
+            {
+              "number": "10%", 
+              "text": "de aumento a la bonificación de sobrecarga del sincronizador criónico."
             }
           ], 
           "header": "Bonificación misc.:"
@@ -103566,6 +102912,10 @@
             {
               "number": "10%", 
               "text": "d'augmentation des résistances thermiques du vaisseau"
+            }, 
+            {
+              "number": "10%", 
+              "text": "d'augmentation du bonus de surcharge du synchroniseur cryonique"
             }
           ], 
           "header": "Bonus divers :"
@@ -103581,6 +102931,10 @@
             {
               "number": "10%", 
               "text": "increase in ship thermal resistances"
+            }, 
+            {
+              "number": "10%", 
+              "text": "increase in Cryonic Synchronizer overload bonus"
             }
           ], 
           "header": "Misc bonus:"
@@ -103596,6 +102950,10 @@
             {
               "number": "10%", 
               "text": "艦船サーマルレジスタンスが増加"
+            }, 
+            {
+              "number": "10%", 
+              "text": "クライオニック・シンクロナイザーのオーバーロードボーナス増加"
             }
           ], 
           "header": "その他のボーナス："
@@ -103611,6 +102969,10 @@
             {
               "number": "10%", 
               "text": "열 저항력 증가"
+            }, 
+            {
+              "number": "10%", 
+              "text": "크라이오닉 동기화 장치의 과부하 효과 상승"
             }
           ], 
           "header": "기타 보너스:"
@@ -103626,6 +102988,10 @@
             {
               "number": "на 10%", 
               "text": "увеличение сопротивляемости корабля термальному урону"
+            }, 
+            {
+              "number": "на 10%", 
+              "text": "Увеличение бонуса при перегрузке от синхронизируемой надстройки «Крионик»"
             }
           ], 
           "header": "Прочие особенности проекта:"
@@ -103641,6 +103007,10 @@
             {
               "number": "10%", 
               "text": "舰船热能抗性提升’"
+            }, 
+            {
+              "number": "10%", 
+              "text": "低温同步器超载加成增加"
             }
           ], 
           "header": "其它加成："
@@ -106410,6 +105780,776 @@
       }
     }, 
     "typeID": 22448
+  }, 
+  {
+    "traits": {
+      "de": {
+        "role": {
+          "bonuses": [
+            {
+              "text": "·Es können Vernetzte Sensoranlagen eingebaut werden"
+            }, 
+            {
+              "text": "·Es können Pulsprojektoren eingebaut werden"
+            }, 
+            {
+              "text": "·Kann zwei Kommandostrahl-Module verwenden"
+            }, 
+            {
+              "number": "200%", 
+              "text": "Bonus auf die Reichweite des Wirkungsbereichs von Kommandostrahlen"
+            }, 
+            {
+              "text": "·Kann leichte und schwere Jäger starten"
+            }, 
+            {
+              "text": "·Kann Ziele auf größere Entfernungen erfassen"
+            }, 
+            {
+              "number": "400%", 
+              "text": "Bonus auf Panzerplatten und Schilderweiterungen"
+            }, 
+            {
+              "number": "50%", 
+              "text": "Bonus auf den Widerstand gegen Sensorferndämpfer"
+            }, 
+            {
+              "number": "50%", 
+              "text": "Bonus auf den Widerstand gegen Stasis-Effekte"
+            }, 
+            {
+              "number": "50%", 
+              "text": "Erhöhung der Fernunterstützungsimpedanz auf Elektronik"
+            }, 
+            {
+              "text": "·Gruppensprung-fähig"
+            }, 
+            {
+              "number": "5x", 
+              "text": "Abzug auf die Dauer von Entosis-Netzwerken"
+            }
+          ], 
+          "header": "Funktionsbonus:"
+        }, 
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "Bonus auf den Schaden von Jägern"
+              }, 
+              {
+                "number": "20%", 
+                "text": "Bonus auf den Geschwindigkeitsbonus von Nachbrennern"
+              }, 
+              {
+                "number": "3+", 
+                "text": "Bonus auf die Warpkernstärke des Schiffs"
+              }
+            ], 
+            "header": "Caldari Carrier Boni (je Skillstufe):"
+          }, 
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "Bonus auf den Schaden von Jägern"
+              }, 
+              {
+                "number": "5%", 
+                "text": "Bonus auf den Explosionsradius und die Explosionsgeschwindigkeit von Jägerwaffen"
+              }, 
+              {
+                "number": "3+", 
+                "text": "Bonus auf die Warpkernstärke des Schiffs"
+              }
+            ], 
+            "header": "Amarr Carrier Boni (je Skillstufe):"
+          }
+        ]
+      }, 
+      "en-us": {
+        "role": {
+          "bonuses": [
+            {
+              "text": "·Can fit Networked Sensor Array"
+            }, 
+            {
+              "text": "·Can fit Burst Projectors"
+            }, 
+            {
+              "text": "·Can use two Command Burst modules"
+            }, 
+            {
+              "number": "200%", 
+              "text": "bonus to Command Burst area of effect range"
+            }, 
+            {
+              "text": "·Can launch Light and Heavy Fighters"
+            }, 
+            {
+              "text": "·Can lock at extended ranges"
+            }, 
+            {
+              "number": "400%", 
+              "text": "bonus to Armor Plates and Shield Extenders"
+            }, 
+            {
+              "number": "50%", 
+              "text": "bonus to Remote Sensor Dampener resistance"
+            }, 
+            {
+              "number": "50%", 
+              "text": "bonus to Stasis effect resistance"
+            }, 
+            {
+              "number": "50%", 
+              "text": "increase to Remote Electronic Assistance impedance"
+            }, 
+            {
+              "text": "·Conduit Jump capable"
+            }, 
+            {
+              "number": "5x", 
+              "text": "penalty to Entosis Link duration"
+            }
+          ], 
+          "header": "Role Bonus:"
+        }, 
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "bonus to Fighter damage"
+              }, 
+              {
+                "number": "20%", 
+                "text": "bonus to Afterburner velocity bonus"
+              }, 
+              {
+                "number": "3+", 
+                "text": "bonus to ship warp core strength"
+              }
+            ], 
+            "header": "Caldari Carrier bonuses (per skill level):"
+          }, 
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "bonus to Fighter damage"
+              }, 
+              {
+                "number": "5%", 
+                "text": "bonus to Fighter weapon explosion radius and explosion velocity"
+              }, 
+              {
+                "number": "3+", 
+                "text": "bonus to ship warp core strength"
+              }
+            ], 
+            "header": "Amarr Carrier bonuses (per skill level):"
+          }
+        ]
+      }, 
+      "es": {
+        "role": {
+          "bonuses": [
+            {
+              "text": "·Es posible equipar una red de sensores conectados."
+            }, 
+            {
+              "text": "·Es posible equipar proyectores de estallido."
+            }, 
+            {
+              "text": "·Es posible equipar dos módulos de estallido de mando."
+            }, 
+            {
+              "number": "200%", 
+              "text": "de bonificación al alcance del radio de acción del estallido de mando."
+            }, 
+            {
+              "text": "·Puede lanzar cazas ligeros y pesados."
+            }, 
+            {
+              "text": "·Puede fijar objetivos a mayores distancias."
+            }, 
+            {
+              "number": "400%", 
+              "text": "de bonificación a las placas de blindaje y los extensores de escudo."
+            }, 
+            {
+              "number": "50%", 
+              "text": "de bonificación a la resistencia de atenuador de sensor remoto."
+            }, 
+            {
+              "number": "50%", 
+              "text": "de bonificación a la resistencia al efecto ralentizador."
+            }, 
+            {
+              "number": "50%", 
+              "text": "de aumento de la impedancia de asistencia electrónica remota."
+            }, 
+            {
+              "text": "·Capaz de salto conductivo."
+            }, 
+            {
+              "number": "5x", 
+              "text": "de penalización a la duración del enlace de entosis."
+            }
+          ], 
+          "header": "Bonificación por función:"
+        }, 
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "de bonificación al daño de los cazas."
+              }, 
+              {
+                "number": "20%", 
+                "text": "de bonificación a la velocidad del posquemador."
+              }, 
+              {
+                "number": "3+", 
+                "text": "de bonificación a la intensidad del núcleo de warp de la nave."
+              }
+            ], 
+            "header": "Bonificaciones de Portanaves caldari (por nivel de habilidad):"
+          }, 
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "de bonificación al daño de los cazas."
+              }, 
+              {
+                "number": "5%", 
+                "text": "de bonificación al radio de explosión y la velocidad de explosión del armamento de los cazas."
+              }, 
+              {
+                "number": "3+", 
+                "text": "de bonificación a la intensidad del núcleo de warp de la nave."
+              }
+            ], 
+            "header": "Bonificaciones de Portanaves amarriano (por nivel de habilidad):"
+          }
+        ]
+      }, 
+      "fr": {
+        "role": {
+          "bonuses": [
+            {
+              "text": "·Peut être équipé d'un réseau matriciel de détection"
+            }, 
+            {
+              "text": "·Peut être équipé de projecteurs à salves"
+            }, 
+            {
+              "text": "·Peut utiliser deux salves de commandement."
+            }, 
+            {
+              "number": "200%", 
+              "text": "de bonus à la portée de l'effet de zone des salves de commandement."
+            }, 
+            {
+              "text": "·Peut lancer des chasseurs légers et lourds"
+            }, 
+            {
+              "text": "·Peut verrouiller des cibles à plus grande distance"
+            }, 
+            {
+              "number": "400%", 
+              "text": "de bonus aux revêtements de blindage et aux extenseurs de bouclier"
+            }, 
+            {
+              "number": "50%", 
+              "text": "de bonus de résistance aux atténuateurs de détection à distance"
+            }, 
+            {
+              "number": "50%", 
+              "text": "de bonus de résistance aux effets de stase"
+            }, 
+            {
+              "number": "50%", 
+              "text": "d'amplification de l'impédance du soutien électronique à distance"
+            }, 
+            {
+              "text": "·Capacité de saut de groupe"
+            }, 
+            {
+              "number": "5x", 
+              "text": "d'allongement du temps de cycle des interfaces Entosis"
+            }
+          ], 
+          "header": "Bonus de rôle :"
+        }, 
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "de bonus aux dégâts des chasseurs"
+              }, 
+              {
+                "number": "20%", 
+                "text": "de bonus à la puissance d'accélération des systèmes de post-combustion"
+              }, 
+              {
+                "number": "3+", 
+                "text": "de bonus à la puissance du réacteur de warp"
+              }
+            ], 
+            "header": " Bonus (par niveau de compétence) Porte-vaisseaux caldari :"
+          }, 
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "de bonus aux dégâts des chasseurs"
+              }, 
+              {
+                "number": "5%", 
+                "text": "de bonus au rayon d'explosion et à la vitesse d'explosion des armes des chasseurs"
+              }, 
+              {
+                "number": "3+", 
+                "text": "de bonus à la puissance du réacteur de warp"
+              }
+            ], 
+            "header": " Bonus (par niveau de compétence) Porte-vaisseaux amarr :"
+          }
+        ]
+      }, 
+      "it": {
+        "role": {
+          "bonuses": [
+            {
+              "text": "·Can fit Networked Sensor Array"
+            }, 
+            {
+              "text": "·Can fit Burst Projectors"
+            }, 
+            {
+              "text": "·Can use two Command Burst modules"
+            }, 
+            {
+              "number": "200%", 
+              "text": "bonus to Command Burst area of effect range"
+            }, 
+            {
+              "text": "·Can launch Light and Heavy Fighters"
+            }, 
+            {
+              "text": "·Can lock at extended ranges"
+            }, 
+            {
+              "number": "400%", 
+              "text": "bonus to Armor Plates and Shield Extenders"
+            }, 
+            {
+              "number": "50%", 
+              "text": "bonus to Remote Sensor Dampener resistance"
+            }, 
+            {
+              "number": "50%", 
+              "text": "bonus to Stasis effect resistance"
+            }, 
+            {
+              "number": "50%", 
+              "text": "increase to Remote Electronic Assistance impedance"
+            }, 
+            {
+              "text": "·Conduit Jump capable"
+            }, 
+            {
+              "number": "5x", 
+              "text": "penalty to Entosis Link duration"
+            }
+          ], 
+          "header": "Role Bonus:"
+        }, 
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "bonus to Fighter damage"
+              }, 
+              {
+                "number": "20%", 
+                "text": "bonus to Afterburner velocity bonus"
+              }, 
+              {
+                "number": "3+", 
+                "text": "bonus to ship warp core strength"
+              }
+            ], 
+            "header": "Caldari Carrier bonuses (per skill level):"
+          }, 
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "bonus to Fighter damage"
+              }, 
+              {
+                "number": "5%", 
+                "text": "bonus to Fighter weapon explosion radius and explosion velocity"
+              }, 
+              {
+                "number": "3+", 
+                "text": "bonus to ship warp core strength"
+              }
+            ], 
+            "header": "Amarr Carrier bonuses (per skill level):"
+          }
+        ]
+      }, 
+      "ja": {
+        "role": {
+          "bonuses": [
+            {
+              "text": "·ネットワーク式センサー施設を装備可能"
+            }, 
+            {
+              "text": "·バーストプロジェクターを装備可能"
+            }, 
+            {
+              "text": "·コマンドバーストモジュールは2個使用可能です"
+            }, 
+            {
+              "number": "200%", 
+              "text": "コマンドバースト効果範囲にボーナス"
+            }, 
+            {
+              "text": "·軽・重戦闘機が発艦可能"
+            }, 
+            {
+              "text": "·長距離からロックオン可能"
+            }, 
+            {
+              "number": "400%", 
+              "text": "アーマープレートとシールド拡張器にボーナス"
+            }, 
+            {
+              "number": "50%", 
+              "text": "リモートセンサーダンプナーのレジスタンスが増加"
+            }, 
+            {
+              "number": "50%", 
+              "text": "ステイシス効果レジスタンスが増加"
+            }, 
+            {
+              "number": "50%", 
+              "text": "リモート電子アシスタンスインピーダンスが増加"
+            }, 
+            {
+              "text": "·コンジットジャンプに対応"
+            }, 
+            {
+              "number": "5x", 
+              "text": "エントーシスリンク持続時間にペナルティ"
+            }
+          ], 
+          "header": "性能ボーナス："
+        }, 
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "戦闘機ダメージが増加"
+              }, 
+              {
+                "number": "20%", 
+                "text": "アフターバーナーの速度ボーナスが上昇"
+              }, 
+              {
+                "number": "3+", 
+                "text": "艦船のワープコアを強化"
+              }
+            ], 
+            "header": "カルダリ艦載機母艦ボーナス(スキルレベルごとに):"
+          }, 
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "戦闘機ダメージが増加"
+              }, 
+              {
+                "number": "5%", 
+                "text": "戦闘機兵器の爆発半径と爆発速度が増加"
+              }, 
+              {
+                "number": "3+", 
+                "text": "艦船のワープコアを強化"
+              }
+            ], 
+            "header": "アマー艦載機母艦ボーナス(スキルレベルごとに):"
+          }
+        ]
+      }, 
+      "ko": {
+        "role": {
+          "bonuses": [
+            {
+              "text": "·네트워크 센서 장비 장착 가능"
+            }, 
+            {
+              "text": "·버스트 프로젝터 장착 가능"
+            }, 
+            {
+              "text": "·두개의 커맨드 버스트 모듈 사용 가능"
+            }, 
+            {
+              "number": "200%", 
+              "text": "커맨드 버스트 효과 반경 증가"
+            }, 
+            {
+              "text": "·파이터 (라이트 파이터 및 헤비 파이터) 사출 가능"
+            }, 
+            {
+              "text": "·타겟 거리 증가"
+            }, 
+            {
+              "number": "400%", 
+              "text": "장갑 플레이트 및 실드 확장장치 성능 향상"
+            }, 
+            {
+              "number": "50%", 
+              "text": "원격 센서 댐프너 저항력 증가"
+            }, 
+            {
+              "number": "50%", 
+              "text": "스테이시스 웹 저항력 증가"
+            }, 
+            {
+              "number": "50%", 
+              "text": "원격 전자 지원 임피던스 증가"
+            }, 
+            {
+              "text": "·점프 필드 생성 가능"
+            }, 
+            {
+              "number": "5x", 
+              "text": "엔토시스 링크 지속시간 감소"
+            }
+          ], 
+          "header": "역할 보너스:"
+        }, 
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "파이터 피해량 증가"
+              }, 
+              {
+                "number": "20%", 
+                "text": "애프터버너 속도 보너스 증가"
+              }, 
+              {
+                "number": "3+", 
+                "text": "워프 코어 출력 증가"
+              }
+            ], 
+            "header": "칼다리 캐리어 보너스 (스킬 레벨당):"
+          }, 
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "파이터 피해량 증가"
+              }, 
+              {
+                "number": "5%", 
+                "text": "파이터 무기 폭발반경 감소 및 폭발속도 증가"
+              }, 
+              {
+                "number": "3+", 
+                "text": "워프 코어 출력 증가"
+              }
+            ], 
+            "header": "아마르 캐리어 보너스 (스킬 레벨당):"
+          }
+        ]
+      }, 
+      "ru": {
+        "role": {
+          "bonuses": [
+            {
+              "text": "·Корабли этого типа могут оснащаться сверхмощными активными усилителями систем захвата целей (Networked Sensor Array)"
+            }, 
+            {
+              "text": "·Корабли этого типа могут оснащаться проекторами объёмных помех"
+            }, 
+            {
+              "text": "·Корабли этого типа могут включать до двух импульсных оптимизаторов"
+            }, 
+            {
+              "number": "на 200%", 
+              "text": "увеличивается радиус импульсов, генерируемых импульсными оптимизаторами"
+            }, 
+            {
+              "text": "·Подходит для запуска лёгких и тяжёлых истребителей"
+            }, 
+            {
+              "text": "·Повышена дальность захвата целей"
+            }, 
+            {
+              "number": "на 400%", 
+              "text": "увеличивается запас прочности, обеспечиваемый бронеплитами и дополнительными источниками щитов"
+            }, 
+            {
+              "number": "на 50%", 
+              "text": "увеличивается сопротивление подавлению захвата целей"
+            }, 
+            {
+              "number": "на 50%", 
+              "text": "увеличивается сопротивление воздействию стазиса"
+            }, 
+            {
+              "number": "на 50%", 
+              "text": "увеличивается коэффициент ослабления получаемой дистанционной радиоэлектронной поддержки"
+            }, 
+            {
+              "text": "·Может совершить групповой прыжок"
+            }, 
+            {
+              "number": "на 5х", 
+              "text": "увеличивается длительность рабочего цикла энтоз-передатчиков"
+            }
+          ], 
+          "header": "Профильные особенности проекта:"
+        }, 
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "на 5%", 
+                "text": "увеличивается урон бортового оружия истребителей"
+              }, 
+              {
+                "number": "на 20%", 
+                "text": "повышается влияние форсажных ускорителей на скорость полёта корабля"
+              }, 
+              {
+                "number": "на 3+", 
+                "text": "повышается степень помехозащищённости варп-двигателя корабля"
+              }
+            ], 
+            "header": "За каждую степень освоения навыка Калдарские КАРы:"
+          }, 
+          {
+            "bonuses": [
+              {
+                "number": "на 5%", 
+                "text": "увеличивается урон бортового оружия истребителей"
+              }, 
+              {
+                "number": "на 5%", 
+                "text": "уменьшается разброс при поражении целей и повышается скорость распространения фронта бортового оружия истребителей"
+              }, 
+              {
+                "number": "на 3+", 
+                "text": "повышается степень помехозащищённости варп-двигателя корабля"
+              }
+            ], 
+            "header": "За каждую степень освоения навыка Амаррские КАРы:"
+          }
+        ]
+      }, 
+      "zh": {
+        "role": {
+          "bonuses": [
+            {
+              "text": "·可装配联网感应器阵列"
+            }, 
+            {
+              "text": "·可装配脉冲波投射器"
+            }, 
+            {
+              "text": "·可以装配两个指挥脉冲波装备"
+            }, 
+            {
+              "number": "200%", 
+              "text": "指挥脉冲波效果范围加成"
+            }, 
+            {
+              "text": "·可释放轻型和重型 铁骑舰载机"
+            }, 
+            {
+              "text": "·可在更大范围内锁定"
+            }, 
+            {
+              "number": "400%", 
+              "text": "装甲附甲板和护盾扩展装置加成"
+            }, 
+            {
+              "number": "50%", 
+              "text": "远程感应抑阻器抗性加成"
+            }, 
+            {
+              "number": "50%", 
+              "text": "停滞效果抗性加成"
+            }, 
+            {
+              "number": "50%", 
+              "text": "增加到远程电子辅助阻抗"
+            }, 
+            {
+              "text": "·可以进行导管跳跃"
+            }, 
+            {
+              "number": "5x", 
+              "text": "侵噬链接运转周期惩罚"
+            }
+          ], 
+          "header": "特有加成："
+        }, 
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "铁骑舰载机伤害加成"
+              }, 
+              {
+                "number": "20%", 
+                "text": "加力燃烧器速度增益加成"
+              }, 
+              {
+                "number": "3+", 
+                "text": "舰船跃迁核心强度加成"
+              }
+            ], 
+            "header": "加达里航空母舰操作每升一级："
+          }, 
+          {
+            "bonuses": [
+              {
+                "number": "5%", 
+                "text": "铁骑舰载机伤害加成"
+              }, 
+              {
+                "number": "5%", 
+                "text": "铁骑舰载机武器爆炸半径和爆炸速度加成"
+              }, 
+              {
+                "number": "3+", 
+                "text": "舰船跃迁核心强度加成"
+              }
+            ], 
+            "header": "艾玛航空母舰操作每升一级："
+          }
+        ]
+      }
+    }, 
+    "typeID": 3514
   }, 
   {
     "traits": {
@@ -110969,6 +111109,14 @@
             {
               "number": "100%", 
               "text": "Bonus auf die kritische Trefferwahrscheinlichkeit von Eisschürf-Modulen"
+            }, 
+            {
+              "number": "20%", 
+              "text": "Bonus auf die Warpgeschwindigkeit innerhalb eines unbeständigen Eissturms"
+            }, 
+            {
+              "number": "10%", 
+              "text": "Bonus auf Überlastung innerhalb eines unbeständigen Eissturms"
             }
           ], 
           "header": "Funktionsbonus:"
@@ -111002,6 +111150,14 @@
             {
               "number": "100%", 
               "text": "bonus to Ice Harvesting module critical hit chance"
+            }, 
+            {
+              "number": "20%", 
+              "text": "bonus to warp speed within a Volatile Ice Storm"
+            }, 
+            {
+              "number": "10%", 
+              "text": "bonus to overloading within a Volatile Ice Storm"
             }
           ], 
           "header": "Role Bonus:"
@@ -111035,6 +111191,14 @@
             {
               "number": "100%", 
               "text": "de bonificación a la probabilidad de impacto crítico del módulo de recolección de hielo."
+            }, 
+            {
+              "number": "20%", 
+              "text": "de bonificación a la velocidad de warp dentro de una tormenta de hielo volátil."
+            }, 
+            {
+              "number": "10%", 
+              "text": "de bonificación a la sobrecarga dentro de una tormenta de hielo volátil."
             }
           ], 
           "header": "Bonificación por función:"
@@ -111068,6 +111232,14 @@
             {
               "number": "100%", 
               "text": "de bonus aux chances de coups critiques du module de collecte de glace"
+            }, 
+            {
+              "number": "20%", 
+              "text": "de bonus de vitesse de warp dans une tempête de glace volatile"
+            }, 
+            {
+              "number": "10%", 
+              "text": "de bonus à la surcharge dans une tempête de glace volatile"
             }
           ], 
           "header": "Bonus de rôle :"
@@ -111101,6 +111273,14 @@
             {
               "number": "100%", 
               "text": "bonus to Ice Harvesting module critical hit chance"
+            }, 
+            {
+              "number": "20%", 
+              "text": "bonus to warp speed within a Volatile Ice Storm"
+            }, 
+            {
+              "number": "10%", 
+              "text": "bonus to overloading within a Volatile Ice Storm"
             }
           ], 
           "header": "Role Bonus:"
@@ -111134,6 +111314,14 @@
             {
               "number": "100%", 
               "text": "アイス採掘モジュールのクリティカル率にボーナス"
+            }, 
+            {
+              "number": "20%", 
+              "text": "揮発性アイスストーム内でのワープ速度にボーナス"
+            }, 
+            {
+              "number": "10%", 
+              "text": "揮発性アイスストーム内でのオーバーロードにボーナス"
             }
           ], 
           "header": "性能ボーナス："
@@ -111167,6 +111355,14 @@
             {
               "number": "100%", 
               "text": "아이스 채굴 모듈 대량 채굴 확률 증가"
+            }, 
+            {
+              "number": "20%", 
+              "text": "불안정한 얼음 폭풍 내부에서 워프 속도 증가"
+            }, 
+            {
+              "number": "10%", 
+              "text": "불안정한 얼음 폭풍 내부에서 과부하 효과 증가"
             }
           ], 
           "header": "역할 보너스:"
@@ -111200,6 +111396,14 @@
             {
               "number": "на 100%", 
               "text": "бонус к шансу крит. удара для модулей бурения льда"
+            }, 
+            {
+              "number": "на 20%", 
+              "text": "бонус к скорости хода в варп-режиме внутри нестабильной ледяной бури"
+            }, 
+            {
+              "number": "на 10%", 
+              "text": "бонус к преимуществам перегрузки внутри нестабильной ледяной бури"
             }
           ], 
           "header": "Профильные особенности проекта:"
@@ -111233,6 +111437,14 @@
             {
               "number": "100%", 
               "text": "冰矿采集装备暴击几率加成"
+            }, 
+            {
+              "number": "20%", 
+              "text": "在不稳定冰风暴中的曲速加成"
+            }, 
+            {
+              "number": "10%", 
+              "text": "不稳定冰风暴中的超载加成"
             }
           ], 
           "header": "特有加成："
@@ -140348,6 +140560,164 @@
       }
     }, 
     "typeID": 45618
+  }, 
+  {
+    "traits": {
+      "de": {
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "7.5%", 
+                "text": "Bonus auf die optimale Reichweite von großen Energiegeschütztürmen"
+              }, 
+              {
+                "number": "7.5%", 
+                "text": "Bonus auf die Zielverfolgungsgeschwindigkeit von großen Energiegeschütztürmen"
+              }
+            ], 
+            "header": "Amarr Battleship Boni (je Skillstufe):"
+          }
+        ]
+      }, 
+      "en-us": {
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "7.5%", 
+                "text": "bonus to Large Energy Turret optimal range"
+              }, 
+              {
+                "number": "7.5%", 
+                "text": "bonus to Large Energy Turret tracking speed"
+              }
+            ], 
+            "header": "Amarr Battleship bonuses (per skill level):"
+          }
+        ]
+      }, 
+      "es": {
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "7.5%", 
+                "text": "de bonificación al alcance óptimo de la torreta de energía grande."
+              }, 
+              {
+                "number": "7.5%", 
+                "text": "de bonificación a la velocidad de rastreo de la torreta de energía grande."
+              }
+            ], 
+            "header": "Bonificaciones de Acorazado de Amarr (por nivel de habilidad):"
+          }
+        ]
+      }, 
+      "fr": {
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "7.5%", 
+                "text": "de bonus à la portée optimale de la grande tourelle à énergie"
+              }, 
+              {
+                "number": "7.5%", 
+                "text": "de bonus à la vitesse de poursuite de la grande tourelle à énergie"
+              }
+            ], 
+            "header": " Bonus (par niveau de compétence) Cuirassé amarr :"
+          }
+        ]
+      }, 
+      "it": {
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "7.5%", 
+                "text": "bonus to Large Energy Turret optimal range"
+              }, 
+              {
+                "number": "7.5%", 
+                "text": "bonus to Large Energy Turret tracking speed"
+              }
+            ], 
+            "header": "Amarr Battleship bonuses (per skill level):"
+          }
+        ]
+      }, 
+      "ja": {
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "7.5%", 
+                "text": "大型エネルギータレットの最適射程距離が拡大"
+              }, 
+              {
+                "number": "7.5%", 
+                "text": "大型エネルギータレットの追跡速度が上昇"
+              }
+            ], 
+            "header": "アマー戦艦ボーナス(スキルレベルごとに):"
+          }
+        ]
+      }, 
+      "ko": {
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "7.5%", 
+                "text": "대형 에너지 터렛 최적사거리 증가"
+              }, 
+              {
+                "number": "7.5%", 
+                "text": "대형 에너지 터렛 트래킹 속도 증가"
+              }
+            ], 
+            "header": "아마르 배틀쉽 보너스 (스킬 레벨당):"
+          }
+        ]
+      }, 
+      "ru": {
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "на 7.5%", 
+                "text": "увеличивается оптимальная дальность ведения огня из больших лазерных орудий"
+              }, 
+              {
+                "number": "на 7.5%", 
+                "text": "повышается скорость наводки на цель больших лазерных орудий"
+              }
+            ], 
+            "header": "За каждую степень освоения навыка Амаррские линкоры:"
+          }
+        ]
+      }, 
+      "zh": {
+        "skills": [
+          {
+            "bonuses": [
+              {
+                "number": "7.5%", 
+                "text": "大型能量炮台最佳射程加成"
+              }, 
+              {
+                "number": "7.5%", 
+                "text": "大型能量炮台跟踪速度加成"
+              }
+            ], 
+            "header": "艾玛战列舰操作每升一级："
+          }
+        ]
+      }
+    }, 
+    "typeID": 34217
   }, 
   {
     "traits": {
@@ -199041,8 +199411,16 @@
         "role": {
           "bonuses": [
             {
-              "number": "25%", 
-              "text": "Bonus auf die Maximalgeschwindigkeit von Drohnen"
+              "number": "100%", 
+              "text": "Bonus auf die HP der Schilderweiterung"
+            }, 
+            {
+              "number": "50%", 
+              "text": "Bonus auf die HP der Panzerplatte"
+            }, 
+            {
+              "number": "5%", 
+              "text": "zusätzlicher Bonus auf HP der Verstärkten Schottwand"
             }
           ], 
           "header": "Funktionsbonus:"
@@ -199051,19 +199429,15 @@
           {
             "bonuses": [
               {
-                "number": "10%", 
-                "text": "Bonus auf die HP und den Schaden von Drohnen"
+                "number": "5%", 
+                "text": "Bonus auf den Schaden von großen Hybridgeschütztürmen"
               }, 
               {
-                "number": "20%", 
-                "text": "Bonus auf die optimale Reichweite von Nosferatu- und Energieneutralisierer-Modulen"
-              }, 
-              {
-                "number": "10%", 
-                "text": "Bonus auf die Präzisionsabfallreichweite von Nosferatu- und Energieneutralisierer-Modulen"
+                "number": "7.5%", 
+                "text": "Bonus auf die Nachführungsgeschwindigkeit von großen Hybridgeschütztürmen"
               }
             ], 
-            "header": "Amarr Destroyer Boni (je Skillstufe):"
+            "header": "Gallente Battleship Boni (je Skillstufe):"
           }
         ]
       }, 
@@ -199071,8 +199445,16 @@
         "role": {
           "bonuses": [
             {
-              "number": "25%", 
-              "text": "bonus to Drone max velocity"
+              "number": "100%", 
+              "text": "bonus to Shield Extender hitpoints"
+            }, 
+            {
+              "number": "50%", 
+              "text": "bonus to Armor Plate hitpoints"
+            }, 
+            {
+              "number": "5%", 
+              "text": "additional bonus to Reinforced Bulkhead hitpoints"
             }
           ], 
           "header": "Role Bonus:"
@@ -199081,19 +199463,15 @@
           {
             "bonuses": [
               {
-                "number": "10%", 
-                "text": "bonus to Drone hitpoints and damage"
+                "number": "5%", 
+                "text": "bonus to Large Hybrid Turret damage"
               }, 
               {
-                "number": "20%", 
-                "text": "bonus to Energy Nosferatu and Energy Neutralizer optimal range"
-              }, 
-              {
-                "number": "10%", 
-                "text": "bonus to Energy Nosferatu and Energy Neutralizer falloff range"
+                "number": "7.5%", 
+                "text": "bonus to Large Hybrid Turret tracking speed"
               }
             ], 
-            "header": "Amarr Destroyer bonuses (per skill level):"
+            "header": "Gallente Battleship bonuses (per skill level):"
           }
         ]
       }, 
@@ -199101,8 +199479,16 @@
         "role": {
           "bonuses": [
             {
-              "number": "25%", 
-              "text": "de bonificación a la velocidad máxima de los drones."
+              "number": "100%", 
+              "text": "de bonificación a los puntos de vida del extensor de escudo."
+            }, 
+            {
+              "number": "50%", 
+              "text": "de bonificación a los puntos de vida de las placas de blindaje."
+            }, 
+            {
+              "number": "5%", 
+              "text": "de bonificación adicional a los puntos de vida del mamparo reforzado."
             }
           ], 
           "header": "Bonificación por función:"
@@ -199111,19 +199497,15 @@
           {
             "bonuses": [
               {
-                "number": "10%", 
-                "text": "de bonificación a los puntos de vida y el daño de los drones."
+                "number": "5%", 
+                "text": "de bonificación al daño de la torreta híbrida grande."
               }, 
               {
-                "number": "20%", 
-                "text": "de bonificación al alcance óptimo del nosferatu de energía y el neutralizador energético."
-              }, 
-              {
-                "number": "10%", 
-                "text": "de bonificación al alcance efectivo del nosferatu de energía y el neutralizador energético."
+                "number": "7.5%", 
+                "text": "de bonificación a la velocidad de rastreo de la torreta híbrida grande."
               }
             ], 
-            "header": "Bonificaciones de Destructor amarriano (por nivel de habilidad):"
+            "header": "Bonificaciones de Acorazado gallente (por nivel de habilidad):"
           }
         ]
       }, 
@@ -199131,8 +199513,16 @@
         "role": {
           "bonuses": [
             {
-              "number": "25%", 
-              "text": "de bonus à la vitesse maximale des drones"
+              "number": "100%", 
+              "text": "de bonus aux points de vie de l'extenseur de bouclier"
+            }, 
+            {
+              "number": "50%", 
+              "text": "de bonus aux points de vie du revêtement de blindage"
+            }, 
+            {
+              "number": "5%", 
+              "text": "de bonus supplémentaire aux points de vie de la cloison renforcée"
             }
           ], 
           "header": "Bonus de rôle :"
@@ -199141,19 +199531,15 @@
           {
             "bonuses": [
               {
-                "number": "10%", 
-                "text": "de bonus aux dégâts et aux PV des drones"
+                "number": "5%", 
+                "text": "de bonus aux dégâts des grandes tourelles hybrides"
               }, 
               {
-                "number": "20%", 
-                "text": "de bonus à la portée optimale du nosferatu à énergie et du neutraliseur d'énergie"
-              }, 
-              {
-                "number": "10%", 
-                "text": "de bonus à la perte du nosferatu à énergie et du neutraliseur d'énergie"
+                "number": "7.5%", 
+                "text": "de bonus à la vitesse de poursuite des grandes tourelles hybrides"
               }
             ], 
-            "header": " Bonus (par niveau de compétence) Destroyer amarr :"
+            "header": " Bonus (par niveau de compétence) Cuirassé gallente :"
           }
         ]
       }, 
@@ -199161,8 +199547,16 @@
         "role": {
           "bonuses": [
             {
-              "number": "25%", 
-              "text": "bonus to Drone max velocity"
+              "number": "100%", 
+              "text": "bonus to Shield Extender hitpoints"
+            }, 
+            {
+              "number": "50%", 
+              "text": "bonus to Armor Plate hitpoints"
+            }, 
+            {
+              "number": "5%", 
+              "text": "additional bonus to Reinforced Bulkhead hitpoints"
             }
           ], 
           "header": "Role Bonus:"
@@ -199171,19 +199565,15 @@
           {
             "bonuses": [
               {
-                "number": "10%", 
-                "text": "bonus to Drone hitpoints and damage"
+                "number": "5%", 
+                "text": "bonus to Large Hybrid Turret damage"
               }, 
               {
-                "number": "20%", 
-                "text": "bonus to Energy Nosferatu and Energy Neutralizer optimal range"
-              }, 
-              {
-                "number": "10%", 
-                "text": "bonus to Energy Nosferatu and Energy Neutralizer falloff range"
+                "number": "7.5%", 
+                "text": "bonus to Large Hybrid Turret tracking speed"
               }
             ], 
-            "header": "Amarr Destroyer bonuses (per skill level):"
+            "header": "Gallente Battleship bonuses (per skill level):"
           }
         ]
       }, 
@@ -199191,8 +199581,16 @@
         "role": {
           "bonuses": [
             {
-              "number": "25%", 
-              "text": "ドローンの最高速度が上昇"
+              "number": "100%", 
+              "text": "シールドエクステンダーHPが増加"
+            }, 
+            {
+              "number": "50%", 
+              "text": "アーマープレートHPが増加"
+            }, 
+            {
+              "number": "5%", 
+              "text": "強化隔壁HPがさらに増加"
             }
           ], 
           "header": "性能ボーナス："
@@ -199201,19 +199599,15 @@
           {
             "bonuses": [
               {
-                "number": "10%", 
-                "text": "ドローンのヒットポイントとダメージが増加"
+                "number": "5%", 
+                "text": "大型ハイブリッドタレットのダメージが増加"
               }, 
               {
-                "number": "20%", 
-                "text": "エネルギーノスフェラトゥおよびエネルギーニュートライザーの最適射程距離が拡大"
-              }, 
-              {
-                "number": "10%", 
-                "text": "エネルギーノスフェラトゥおよびエネルギーニュートライザーの精度低下範囲が改善"
+                "number": "7.5%", 
+                "text": "大型ハイブリッドタレットの追跡速度が上昇"
               }
             ], 
-            "header": "アマー駆逐艦ボーナス(スキルレベルごとに):"
+            "header": "ガレンテ戦艦ボーナス(スキルレベルごとに):"
           }
         ]
       }, 
@@ -199221,8 +199615,16 @@
         "role": {
           "bonuses": [
             {
-              "number": "25%", 
-              "text": "드론 최대속도 증가"
+              "number": "100%", 
+              "text": "실드 확장장치 실드량 증가"
+            }, 
+            {
+              "number": "50%", 
+              "text": "장갑 플레이트 내구도 증가"
+            }, 
+            {
+              "number": "5%", 
+              "text": "강화 격벽 내구도 증가"
             }
           ], 
           "header": "역할 보너스:"
@@ -199231,19 +199633,15 @@
           {
             "bonuses": [
               {
-                "number": "10%", 
-                "text": "드론 내구도 및 피해량 증가"
+                "number": "5%", 
+                "text": "대형 하이브리드 터렛 피해량 증가"
               }, 
               {
-                "number": "20%", 
-                "text": "에너지 노스페라투 및 에너지 뉴트럴라이저 최적사거리 증가"
-              }, 
-              {
-                "number": "10%", 
-                "text": "에너지 노스페라투 및 에너지 뉴트럴라이저 유효사거리 증가"
+                "number": "7.5%", 
+                "text": "대형 하이브리드 터렛 트래킹 속도 증가"
               }
             ], 
-            "header": "아마르 디스트로이어 보너스 (스킬 레벨당):"
+            "header": "갈란테 배틀쉽 보너스 (스킬 레벨당):"
           }
         ]
       }, 
@@ -199251,8 +199649,16 @@
         "role": {
           "bonuses": [
             {
-              "number": "на 25%", 
-              "text": "повышается скорость полного хода дронов"
+              "number": "на 100%", 
+              "text": "бонус к прочности расширителя щитов"
+            }, 
+            {
+              "number": "на 50%", 
+              "text": "бонус к прочности бронеплиты"
+            }, 
+            {
+              "number": "на 5%", 
+              "text": "дополнительный бонус к прочности укреплённой переборки"
             }
           ], 
           "header": "Профильные особенности проекта:"
@@ -199261,19 +199667,15 @@
           {
             "bonuses": [
               {
-                "number": "на 10%", 
-                "text": "увеличивается урон бортового оружия дронов; увеличивается запас их прочности"
+                "number": "на 5%", 
+                "text": "увеличивается урон боеприпасов больших гибридных орудий"
               }, 
               {
-                "number": "на 20%", 
-                "text": "увеличивается оптимальная дальность действия дистанционных нейтрализаторов заряда и устройств паразитной подзарядки накопителя"
-              }, 
-              {
-                "number": "на 10%", 
-                "text": "увеличивается добавочная дальность действия дистанционных нейтрализаторов заряда и устройств паразитной подзарядки накопителя"
+                "number": "на 7.5%", 
+                "text": "повышается скорость наводки на цель больших гибридных орудий"
               }
             ], 
-            "header": "За каждую степень освоения навыка Амаррские эсминцы:"
+            "header": "За каждую степень освоения навыка Галлентские линкоры:"
           }
         ]
       }, 
@@ -199281,8 +199683,16 @@
         "role": {
           "bonuses": [
             {
-              "number": "25%", 
-              "text": "无人机最大速度加成"
+              "number": "100%", 
+              "text": "护盾扩展装置护盾值加成"
+            }, 
+            {
+              "number": "50%", 
+              "text": "装甲附甲板装甲值加成"
+            }, 
+            {
+              "number": "5%", 
+              "text": "强化舱隔壁结构值加成"
             }
           ], 
           "header": "特有加成："
@@ -199291,24 +199701,20 @@
           {
             "bonuses": [
               {
-                "number": "10%", 
-                "text": "无人机伤害和HP加成"
+                "number": "5%", 
+                "text": "大型混合炮台伤害加成"
               }, 
               {
-                "number": "20%", 
-                "text": "掠能器和能量中和器最佳射程加成"
-              }, 
-              {
-                "number": "10%", 
-                "text": "掠能器和能量中和器失准范围加成"
+                "number": "7.5%", 
+                "text": "大型混合炮台跟踪速度加成"
               }
             ], 
-            "header": "艾玛驱逐舰操作每升一级："
+            "header": "盖伦特战列舰操作每升一级："
           }
         ]
       }
     }, 
-    "typeID": 32874
+    "typeID": 13202
   }, 
   {
     "traits": {
@@ -218924,160 +219330,318 @@
   {
     "traits": {
       "de": {
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "7.5%", 
-                "text": "Bonus auf die optimale Reichweite von großen Energiegeschütztürmen"
-              }, 
-              {
-                "number": "7.5%", 
-                "text": "Bonus auf die Zielverfolgungsgeschwindigkeit von großen Energiegeschütztürmen"
-              }
-            ], 
-            "header": "Amarr Battleship Boni (je Skillstufe):"
-          }
-        ]
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "Bonus auf die Wirksamkeit der Überlastung von Kryonik-Modulen"
+            }, 
+            {
+              "number": "5%", 
+              "text": "Bonus auf die Wirksamkeit der Überlastung pro ausgerüstetem Kryonik-Modul"
+            }, 
+            {
+              "number": "20%", 
+              "text": "Reduktion des Hitzeschadens an Kryonik-Modulen"
+            }
+          ], 
+          "header": "Verschiedene Boni:"
+        }
       }, 
       "en-us": {
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "7.5%", 
-                "text": "bonus to Large Energy Turret optimal range"
-              }, 
-              {
-                "number": "7.5%", 
-                "text": "bonus to Large Energy Turret tracking speed"
-              }
-            ], 
-            "header": "Amarr Battleship bonuses (per skill level):"
-          }
-        ]
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "bonus to overload effectiveness of Cryonic modules"
+            }, 
+            {
+              "number": "5%", 
+              "text": "bonus to overload effectiveness per Cryonic module fitted"
+            }, 
+            {
+              "number": "20%", 
+              "text": "reduction in heat damage to Cryonic modules"
+            }
+          ], 
+          "header": "Misc bonus:"
+        }
       }, 
       "es": {
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "7.5%", 
-                "text": "de bonificación al alcance óptimo de la torreta de energía grande."
-              }, 
-              {
-                "number": "7.5%", 
-                "text": "de bonificación a la velocidad de rastreo de la torreta de energía grande."
-              }
-            ], 
-            "header": "Bonificaciones de Acorazado de Amarr (por nivel de habilidad):"
-          }
-        ]
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "de bonificación a la eficacia de sobrecarga de los módulos criónicos."
+            }, 
+            {
+              "number": "5%", 
+              "text": "de bonificación a la eficacia por módulo criónico equipado."
+            }, 
+            {
+              "number": "20%", 
+              "text": "de reducción del daño por calor a los módulos criónicos."
+            }
+          ], 
+          "header": "Bonificación misc.:"
+        }
       }, 
       "fr": {
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "7.5%", 
-                "text": "de bonus à la portée optimale de la grande tourelle à énergie"
-              }, 
-              {
-                "number": "7.5%", 
-                "text": "de bonus à la vitesse de poursuite de la grande tourelle à énergie"
-              }
-            ], 
-            "header": " Bonus (par niveau de compétence) Cuirassé amarr :"
-          }
-        ]
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "de bonus à l'efficacité de la surcharge des modules cryoniques"
+            }, 
+            {
+              "number": "5%", 
+              "text": "de bonus à l'efficacité de la surcharge par module cryonique installé"
+            }, 
+            {
+              "number": "20%", 
+              "text": "de réduction des dégâts thermiques subis par les modules cryoniques"
+            }
+          ], 
+          "header": "Bonus divers :"
+        }
       }, 
       "it": {
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "7.5%", 
-                "text": "bonus to Large Energy Turret optimal range"
-              }, 
-              {
-                "number": "7.5%", 
-                "text": "bonus to Large Energy Turret tracking speed"
-              }
-            ], 
-            "header": "Amarr Battleship bonuses (per skill level):"
-          }
-        ]
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "bonus to overload effectiveness of Cryonic modules"
+            }, 
+            {
+              "number": "5%", 
+              "text": "bonus to overload effectiveness per Cryonic module fitted"
+            }, 
+            {
+              "number": "20%", 
+              "text": "reduction in heat damage to Cryonic modules"
+            }
+          ], 
+          "header": "Misc bonus:"
+        }
       }, 
       "ja": {
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "7.5%", 
-                "text": "大型エネルギータレットの最適射程距離が拡大"
-              }, 
-              {
-                "number": "7.5%", 
-                "text": "大型エネルギータレットの追跡速度が上昇"
-              }
-            ], 
-            "header": "アマー戦艦ボーナス(スキルレベルごとに):"
-          }
-        ]
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "クライオニックモジュールのオーバーロード効果にボーナス"
+            }, 
+            {
+              "number": "5%", 
+              "text": "装備したクライオニックモジュール1つごとのオーバーロード効果にボーナス"
+            }, 
+            {
+              "number": "20%", 
+              "text": "クライオニックモジュールの熱ダメージが減少"
+            }
+          ], 
+          "header": "その他のボーナス："
+        }
       }, 
       "ko": {
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "7.5%", 
-                "text": "대형 에너지 터렛 최적사거리 증가"
-              }, 
-              {
-                "number": "7.5%", 
-                "text": "대형 에너지 터렛 트래킹 속도 증가"
-              }
-            ], 
-            "header": "아마르 배틀쉽 보너스 (스킬 레벨당):"
-          }
-        ]
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "크라이오닉 모듈의 과부하 효과 상승"
+            }, 
+            {
+              "number": "5%", 
+              "text": "장착한 크라이오닉 모듈의 수에 따라 과부하 효과 상승"
+            }, 
+            {
+              "number": "20%", 
+              "text": "크라이오닉 모듈 과부하 피해 감소"
+            }
+          ], 
+          "header": "기타 보너스:"
+        }
       }, 
       "ru": {
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "на 7.5%", 
-                "text": "увеличивается оптимальная дальность ведения огня из больших лазерных орудий"
-              }, 
-              {
-                "number": "на 7.5%", 
-                "text": "повышается скорость наводки на цель больших лазерных орудий"
-              }
-            ], 
-            "header": "За каждую степень освоения навыка Амаррские линкоры:"
-          }
-        ]
+        "misc": {
+          "bonuses": [
+            {
+              "number": "на 12.5%", 
+              "text": "бонус к эффективности при перегрузке модулей «Крионик»"
+            }, 
+            {
+              "number": "на 5%", 
+              "text": "бонус к эффективности при перегрузке за каждый установленный модуль «Крионик»"
+            }, 
+            {
+              "number": "на 20%", 
+              "text": "снижение теплового урона, получаемого модулями «Крионик»"
+            }
+          ], 
+          "header": "Прочие особенности проекта:"
+        }
       }, 
       "zh": {
-        "skills": [
-          {
-            "bonuses": [
-              {
-                "number": "7.5%", 
-                "text": "大型能量炮台最佳射程加成"
-              }, 
-              {
-                "number": "7.5%", 
-                "text": "大型能量炮台跟踪速度加成"
-              }
-            ], 
-            "header": "艾玛战列舰操作每升一级："
-          }
-        ]
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "低温装备超载效果加成"
+            }, 
+            {
+              "number": "5%", 
+              "text": "每装配一个低温装备提供的超载效果加成"
+            }, 
+            {
+              "number": "20%", 
+              "text": "低温装备的超载伤害减免"
+            }
+          ], 
+          "header": "其它加成："
+        }
       }
     }, 
-    "typeID": 34217
+    "typeID": 98725
+  }, 
+  {
+    "traits": {
+      "de": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "Bonus auf die Wirksamkeit der Überlastung von Kryonik-Modulen"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "Bonus auf die Wirksamkeit der Überlastung pro ausgerüstetem Kryonik-Modul"
+            }
+          ], 
+          "header": "Verschiedene Boni:"
+        }
+      }, 
+      "en-us": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "bonus to overload effectiveness of Cryonic modules"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "bonus to overload effectiveness per Cryonic module fitted"
+            }
+          ], 
+          "header": "Misc bonus:"
+        }
+      }, 
+      "es": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "de bonificación a la eficacia de sobrecarga de los módulos criónicos."
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "de bonificación a la eficacia por módulo criónico equipado."
+            }
+          ], 
+          "header": "Bonificación misc.:"
+        }
+      }, 
+      "fr": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "de bonus à l'efficacité de la surcharge des modules cryoniques"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "de bonus à l'efficacité de la surcharge par module cryonique installé"
+            }
+          ], 
+          "header": "Bonus divers :"
+        }
+      }, 
+      "it": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "bonus to overload effectiveness of Cryonic modules"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "bonus to overload effectiveness per Cryonic module fitted"
+            }
+          ], 
+          "header": "Misc bonus:"
+        }
+      }, 
+      "ja": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "クライオニックモジュールのオーバーロード効果にボーナス"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "装備したクライオニックモジュール1つごとのオーバーロード効果にボーナス"
+            }
+          ], 
+          "header": "その他のボーナス："
+        }
+      }, 
+      "ko": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "크라이오닉 모듈의 과부하 효과 상승"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "장착한 크라이오닉 모듈의 수에 따라 과부하 효과 상승"
+            }
+          ], 
+          "header": "기타 보너스:"
+        }
+      }, 
+      "ru": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "на 7.5%", 
+              "text": "бонус к эффективности при перегрузке модулей «Крионик»"
+            }, 
+            {
+              "number": "на 3.75%", 
+              "text": "бонус к эффективности при перегрузке за каждый установленный модуль «Крионик»"
+            }
+          ], 
+          "header": "Прочие особенности проекта:"
+        }
+      }, 
+      "zh": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "低温装备超载效果加成"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "每装配一个低温装备提供的超载效果加成"
+            }
+          ], 
+          "header": "其它加成："
+        }
+      }
+    }, 
+    "typeID": 98724
   }, 
   {
     "traits": {
@@ -219240,6 +219804,182 @@
   {
     "traits": {
       "de": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "Bonus auf die Wirksamkeit der Überlastung von Kryonik-Modulen"
+            }, 
+            {
+              "number": "5%", 
+              "text": "Bonus auf die Wirksamkeit der Überlastung pro ausgerüstetem Kryonik-Modul"
+            }, 
+            {
+              "number": "20%", 
+              "text": "Reduktion des Hitzeschadens an Kryonik-Modulen"
+            }
+          ], 
+          "header": "Verschiedene Boni:"
+        }
+      }, 
+      "en-us": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "bonus to overload effectiveness of Cryonic modules"
+            }, 
+            {
+              "number": "5%", 
+              "text": "bonus to overload effectiveness per Cryonic module fitted"
+            }, 
+            {
+              "number": "20%", 
+              "text": "reduction in heat damage to Cryonic modules"
+            }
+          ], 
+          "header": "Misc bonus:"
+        }
+      }, 
+      "es": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "de bonificación a la eficacia de sobrecarga de los módulos criónicos."
+            }, 
+            {
+              "number": "5%", 
+              "text": "de bonificación a la eficacia por módulo criónico equipado."
+            }, 
+            {
+              "number": "20%", 
+              "text": "de reducción del daño por calor a los módulos criónicos."
+            }
+          ], 
+          "header": "Bonificación misc.:"
+        }
+      }, 
+      "fr": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "de bonus à l'efficacité de la surcharge des modules cryoniques"
+            }, 
+            {
+              "number": "5%", 
+              "text": "de bonus à l'efficacité de la surcharge par module cryonique installé"
+            }, 
+            {
+              "number": "20%", 
+              "text": "de réduction des dégâts thermiques subis par les modules cryoniques"
+            }
+          ], 
+          "header": "Bonus divers :"
+        }
+      }, 
+      "it": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "bonus to overload effectiveness of Cryonic modules"
+            }, 
+            {
+              "number": "5%", 
+              "text": "bonus to overload effectiveness per Cryonic module fitted"
+            }, 
+            {
+              "number": "20%", 
+              "text": "reduction in heat damage to Cryonic modules"
+            }
+          ], 
+          "header": "Misc bonus:"
+        }
+      }, 
+      "ja": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "クライオニックモジュールのオーバーロード効果にボーナス"
+            }, 
+            {
+              "number": "5%", 
+              "text": "装備したクライオニックモジュール1つごとのオーバーロード効果にボーナス"
+            }, 
+            {
+              "number": "20%", 
+              "text": "クライオニックモジュールの熱ダメージが減少"
+            }
+          ], 
+          "header": "その他のボーナス："
+        }
+      }, 
+      "ko": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "크라이오닉 모듈의 과부하 효과 상승"
+            }, 
+            {
+              "number": "5%", 
+              "text": "장착한 크라이오닉 모듈의 수에 따라 과부하 효과 상승"
+            }, 
+            {
+              "number": "20%", 
+              "text": "크라이오닉 모듈 과부하 피해 감소"
+            }
+          ], 
+          "header": "기타 보너스:"
+        }
+      }, 
+      "ru": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "на 12.5%", 
+              "text": "бонус к эффективности при перегрузке модулей «Крионик»"
+            }, 
+            {
+              "number": "на 5%", 
+              "text": "бонус к эффективности при перегрузке за каждый установленный модуль «Крионик»"
+            }, 
+            {
+              "number": "на 20%", 
+              "text": "снижение теплового урона, получаемого модулями «Крионик»"
+            }
+          ], 
+          "header": "Прочие особенности проекта:"
+        }
+      }, 
+      "zh": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "12.5%", 
+              "text": "低温装备超载效果加成"
+            }, 
+            {
+              "number": "5%", 
+              "text": "每装配一个低温装备提供的超载效果加成"
+            }, 
+            {
+              "number": "20%", 
+              "text": "低温装备的超载伤害减免"
+            }
+          ], 
+          "header": "其它加成："
+        }
+      }
+    }, 
+    "typeID": 98726
+  }, 
+  {
+    "traits": {
+      "de": {
         "skills": [
           {
             "bonuses": [
@@ -219394,6 +220134,146 @@
       }
     }, 
     "typeID": 34213
+  }, 
+  {
+    "traits": {
+      "de": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "Bonus auf die Wirksamkeit der Überlastung von Kryonik-Modulen"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "Bonus auf die Wirksamkeit der Überlastung pro ausgerüstetem Kryonik-Modul"
+            }
+          ], 
+          "header": "Verschiedene Boni:"
+        }
+      }, 
+      "en-us": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "bonus to overload effectiveness of Cryonic modules"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "bonus to overload effectiveness per Cryonic module fitted"
+            }
+          ], 
+          "header": "Misc bonus:"
+        }
+      }, 
+      "es": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "de bonificación a la eficacia de sobrecarga de los módulos criónicos."
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "de bonificación a la eficacia por módulo criónico equipado."
+            }
+          ], 
+          "header": "Bonificación misc.:"
+        }
+      }, 
+      "fr": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "de bonus à l'efficacité de la surcharge des modules cryoniques"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "de bonus à l'efficacité de la surcharge par module cryonique installé"
+            }
+          ], 
+          "header": "Bonus divers :"
+        }
+      }, 
+      "it": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "bonus to overload effectiveness of Cryonic modules"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "bonus to overload effectiveness per Cryonic module fitted"
+            }
+          ], 
+          "header": "Misc bonus:"
+        }
+      }, 
+      "ja": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "クライオニックモジュールのオーバーロード効果にボーナス"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "装備したクライオニックモジュール1つごとのオーバーロード効果にボーナス"
+            }
+          ], 
+          "header": "その他のボーナス："
+        }
+      }, 
+      "ko": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "크라이오닉 모듈의 과부하 효과 상승"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "장착한 크라이오닉 모듈의 수에 따라 과부하 효과 상승"
+            }
+          ], 
+          "header": "기타 보너스:"
+        }
+      }, 
+      "ru": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "на 7.5%", 
+              "text": "бонус к эффективности при перегрузке модулей «Крионик»"
+            }, 
+            {
+              "number": "на 3.75%", 
+              "text": "бонус к эффективности при перегрузке за каждый установленный модуль «Крионик»"
+            }
+          ], 
+          "header": "Прочие особенности проекта:"
+        }
+      }, 
+      "zh": {
+        "misc": {
+          "bonuses": [
+            {
+              "number": "7.5%", 
+              "text": "低温装备超载效果加成"
+            }, 
+            {
+              "number": "3.75%", 
+              "text": "每装配一个低温装备提供的超载效果加成"
+            }
+          ], 
+          "header": "其它加成："
+        }
+      }
+    }, 
+    "typeID": 98723
   }, 
   {
     "traits": {

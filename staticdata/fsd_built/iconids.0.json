@@ -16198,5 +16198,47 @@
   }, 
   "28258": {
     "iconFile": "res:/UI/Texture/Icons/Inventory/AT_char_Gold.png"
+  }, 
+  "28264": {
+    "iconFile": "res:/UI/Asset/mannequin/accessories_masks/98769_Male_Accessories_Masks_Mask_Cyberpunk_M01_Types_Mask_Cyberpunk_M01_WinterNexus.png", 
+    "iconType": "png"
+  }, 
+  "28265": {
+    "iconFile": "res:/UI/Asset/mannequin/accessories_masks/98770_Female_Accessories_Masks_Mask_Cyberpunk_F01_Types_Mask_Cyberpunk_F01_WinterNexus.png", 
+    "iconType": "png"
+  }, 
+  "28266": {
+    "iconFile": "res:/UI/Texture/Corps/frostline.png"
+  }, 
+  "28294": {
+    "iconFile": "res:/UI/Texture/classes/Cosmetics/Ship/patterns/cosm_goo_01_128.png"
+  }, 
+  "28295": {
+    "iconFile": "res:/UI/Texture/classes/Cosmetics/Ship/patterns/cosm_goo_01_128.png"
+  }, 
+  "28296": {
+    "iconFile": "res:/UI/Texture/classes/Cosmetics/Ship/patterns/cosm_tech_01_128.png"
+  }, 
+  "28297": {
+    "iconFile": "res:/UI/Texture/classes/Cosmetics/Ship/patterns/cosm_tech_01_128.png"
+  }, 
+  "28298": {
+    "iconFile": "res:/UI/Texture/Icons/Inventory/rigs_verity.png"
+  }, 
+  "28299": {
+    "iconFile": "res:/UI/Texture/Icons/Inventory/winter_nexus_tradertoken_01a_64.png"
+  }, 
+  "28300": {
+    "iconFile": "res:/UI/Texture/Icons/Inventory/winter_nexus_tradertoken_01b_64.png"
+  }, 
+  "28302": {
+    "iconFile": "res:/UI/Texture/Icons/Inventory/Background_2026_winter_nexus_1_thumb.png"
+  }, 
+  "28303": {
+    "iconFile": "res:/UI/Texture/Icons/Inventory/Background_2026_winter_nexus_2_thumb.png"
+  }, 
+  "28308": {
+    "iconFile": "res:/ui/texture/corps/nexusfreenet.png", 
+    "iconType": "png"
   }
 }
