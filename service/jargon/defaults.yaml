@@ -537,6 +537,9 @@ invuln:
 invulnerability:
   - 'invulnerability'
   - 'multispectrum shield hardener'
+rsh:
+  - 'rsh'
+  - 'reactive shield hardener'
 # Related entry in other section: "sb" in "Weapons"
 ssb:
   - 'ssb'
