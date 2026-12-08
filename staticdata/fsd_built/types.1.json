@@ -22227,14 +22227,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Guristas-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Bonus auf die Leistung von Schildboostern \n\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Crystal-Implantaten \n\nHinweis: Hat keine Auswirkungen auf Capital-Module", 
-      "en-us": "This ocular filter has been modified by Guristas scientists for use by their elite officers.\r\n\r\nPrimary Effect: +3 bonus to Perception \r\n\r\nSecondary Effect: 1% bonus to shield boost amount\r\n\r\nSet Effect: 10% bonus to the strength of all Crystal implant secondary effects\r\n\r\nNote: Has no effect on capital sized modules.", 
-      "es": "Los científicos de los Guristas han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +3 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación a la cantidad de potenciador de escudo.\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Crystal.\n\nAviso: No tiene efecto en los módulos de naves capitales.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques guristas pour leurs officiers d'élite.\n\nEffet principal : bonus de perception : + 3 \n\nEffet secondaire : bonus du booster de bouclier : 1 %\n\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Cristal.\n\nRemarque : n'a aucun effet sur les modules de taille capitale.", 
+      "de": "Dieser Okularfilter wurde von Guristas-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Bonus auf die Leistung von Schildboostern \r\n\r\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Crystal-Implantaten \r\n\r\nHinweis: Hat keine Auswirkungen auf Capital-Module", 
+      "en-us": "This ocular filter has been modified by Guristas scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +3 bonus to Perception \r\n<b>Secondary Effect:</b> 1% bonus to shield boost amount\r\n<b>Set Effect:</b> 10% bonus to the strength of all Crystal implant secondary effects\r\n\r\nNote: Has no effect on capital sized modules.", 
+      "es": "Los científicos de los Guristas han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +3 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación a la cantidad de potenciador de escudo.\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Crystal.\r\n\r\nAviso: No tiene efecto en los módulos de naves capitales.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques guristas pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de perception : + 3 \r\n\r\nEffet secondaire : bonus du booster de bouclier : 1 %\r\n\r\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Cristal.\r\n\r\nRemarque : n'a aucun effet sur les modules de taille capitale.", 
       "ja": "ガリスタスの科学者がエリート士官向けに改良した接眼レンズフィルター。第1効果：知覚が3ポイント増加第2効果：シールドブースト量が1%増加セット効果：全てのクリスタルインプラントの第2効果が10%増加注：キャピタルサイズのモジュールには無効。", 
       "ko": "이 시각 필터는 구리스타스 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+3<br><br>보조 효과: 실드 회복률 1% 증가<br><br>세트 효과: 크리스탈 임플란트 보조 효과 10% 증가<br><br>참고: 캐피탈급 모듈에는 효과가 적용되지 않습니다.", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными организации «Гуристас»; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Восприятие» — на 3 единицы Дополнительный эффект: на 1% повышается производительность установок накачки силового поля Синергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Кристалл» Примечание: не действует на модули для КБТ.", 
-      "zh": "古斯塔斯科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加3 \n\n次要效果：护盾回充增量提高1%\n\n套件效果：所有“水晶”植入体次要效果增加10%\n\n注：对旗舰级装备不起作用。"
+      "zh": "古斯塔斯科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加3 \r\n\r\n次要效果：护盾回充增量提高1%\r\n\r\n套件效果：所有“水晶”植入体次要效果增加10%\r\n\r\n注：对旗舰级装备不起作用。"
     }, 
     "descriptionID": 91331, 
     "groupID": 300, 
@@ -22455,14 +22455,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Reduktion des Signaturradius des Schiffs \n\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
-      "en-us": "This ocular filter has been modified by Angel scientists for use by their elite officers.\r\n\r\nPrimary Effect: +3 Bonus to Perception\r\n\r\nSecondary Effect: 1% reduction in ship's signature radius\r\n\r\nSet Effect: 10% bonus to the strength of all Halo implant secondary effects", 
-      "es": "Los científicos de los Ángeles han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +3 de bonificación a la percepción.\n\nEfecto secundario: 1 % de reducción del radio de la señal de la nave.\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Halo.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques angel pour leurs officiers d'élite.\n\nEffet principal : bonus de perception : + 3\n\nEffet secondaire : réduit de 1 % le rayon de signature du vaisseau.\n\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Halo.", 
+      "de": "Dieser Okularfilter wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Reduktion des Signaturradius des Schiffs \r\n\r\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
+      "en-us": "This ocular filter has been modified by Angel scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +3 Bonus to Perception\r\n<b>Secondary Effect:</b> 1% reduction in ship's signature radius\r\n<b>Set Effect:</b> 10% bonus to the strength of all Halo implant secondary effects", 
+      "es": "Los científicos de los Ángeles han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +3 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de reducción del radio de la señal de la nave.\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Halo.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques angel pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de perception : + 3\r\n\r\nEffet secondaire : réduit de 1 % le rayon de signature du vaisseau.\r\n\r\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Halo.", 
       "ja": "エンジェルの科学者がエリート士官向けに改良した視覚フィルタ。第1効果：知覚が3ポイント増加第2効果：艦船のシグネチャ半径が1%減少セット効果：全てのハロインプラントの第2効果が10%増加", 
       "ko": "이 시각 필터는 엔젤 카르텔 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+3<br><br>보조 효과: 함선 시그니처 반경 1% 감소<br><br>세트 효과: 헤일로 임플란트 보조 효과 10% 증가", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными «Картеля ангелов»; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Восприятие» — на 3 единицы Дополнительный эффект: на 1% уменьшается размер сигнатуры корабля Синергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Гало»", 
-      "zh": "天使科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加3\n\n次要效果：舰船信号半径减少1%\n\n套件效果：所有“圣光”植入体次要效果增加10%"
+      "zh": "天使科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加3\r\n\r\n次要效果：舰船信号半径减少1%\r\n\r\n套件效果：所有“圣光”植入体次要效果增加10%"
     }, 
     "descriptionID": 89991, 
     "groupID": 300, 
@@ -22493,14 +22493,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Diese Gedächtniserweiterung wurde von den Wissenschaftlern der Angel für die Anwendung durch deren Elite-Offiziere modifiziert.\n\nPrimärer Effekt: +3 Gedächtnis.\n\nSekundärer Effekt: 1,25% Reduktion des Signaturradius' von Schiffen.\n\nSet-Effekt: 10% Bonus auf die Stärke der sekundären Effekte aller Halo-Implantate.", 
-      "en-us": "This memory augmentation has been modified by Angel scientists for use by their elite officers.\r\n\r\nPrimary Effect: +3 Bonus to Memory\r\n\r\nSecondary Effect: 1.25% reduction in ship's signature radius\r\n\r\nSet Effect: 10% bonus to the strength of all Halo implant secondary effects", 
-      "es": "Los científicos de los Ángeles han modificado este aumento memorístico para que lo usen sus oficiales de élite.\n\n\n\nEfecto principal: +3 de bonificación a la memoria.\n\n\n\nEfecto secundario: 1,25 % de reducción del radio de la señal de la nave.\n\n\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Halo.", 
-      "fr": "Cette augmentation de mémoire a été modifiée par des scientifiques angel pour leurs officiers d'élite.\n\nEffet principal : bonus de mémoire : + 3\n\nEffet secondaire : réduit de 1,25 % le rayon de signature du vaisseau.\n\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Halo.", 
+      "de": "Diese Gedächtniserweiterung wurde von den Wissenschaftlern der Angel für die Anwendung durch deren Elite-Offiziere modifiziert.\r\n\r\nPrimärer Effekt: +3 Gedächtnis.\r\n\r\nSekundärer Effekt: 1,25% Reduktion des Signaturradius' von Schiffen.\r\n\r\nSet-Effekt: 10% Bonus auf die Stärke der sekundären Effekte aller Halo-Implantate.", 
+      "en-us": "This memory augmentation has been modified by Angel scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +3 Bonus to Memory\r\n<b>Secondary Effect:</b> 1.25% reduction in ship's signature radius\r\n<b>Set Effect:</b> 10% bonus to the strength of all Halo implant secondary effects", 
+      "es": "Los científicos de los Ángeles han modificado este aumento memorístico para que lo usen sus oficiales de élite.\r\n\r\n\r\n\r\nEfecto principal: +3 de bonificación a la memoria.\r\n\r\n\r\n\r\nEfecto secundario: 1,25 % de reducción del radio de la señal de la nave.\r\n\r\n\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Halo.", 
+      "fr": "Cette augmentation de mémoire a été modifiée par des scientifiques angel pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de mémoire : + 3\r\n\r\nEffet secondaire : réduit de 1,25 % le rayon de signature du vaisseau.\r\n\r\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Halo.", 
       "ja": "エンジェルの科学者がエリート士官向けに改良したメモリーアグメンテーション。第1効果：記憶力が3ポイント増加第2効果：艦船のシグネチャ半径が1.25%減少セット効果：全てのハロインプラントの第2効果が10%増加", 
       "ko": "엔젤 카르텔 과학자들이 엘리트 장교를 위해 별도로 개발한 기억력 증진 임플란트입니다. <br><br>주 효과: 기억력+3<br><br>보조 효과: 함선 시그니처 반경 1.25% 감소<br><br>세트 효과: 헤일로 임플란트 보조 효과 10% 증가", 
       "ru": "Этот имплантат расширения памяти был доработан учёными «Картеля ангелов»; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Память» — на 3 единицы Дополнительный эффект: на 1,25% уменьшается размер сигнатуры корабля Синергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Гало»", 
-      "zh": "天使科学家对这种记忆增强体做了专门修改，以便于他们的精英官员使用。\n\n主要效果：记忆属性值增加3\n\n次要效果：舰船信号半径减少1.25%\n\n套件效果：所有“圣光”植入体次要效果增加10%"
+      "zh": "天使科学家对这种记忆增强体做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：记忆属性值增加3\r\n\r\n次要效果：舰船信号半径减少1.25%\r\n\r\n套件效果：所有“圣光”植入体次要效果增加10%"
     }, 
     "descriptionID": 89992, 
     "groupID": 300, 
@@ -22531,14 +22531,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser kybernetische Subprozessor wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +3 Bonus auf Intelligenz \n\nSekundärer Effekt: 1,5% Reduktion des Signaturradius des Schiffs \n\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
-      "en-us": "This cybernetic subprocessor has been modified by Angel scientists for use by their elite officers. \r\n\r\nPrimary Effect: +3 Bonus to Intelligence\r\n\r\nSecondary Effect: 1.5% reduction in ship's signature radius\r\n\r\nSet Effect: 10% bonus to the strength of all Halo implant secondary effects", 
-      "es": "Los científicos de los Ángeles han modificado este subprocesador cibernético para que lo usen sus oficiales de élite. \n\n\n\nEfecto principal: +3 de bonificación a la inteligencia.\n\n\n\nEfecto secundario: 1,5 % de reducción del radio de la señal de la nave.\n\n\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Halo.", 
-      "fr": "Ce sous-processeur cybernétique a été modifié par des scientifiques angel pour leurs officiers d'élite. \n\nEffet principal : bonus d'intelligence : + 3\n\nEffet secondaire : réduit de 1,5 % le rayon de signature du vaisseau.\n\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Halo.", 
+      "de": "Dieser kybernetische Subprozessor wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +3 Bonus auf Intelligenz \r\n\r\nSekundärer Effekt: 1,5% Reduktion des Signaturradius des Schiffs \r\n\r\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
+      "en-us": "This cybernetic subprocessor has been modified by Angel scientists for use by their elite officers. \r\n\r\n<b>Primary Effect:</b> +3 Bonus to Intelligence\r\n<b>Secondary Effect:</b> 1.5% reduction in ship's signature radius\r\n<b>Set Effect:</b> 10% bonus to the strength of all Halo implant secondary effects", 
+      "es": "Los científicos de los Ángeles han modificado este subprocesador cibernético para que lo usen sus oficiales de élite. \r\n\r\n\r\n\r\nEfecto principal: +3 de bonificación a la inteligencia.\r\n\r\n\r\n\r\nEfecto secundario: 1,5 % de reducción del radio de la señal de la nave.\r\n\r\n\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Halo.", 
+      "fr": "Ce sous-processeur cybernétique a été modifié par des scientifiques angel pour leurs officiers d'élite. \r\n\r\nEffet principal : bonus d'intelligence : + 3\r\n\r\nEffet secondaire : réduit de 1,5 % le rayon de signature du vaisseau.\r\n\r\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Halo.", 
       "ja": "エンジェルの科学者がエリート士官向けに改良したサイバネティックサブプロセッサ。第1効果：知性が3ポイント増加第2効果：艦船のシグネチャ半径が1.5%減少セット効果：全てのハロインプラントの第2効果が10%増加", 
       "ko": "엔젤 카르텔 과학자들이 엘리트 장교를 위해 별도로 개발한 서브프로세서입니다. <br><br>주 효과: 지능+3<br><br>보조 효과: 함선 시그니처 반경 1.5% 감소<br><br>세트 효과: 헤일로 임플란트 보조 효과 10% 증가", 
       "ru": "Этот вычислительный подпроцессор был доработан учёными «Картеля ангелов»; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Интеллект» — на 3 единицы Дополнительный эффект: на 1,5% уменьшается размер сигнатуры корабля Синергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Гало»", 
-      "zh": "天使科学家对这种脑控次处理器做了专门修改，以便于他们的精英官员使用。 \n\n主要效果：智力属性值增加3\n\n次要效果：舰船信号半径减少1.5%\n\n套件效果：所有“圣光”植入体次要效果增加10%"
+      "zh": "天使科学家对这种脑控次处理器做了专门修改，以便于他们的精英官员使用。 \r\n\r\n主要效果：智力属性值增加3\r\n\r\n次要效果：舰船信号半径减少1.5%\r\n\r\n套件效果：所有“圣光”植入体次要效果增加10%"
     }, 
     "descriptionID": 89993, 
     "groupID": 300, 
@@ -22569,14 +22569,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Chip für soziale Anpassung wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +3 Bonus auf Ausstrahlung \n\nSekundärer Effekt: 2% Reduktion des Signaturradius des Schiffs \n\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
-      "en-us": "This social adaptation chip has been modified by Angel scientists for use by their elite officers.\r\n\r\nPrimary Effect: +3 Bonus to Charisma\r\n\r\nSecondary Effect: 2% reduction in ship's signature radius\r\n\r\nSet Effect: 10% bonus to the strength of all Halo implant secondary effects", 
-      "es": "Los científicos de los Ángeles han modificado este chip de adaptación social para que lo usen sus oficiales de élite.\n\nEfecto principal: +3 de bonificación al carisma.\n\nEfecto secundario: 2 % de reducción del radio de la señal de la nave.\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Halo.", 
-      "fr": "Cette puce de sociabilisation a été modifiée par des scientifiques angel pour leurs officiers d'élite.\n\nEffet principal : bonus de charisme : + 3\n\nEffet secondaire : réduit de 2 % le rayon de signature du vaisseau.\n\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Halo.", 
+      "de": "Dieser Chip für soziale Anpassung wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +3 Bonus auf Ausstrahlung \r\n\r\nSekundärer Effekt: 2% Reduktion des Signaturradius des Schiffs \r\n\r\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
+      "en-us": "This social adaptation chip has been modified by Angel scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +3 Bonus to Charisma\r\n<b>Secondary Effect:</b> 2% reduction in ship's signature radius\r\n<b>Set Effect:</b> 10% bonus to the strength of all Halo implant secondary effects", 
+      "es": "Los científicos de los Ángeles han modificado este chip de adaptación social para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +3 de bonificación al carisma.\r\n\r\nEfecto secundario: 2 % de reducción del radio de la señal de la nave.\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Halo.", 
+      "fr": "Cette puce de sociabilisation a été modifiée par des scientifiques angel pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de charisme : + 3\r\n\r\nEffet secondaire : réduit de 2 % le rayon de signature du vaisseau.\r\n\r\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Halo.", 
       "ja": "エンジェルの科学者がエリート士官向けに改良したソーシャル適応チップ。第1効果：カリスマが3ポイント増加第2効果：艦船のシグネチャ半径が2%減少セット効果：全てのハロインプラントの第2効果が10%増加", 
       "ko": "이 사회적응성 칩은 엔젤 카르텔 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 카리스마+3<br><br>보조 효과: 함선 시그니처 반경 2% 감소<br><br>세트 효과: 헤일로 임플란트 보조 효과 10% 증가", 
       "ru": "Этот имплантат повышения социальной компетентности был доработан учеными «Картеля ангелов»; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Харизма» — на 3 единицы Дополнительный эффект: на 2% уменьшается размер сигнатуры корабля Синергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Гало»", 
-      "zh": "天使科学家对这种社交适应芯片做了专门修改，以便于他们的精英官员使用。\n\n主要效果：魅力属性值增加3\n\n次要效果：舰船信号半径减少2%\n\n套件效果：所有“圣光”植入体次要效果增加10%"
+      "zh": "天使科学家对这种社交适应芯片做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：魅力属性值增加3\r\n\r\n次要效果：舰船信号半径减少2%\r\n\r\n套件效果：所有“圣光”植入体次要效果增加10%"
     }, 
     "descriptionID": 89994, 
     "groupID": 300, 
@@ -22607,14 +22607,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Neuralbooster wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +3 Bonus auf Willenskraft \n\nSekundärer Effekt: 1,75% Reduktion des Signaturradius des Schiffs \n\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
-      "en-us": "This neural boost has been modified by Angel scientists for use by their elite officers.\r\n\r\nPrimary Effect: +3 Bonus to Willpower\r\n\r\nSecondary Effect: 1.75% reduction in ship's signature radius\r\n\r\nSet Effect: 10% bonus to the strength of all Halo implant secondary effects", 
-      "es": "Los científicos de los Ángeles han modificado este estímulo neuronal para que lo usen sus oficiales de élite.\n\n\n\nEfecto principal: +3 de bonificación a la voluntad.\n\n\n\nEfecto secundario: 1,75 % de reducción del radio de la señal de la nave.\n\n\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Halo.", 
-      "fr": "Ce booster neural a été modifié par des scientifiques angel pour leurs officiers d'élite.\n\nEffet principal : bonus de volonté : + 3\n\nEffet secondaire : réduit de 1,75 % le rayon de signature du vaisseau.\n\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Halo.", 
+      "de": "Dieser Neuralbooster wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +3 Bonus auf Willenskraft \r\n\r\nSekundärer Effekt: 1,75% Reduktion des Signaturradius des Schiffs \r\n\r\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
+      "en-us": "This neural boost has been modified by Angel scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +3 Bonus to Willpower\r\n<b>Secondary Effect:</b> 1.75% reduction in ship's signature radius\r\n<b>Set Effect:</b> 10% bonus to the strength of all Halo implant secondary effects", 
+      "es": "Los científicos de los Ángeles han modificado este estímulo neuronal para que lo usen sus oficiales de élite.\r\n\r\n\r\n\r\nEfecto principal: +3 de bonificación a la voluntad.\r\n\r\n\r\n\r\nEfecto secundario: 1,75 % de reducción del radio de la señal de la nave.\r\n\r\n\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Halo.", 
+      "fr": "Ce booster neural a été modifié par des scientifiques angel pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de volonté : + 3\r\n\r\nEffet secondaire : réduit de 1,75 % le rayon de signature du vaisseau.\r\n\r\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Halo.", 
       "ja": "エンジェルの科学者がエリート士官向けに改良した神経系ブースト。第1効果：精神力が3ポイント増加第2効果：艦船のシグネチャ半径が1.75%減少セット効果：全てのハロインプラントの第2効果が10%増加", 
       "ko": "엔젤 카르텔 과학자들이 엘리트 장교를 위해 별도로 개발한 신경 부스터입니다. <br><br>주 효과: 정신력 +3<br><br>보조 효과: 함선 시그니처 반경 1.75% 감소<br><br>세트 효과: 헤일로 임플란트 보조 효과 10% 증가", 
       "ru": "Этот усилитель синаптических связей был доработан учёными «Картеля ангелов»; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Сила воли» — на 3 единицы Дополнительный эффект: на 1,75% уменьшается размер сигнатуры корабля Синергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Гало»", 
-      "zh": "天使科学家对这种神经增效体做了专门修改，以便于他们的精英官员使用。\n\n主要效果：毅力属性值增加3\n\n次要效果：舰船信号半径减少1.75%\n\n套件效果：所有“圣光”植入体次要效果增加10%"
+      "zh": "天使科学家对这种神经增效体做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：毅力属性值增加3\r\n\r\n次要效果：舰船信号半径减少1.75%\r\n\r\n套件效果：所有“圣光”植入体次要效果增加10%"
     }, 
     "descriptionID": 89995, 
     "groupID": 300, 
@@ -22917,14 +22917,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Serpentis-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 0,5% Bonus auf die Höchstgeschwindigkeit \n\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Snake-Implantaten", 
-      "en-us": "This ocular filter has been modified by Serpentis scientists for use by their elite smugglers. \r\n\r\nPrimary Effect: +3 bonus to Perception\r\n\r\nSecondary Effect: 0.5% bonus to maximum velocity\r\n\r\nSet Effect: 10% bonus to the strength of all Snake implant secondary effects", 
-      "es": "Los científicos serpentis han modificado este filtro ocular para que lo usen sus contrabandistas de élite.\n\nEfecto principal: +3 de bonificación a la percepción.\n\nEfecto secundario: 0,5 % de bonificación a la velocidad máxima.\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Snake.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques serpentis pour leurs contrebandiers d'élite. \n\nEffet principal : bonus de perception : + 3\n\nEffet secondaire : bonus de vitesse maximale : + 0,5 %\n\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Serpent.", 
+      "de": "Dieser Okularfilter wurde von Serpentis-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 0,5% Bonus auf die Höchstgeschwindigkeit \r\n\r\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Snake-Implantaten", 
+      "en-us": "This ocular filter has been modified by Serpentis scientists for use by their elite smugglers. \r\n\r\n<b>Primary Effect:</b> +3 bonus to Perception\r\n<b>Secondary Effect:</b> 0.5% bonus to maximum velocity\r\n<b>Set Effect:</b> 10% bonus to the strength of all Snake implant secondary effects", 
+      "es": "Los científicos serpentis han modificado este filtro ocular para que lo usen sus contrabandistas de élite.\r\n\r\nEfecto principal: +3 de bonificación a la percepción.\r\n\r\nEfecto secundario: 0,5 % de bonificación a la velocidad máxima.\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Snake.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques serpentis pour leurs contrebandiers d'élite. \r\n\r\nEffet principal : bonus de perception : + 3\r\n\r\nEffet secondaire : bonus de vitesse maximale : + 0,5 %\r\n\r\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Serpent.", 
       "ja": "サーペンティスの科学者がエリート密輸業者向けに改良した接眼レンズフィルタ。第1効果：知覚が3ポイント増加第2効果：最高速度が0.5%上昇セット効果：全てのスネークインプラントの第2効果が10%増加", 
       "ko": "이 시각 필터는 서펜티스 과학자들이 개량한 밀수업자 전용 장비입니다. <br><br>주 효과: 지각력+3<br><br>보조 효과: 함선 최대 속도 0.5% 증가<br><br>세트 효과: 스네이크 임플란트 보조 효과 10% 증가", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными корпорации «Серпентис»; доработанными имплантатами пользуются элитные контрабандисты организации. Основной эффект: увеличение характеристики «Восприятие» — на 3 единицы Дополнительный эффект: на 0,5% повышается максимальная скорость корабля Синергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Снейк»", 
-      "zh": "天蛇科学家对这种视觉滤镜做了专门修改，以便于他们的精英走私者使用。 \n\n主要效果：感知属性值增加3\n\n次要效果：最大速度提高0.5%\n\n套件效果：所有“蝰蛇”植入体次要效果增加10%"
+      "zh": "天蛇科学家对这种视觉滤镜做了专门修改，以便于他们的精英走私者使用。 \r\n\r\n主要效果：感知属性值增加3\r\n\r\n次要效果：最大速度提高0.5%\r\n\r\n套件效果：所有“蝰蛇”植入体次要效果增加10%"
     }, 
     "descriptionID": 91336, 
     "groupID": 300, 
@@ -23145,14 +23145,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von den Wissenschaftlern der Blood Raiders für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Reduktion der Dauer von Modulen, die den Skill \"Capacitor Emission Systems\" erfordern \n\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Talisman-Implantaten", 
-      "en-us": "This ocular filter has been modified by Blood Raider scientists for use by their elite officers.\r\n\r\nPrimary Effect: +3 bonus to Perception\r\n\r\nSecondary Effect: 1% reduction in the duration of modules requiring the Capacitor Emission Systems skill\r\n\r\nSet Effect: 10% bonus to the strength of all Talisman implant secondary effects", 
-      "es": "Los científicos de los Saqueadores Sanguinarios han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +3 de bonificación a la percepción.\n\nEfecto secundario: 1 % de reducción de la duración de los módulos que requieren la habilidad de Sistemas de emisión del condensador.\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Talisman.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques blood raiders pour leurs officiers d'élite.\n\nEffet principal : bonus de perception : + 3\n\nEffet secondaire : réduit de 1 % la durée des modules nécessitant la compétence en systèmes d'émission du capaciteur.\n\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Talisman.", 
+      "de": "Dieser Okularfilter wurde von den Wissenschaftlern der Blood Raiders für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Reduktion der Dauer von Modulen, die den Skill \"Capacitor Emission Systems\" erfordern \r\n\r\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Talisman-Implantaten", 
+      "en-us": "This ocular filter has been modified by Blood Raider scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +3 bonus to Perception\r\n<b>Secondary Effect:</b> 1% reduction in the duration of modules requiring the Capacitor Emission Systems skill\r\n<b>Set Effect:</b> 10% bonus to the strength of all Talisman implant secondary effects", 
+      "es": "Los científicos de los Saqueadores Sanguinarios han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +3 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de reducción de la duración de los módulos que requieren la habilidad de Sistemas de emisión del condensador.\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Talisman.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques blood raiders pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de perception : + 3\r\n\r\nEffet secondaire : réduit de 1 % la durée des modules nécessitant la compétence en systèmes d'émission du capaciteur.\r\n\r\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Talisman.", 
       "ja": "ブラッドレイダーの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：知覚が3ポイント増加第2効果：キャパシタエミッションシステムスキルを必要とするモジュールの起動時間が1%減少セット効果：全てのタリスマンインプラントの第2効果が10％増加", 
       "ko": "블러드 레이더 과학자들이 엘리트 장교를 위해 별도로 개발한 시각 필터입니다. <br><br>주 효과: 지각력+3<br><br>보조 효과: 캐패시터 전송 시스템 스킬을 요구하는 모듈의 사이클 시간 1% 감소<br><br>세트 효과: 탈리스만 임플란트 보조 효과 10% 증가", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными «Союза охотников за кровью»; доработанными имплантатами пользуются элитные культисты организации. Основной эффект: увеличение характеристики «Восприятие» — на 3 единицы Дополнительный эффект: на 1% сокращается продолжительность рабочего цикла всех модулей, для применения которых необходим навык <url=showinfo:3423>«Дистанционный перенос заряда накопителя»</url> Синергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Талисман»", 
-      "zh": "血袭者科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加3\n\n次要效果：需要“电容散发系统研究”技能的装备的循环时间缩短1%\n\n套件效果：所有“护符”植入体次要效果增加10%"
+      "zh": "血袭者科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加3\r\n\r\n次要效果：需要“电容散发系统研究”技能的装备的循环时间缩短1%\r\n\r\n套件效果：所有“护符”植入体次要效果增加10%"
     }, 
     "descriptionID": 89997, 
     "groupID": 300, 
@@ -25532,7 +25532,7 @@
       "ja": "売春婦", 
       "ko": "매춘부", 
       "ru": "Prostitute", 
-      "zh": "失足妇女"
+      "zh": "妓女"
     }, 
     "typeNameID": 101849, 
     "volume": 1.0
@@ -83377,7 +83377,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von Amarr-Trägerschiffen.", 
-      "en-us": "Skill at operating Amarr carriers.", 
+      "en-us": "Skill for the operation of Amarr carriers.", 
       "es": "Habilidad en el manejo de portanaves amarrianos.", 
       "fr": "Compétence liée à l'utilisation des porte-vaisseaux amarr.", 
       "ja": "アマーの艦載機母艦を操作するスキル。", 
@@ -83414,7 +83414,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von Caldari-Trägerschiffen.", 
-      "en-us": "Skill at operating Caldari carriers.", 
+      "en-us": "Skill for the operation of Caldari carriers.", 
       "es": "Habilidad en el manejo de portanaves caldaris.", 
       "fr": "Compétence liée à l'utilisation des porte-vaisseaux caldari.", 
       "ja": "カルダリの艦載機母艦を操作するスキル。", 
@@ -83451,7 +83451,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von Gallente-Trägerschiffen.", 
-      "en-us": "Skill at operating Gallente carriers.", 
+      "en-us": "Skill for the operation of Gallente carriers.", 
       "es": "Habilidad en el manejo de portanaves gallentes.", 
       "fr": "Compétence liée à l'utilisation des porte-vaisseaux gallente.", 
       "ja": "ガレンテの艦載機母艦を操作するスキル。", 
@@ -83488,7 +83488,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von Minmatar-Trägerschiffen.", 
-      "en-us": "Skill at operating Minmatar carriers.", 
+      "en-us": "Skill for the operation of Minmatar carriers.", 
       "es": "Habilidad en el manejo de los portanaves minmatarianos.", 
       "fr": "Compétence liée à l'utilisation des porte-vaisseaux minmatar.", 
       "ja": "ミンマターの艦載機母艦を操作するスキル。", 
@@ -181984,7 +181984,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Der prachtvolle Pokal des Allianzturniers wandert nach jedem Turnier an den neuen Sieger und ist vielleicht der begehrteste Preis in New Eden. Ruhm und Ehre erwarten die Besitzer, welche ihre Gegner – Elite-Kampfteams – in einem der zermürbendsten, blutigsten und aufregendsten Turniere aller Zeiten besiegen mussten. <div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Jahr 107 – Gewinner des 1. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Jahr 107 – Gewinner des 2. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Jahr 108 – Gewinner des 3. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//1399057309>HUN Reloaded</url> Jahr 109 – Gewinner des 4. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//1438160193>Ev0ke</url> Jahr 110 – Gewinner des 5. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Jahr 111 – Gewinner des 6. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Jahr 111 – Gewinner des 7. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Jahr 112 – Gewinner des 8. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//551692893>HYDRA RELOADED</url> Jahr 113 – Gewinner des 9. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//99001968>Verge of Collapse</url> Jahr 114 – Gewinner des 10. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Jahr 115 – Gewinner des 11. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//99004300>The Camel Empire</url> Jahr 116 – Gewinner des 12. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Jahr 117 – Gewinner des 13. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Jahr 118 – Gewinner des 14. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//99006468>VYDRA RELOLDED</url> Jahr 119 – Gewinner des 15. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//99006468>VYDRA RELOLDED</url> Jahr 120 – Gewinner des 16. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//551692893>HYDRA RELOADED</url> Jahr 123 – Gewinner des 17. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//99011706>TRUTH. HONOR. LIGHT.</url> Jahr 124 – Gewinner des 18. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//99003581>Fraternity.</div>Jahr 125 – Gewinner des 19. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Jahr 126 – Gewinner des 20. Allianzturniers</div> <div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Jahr 127 – Gewinner des 21. Allianzturniers</div>", 
-      "en-us": "Passed on to the winners after every tournament, the magnificent Alliance Tournament cup is perhaps the most coveted prize in New Eden.\r\n\r\nGlory and fame await the holders, who had to defeat the competition posed by the elite combat teams of their opponents in the one of the most gruelling, bloody and exciting tournaments in existence. \r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Year 107 - 1st Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Year 107 - 2nd Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Year 108 - 3rd Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//1399057309>HUN Reloaded</url> Year 109 - 4th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//1438160193>Ev0ke</url> Year 110 - 5th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Year 111 - 6th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Year 111 - 7th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Year 112 - 8th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//551692893>HYDRA RELOADED</url> Year 113 - 9th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99001968>Verge of Collapse</url> Year 114 - 10th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Year 115 - 11th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004300>The Camel Empire</url> Year 116 - 12th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Year 117 - 13th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Year 118 - 14th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99006468>VYDRA RELOLDED</url> Year 119 - 15th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99006468>VYDRA RELOLDED</url> Year 120 - 16th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//551692893>HYDRA RELOADED</url> Year 123 - 17th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99011706>TRUTH. HONOR. LIGHT.</url> Year 124 - 18th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99003581>Fraternity.</url> Year 125 - 19th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Year 126 - 20th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Year 127 - 21st Alliance Tournament Winners</div>", 
+      "en-us": "Passed on to the winners after every tournament, the magnificent Alliance Tournament cup is perhaps the most coveted prize in New Eden.\r\n\r\nGlory and fame await the holders, who had to defeat the competition posed by the elite combat teams of their opponents in the one of the most gruelling, bloody and exciting tournaments in existence. \r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Year 107 - 1st Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Year 107 - 2nd Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Year 108 - 3rd Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//1399057309>HUN Reloaded</url> Year 109 - 4th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//1438160193>Ev0ke</url> Year 110 - 5th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Year 111 - 6th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Year 111 - 7th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Year 112 - 8th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//551692893>HYDRA RELOADED</url> Year 113 - 9th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99001968>Verge of Collapse</url> Year 114 - 10th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Year 115 - 11th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004300>The Camel Empire</url> Year 116 - 12th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Year 117 - 13th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Year 118 - 14th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99006468>VYDRA RELOLDED</url> Year 119 - 15th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99006468>VYDRA RELOLDED</url> Year 120 - 16th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//551692893>HYDRA RELOADED</url> Year 123 - 17th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99011706>TRUTH. HONOR. LIGHT.</url> Year 124 - 18th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99003581>Fraternity.</url> Year 125 - 19th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Year 126 - 20th Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Year 127 - 21st Alliance Tournament Winners</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99012929>Deteriorated</url> Year 128 - 22nd Alliance Tournament Winners</div>", 
       "es": "Entregada a los ganadores después de cada torneo, la magnífica copa del Torneo de Alianzas es quizás el premio más codiciado de Nuevo Edén.\r\n\r\nLa gloria y la fama aguardan a los ganadores que tuvieron que derrotar a los equipos de combate de élite de sus oponentes en uno de los torneos más agotadores, sangrientos y emocionantes que existen. \r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Año 107: Ganadores del I Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Año 107: Ganadores del II Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Año 108: Ganadores del III Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//1399057309>HUN Reloaded</url> Año 109: Ganadores del IV Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//1438160193>Ev0ke</url> Año 110: Ganadores del V Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Año 111: Ganadores del VI Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Año 111: Ganadores del VII Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Año 112: Ganadores del VIII Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//551692893>HYDRA RELOADED</url> Año 113: Ganadores del IX Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99001968>Verge of Collapse</url> Año 114: Ganadores del X Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Año 115: Ganadores del XI Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004300>The Camel Empire</url> Año 116: Ganadores del XII Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Año 117: Ganadores del XIII Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Año 118: Ganadores del XIV Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99006468>VYDRA RELOLDED</url> Año 119: Ganadores del XV Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99006468>VYDRA RELOLDED</url> Año 120: Ganadores del XVI Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//551692893>HYDRA RELOADED</url> Año 123: Ganadores del XVII Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99011706>TRUTH. HONOR. LIGHT.</url> Año 124: Ganadores del XVIII Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99003581>Fraternity</url> Año 125: Ganadores del XIX Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Año 126: Ganadores del XX Torneo de Alianzas</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Año 127: Ganadores del XXI Torneo de Alianzas</div>", 
       "fr": "Convoitée entre toutes, cette splendide coupe est remise aux vainqueurs de l'Alliance Tournament de New Eden. Pour mériter ce symbole de gloire et de notoriété, les concurrents doivent triompher des équipes de combattants d'élite adverses dans l'un des tournois les plus sanglants et les plus passionnants qui soient. <div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Année 107 - Vainqueurs du 1er Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Année 107 - Vainqueurs du 2e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url> Année 108 - Vainqueurs du 3e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//1399057309>HUN Reloaded</url> Année 109 - Vainqueurs du 4e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//1438160193>Ev0ke</url> Année 110 - Vainqueurs du 5e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Année 111 - Vainqueurs du 6e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Année 111 - Vainqueurs du 7e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Année 112 - Vainqueurs du 8e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//551692893>HYDRA RELOADED</url> Année 113 - Vainqueurs du 9e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//99001968>Verge of Collapse</url> Année 114 - Vainqueurs du 10e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Année 115 - Vainqueurs du 11e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//99004300>The Camel Empire</url> Année 116 - Vainqueurs du 12e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url> Année 117 - Vainqueurs du 13e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Année 118 - Vainqueurs du 14e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//99006468>VYDRA RELOLDED</url> Année 119 - Vainqueurs du 15e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//99006468>VYDRA RELOLDED</url> Année 120 - Vainqueurs du 16e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//551692893>HYDRA RELOADED</url> Année 123 - Vainqueurs du 17e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//99011706>TRUTH. HONOR. LIGHT.</url> Année 124 - Vainqueurs du 18e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//99003581>Fraternity.</url> Année 125 - Vainqueurs du 19e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Année 126 - Vainqueurs du 20e Alliance Tournament</div> <div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url> Année 127 - Vainqueurs du 21e Alliance Tournament</div>", 
       "ja": "トーナメントの優勝者に引き継がれる、権威あるアライアンス優勝杯。ニューエデンで多くの人々が手にしたいと願っている最高の褒章かもしれない。\r\n\r\n手にした者には栄光と名声が待っているが、これを手に入れるためには極めて過酷で残忍で激しいこのトーナメントで、立ちはだかるエリートコンバットチームの数々に勝利しなければならない。 \r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url>YC 107年 - 第1回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url>YC 107年 - 第2回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//632866070>Band of Brothers</url>YC 108年 - 第3回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//1399057309>HUN Reloaded</url>YC 109年 - 第4回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//1438160193>Ev0ke</url>YC 110年 - 第5回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url>YC 111年 - 第6回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url>YC 111年 - 第7回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url>YC 112年 - 第8回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//551692893>HYDRA RELOADED</url>YC 113年 - 第9回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99001968>Verge of Collapse</url>YC 114年 - 第10回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url>YC 115年 - 第11回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004300>The Camel Empire</url>YC 116年 - 第12回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//386292982>Pandemic Legion</url>YC 117年 - 第13回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url>YC 118年 - 第14回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99006468>VYDRA RELOLDED</url>YC 119年 - 第15回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99006468>VYDRA RELOLDED</url>YC 120年 - 第16回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//551692893>HYDRA RELOADED</url>YC 123年 - 第17回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99011706>TRUTH. HONOUR. LIGHT.</url>YC 124年 - 第18回アライアンス・トーナメントの勝者</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99003581>Fraternity</url>YC 125年 - 第19回アライアンス・トーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url>YC 126年 - 第20回アライアンストーナメント優勝</div>\r\n\r\n<div style=\"text-align:center;\"><url=showinfo:16159//99004357>The Tuskers Co.</url>YC 127年 - 第21回アライアンストーナメント優勝</div>", 
@@ -185066,7 +185066,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von Capital-Industrieschiffen.", 
-      "en-us": "Skill at operating Capital Industrial Ships.", 
+      "en-us": "Skill for the operation of Capital Industrial Ships.", 
       "es": "Habilidad en el manejo de naves industriales capitales.", 
       "fr": "Compétence liée au pilotage des vaisseaux industriels capitaux.", 
       "ja": "採掘支援母艦を操縦するスキル。", 
@@ -196447,14 +196447,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Wissenschaftlern Mordus für den Einsatz durch ihre Eliteoffiziere modifiziert.\n\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Bonus auf die optimale Reichweite von ECM-Modulen, Sensorferndämpfern, Waffenstörern und Zielmarkierungsmodulen\n\nSet-Effekt: 10% Bonus auf die Stärke aller sekundären Effekte von Centurion-Implantaten", 
-      "en-us": "This ocular filter has been modified by Mordus scientists for use by their elite officers.\n\nPrimary Effect: +3 bonus to Perception \n\nSecondary Effect: 1% bonus to optimal range of ECM, Remote Sensor Dampers, Weapon Disruptors and Target Painters\n\nSet Effect: 10% bonus to the strength of all Centurion implant secondary effects", 
-      "es": "Este filtro ocular ha sido modificado por científicos de Mordu para que lo usen sus oficiales de élite.\n\nEfecto principal: +3 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación al alcance óptimo de las ECM, los atenuadores de sensor remoto, los disruptores de armas y los reveladores de objetivo.\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Centurion.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques de la Légion Mordu pour leurs officiers d'élite.\n\nEffet principal : +3 à la perception \n\nEffet secondaire : +1 % à la portée optimale des CME, atténuateurs de détection à distance, perturbateurs d'armement et marqueurs de cible.\n\nEffet de set : +10 % aux bonus des effets secondaires de tous les implants Centurion.", 
+      "de": "Dieser Okularfilter wurde von Wissenschaftlern Mordus für den Einsatz durch ihre Eliteoffiziere modifiziert.\r\n\r\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Bonus auf die optimale Reichweite von ECM-Modulen, Sensorferndämpfern, Waffenstörern und Zielmarkierungsmodulen\r\n\r\nSet-Effekt: 10% Bonus auf die Stärke aller sekundären Effekte von Centurion-Implantaten", 
+      "en-us": "This ocular filter has been modified by Mordus scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +3 bonus to Perception \r\n<b>Secondary Effect:</b> 1% bonus to optimal range of ECM, Remote Sensor Dampers, Weapon Disruptors and Target Painters\r\n<b>Set Effect: </b> 10% bonus to the strength of all Centurion implant secondary effects", 
+      "es": "Este filtro ocular ha sido modificado por científicos de Mordu para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +3 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación al alcance óptimo de las ECM, los atenuadores de sensor remoto, los disruptores de armas y los reveladores de objetivo.\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Centurion.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques de la Légion Mordu pour leurs officiers d'élite.\r\n\r\nEffet principal : +3 à la perception \r\n\r\nEffet secondaire : +1 % à la portée optimale des CME, atténuateurs de détection à distance, perturbateurs d'armement et marqueurs de cible.\r\n\r\nEffet de set : +10 % aux bonus des effets secondaires de tous les implants Centurion.", 
       "ja": "モードゥの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：パーセプションが3 ポイント増加 第2効果： ECM、リモートセンサーダンパー、兵器妨害器、ターゲットペインターの最適射程距離が1％拡大 セット効果： 全てのセンチュリオンインプラントの第2効果が10%増加。", 
       "ko": "이 시각 필터는 모르두 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+3<br><br>보조 효과: ECM, 원격 센서 댐프너, 무기 디스럽터 및 타겟 페인터 최적사거리 1% 증가<br><br>세트 효과: 센츄리온 임플란트 보조 효과 10% 증가", 
-      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными легиона Морду; доработанными имплантатами пользуются элитные сотрудники организации.\n\nОсновной эффект: увеличение характеристики «Восприятие» — на 3 единицы \n\nДополнительный эффект: на 1% увеличивается оптимальная дальность действия генераторов помех системам сопровождения целей, передатчиков помех системам обнаружения целей, станций создания помех системам наводки орудий и систем подсветки целей\n\nСинергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Центурион»", 
-      "zh": "莫德团科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加3 \n\n次要效果：ECM、远程感应抑阻器、武器扰断器和目标标记装置的最佳射程增加1%\n\n套件效果：所有“百夫长”植入体次要效果增加10%"
+      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными легиона Морду; доработанными имплантатами пользуются элитные сотрудники организации.\r\n\r\nОсновной эффект: увеличение характеристики «Восприятие» — на 3 единицы \r\n\r\nДополнительный эффект: на 1% увеличивается оптимальная дальность действия генераторов помех системам сопровождения целей, передатчиков помех системам обнаружения целей, станций создания помех системам наводки орудий и систем подсветки целей\r\n\r\nСинергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Центурион»", 
+      "zh": "莫德团科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加3 \r\n\r\n次要效果：ECM、远程感应抑阻器、武器扰断器和目标标记装置的最佳射程增加1%\r\n\r\n套件效果：所有“百夫长”植入体次要效果增加10%"
     }, 
     "descriptionID": 90871, 
     "groupID": 300, 
@@ -196675,14 +196675,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Thukker-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Bonus auf Wendigkeit \n\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Nomad-Implantaten", 
-      "en-us": "This ocular filter has been modified by Thukker scientists for use by their elite officers.\r\n\r\nPrimary Effect: +3 bonus to Perception \r\n\r\nSecondary Effect: 1% bonus to agility\r\n\r\nSet Effect: 10% bonus to the strength of all Nomad implant secondary effects", 
-      "es": "Los científicos thukkers han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +3 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación a la agilidad.\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Nomad.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques thukker pour leurs officiers d'élite.\n\nEffet principal : bonus de perception : + 3 \n\nEffet secondaire : bonus d'agilité : + 1 %\n\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Nomade.", 
+      "de": "Dieser Okularfilter wurde von Thukker-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Bonus auf Wendigkeit \r\n\r\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Nomad-Implantaten", 
+      "en-us": "This ocular filter has been modified by Thukker scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +3 bonus to Perception \r\n<b>Secondary Effect:</b> 1% bonus to agility\r\n<b>Set Effect:</b> 10% bonus to the strength of all Nomad implant secondary effects", 
+      "es": "Los científicos thukkers han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +3 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación a la agilidad.\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Nomad.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques thukker pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de perception : + 3 \r\n\r\nEffet secondaire : bonus d'agilité : + 1 %\r\n\r\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Nomade.", 
       "ja": "サッカーの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：知覚が3ポイント増加第2効果：機動性が1%増加セット効果：全てのノマッドインプラントの第2効果が10%増加", 
       "ko": "이 시각 필터는 터커 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+3<br><br>보조 효과: 함선 기동성 1% 증가<br><br>세트 효과: 노마드 임플란트 보조 효과 10% 증가", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными племени таккеров; доработанными имплантатами пользуются наилучшие представители племени. Основной эффект: увеличение характеристики «Восприятие» — на 3 единицы Дополнительный эффект: на 1% улучшается маневренность корабля Синергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Номад»", 
-      "zh": "图克尔科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加3 \n\n次要效果：灵活性提高1%\n\n套件效果：所有“游牧者”植入体次要效果增加10%"
+      "zh": "图克尔科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加3 \r\n\r\n次要效果：灵活性提高1%\r\n\r\n套件效果：所有“游牧者”植入体次要效果增加10%"
     }, 
     "descriptionID": 90874, 
     "groupID": 300, 
@@ -196903,14 +196903,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von ORE-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Bonus auf die Reichweite aller Bergbaulaser \n\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Harvest-Implantaten", 
-      "en-us": "This ocular filter has been modified by ORE scientists for use by their elite officers.\r\n\r\nPrimary Effect: +3 bonus to Perception \r\n\r\nSecondary Effect: 1% bonus to the range to all mining lasers\r\n\r\nSet Effect: 10% bonus to the strength of all Harvest implant secondary effects", 
-      "es": "Los científicos de ORE han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +3 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación al alcance de todos los láseres mineros.\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Harvest.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques de l'ORE pour leurs officiers d'élite.\n\nEffet principal : bonus de perception : + 3 \n\nEffet secondaire : augmente de 1 % la portée de tous les lasers d'extraction.\n\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Collecte.", 
+      "de": "Dieser Okularfilter wurde von ORE-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Bonus auf die Reichweite aller Bergbaulaser \r\n\r\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Harvest-Implantaten", 
+      "en-us": "This ocular filter has been modified by ORE scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +3 bonus to Perception \r\n<b>Secondary Effect:</b> 1% bonus to the range to all mining lasers\r\n<b>Set Effect:</b> 10% bonus to the strength of all Harvest implant secondary effects", 
+      "es": "Los científicos de ORE han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +3 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación al alcance de todos los láseres mineros.\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Harvest.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques de l'ORE pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de perception : + 3 \r\n\r\nEffet secondaire : augmente de 1 % la portée de tous les lasers d'extraction.\r\n\r\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Collecte.", 
       "ja": "ORE社の科学者がエリート士官用に改良した接眼レンズフィルター。第第1効果：知覚が3ポイント増加第2効果：全ての採掘レーザーの射程が1%増加セット効果：全てのハーベストインプラントの第2効果が10%増加", 
       "ko": "이 시각 필터는 ORE 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+3<br><br>보조 효과: 채굴 레이저 사거리 1% 증가<br><br>세트 효과: 하베스트 임플란트 보조 효과 10% 증가", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Окраинной Рудной Экспедиции; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Восприятие» — на 3 единицы Дополнительный эффект: на 1% повышается дальность действия всего бурового оборудования Синергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Харвест»", 
-      "zh": "外空联合矿业科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加3 \n\n次要效果：所有采矿激光器的范围增加1%\n\n套件效果：所有“采集”植入体次要效果增加10%"
+      "zh": "外空联合矿业科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加3 \r\n\r\n次要效果：所有采矿激光器的范围增加1%\r\n\r\n套件效果：所有“采集”植入体次要效果增加10%"
     }, 
     "descriptionID": 90873, 
     "groupID": 300, 
@@ -197131,14 +197131,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von den Wissenschaftlern der Sisters of EVE für die Anwendung durch deren Elite-Offiziere modifiziert.\n\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe\n\nSekundärer Effekt: 1% Bonus auf die Scanleistung von Sonden\n\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Virtue-Implantaten.", 
-      "en-us": "This ocular filter has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +3 bonus to Perception \n\nSecondary Effect: 1% bonus to scan strength of probes\n\nSet Effect: 10% bonus to the strength of all Virtue implant secondary effects", 
-      "es": "Las científicas de Sisters of EVE han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +3 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación a la intensidad del escaneo de las sondas.\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Virtue.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques affiliés aux Sisters of Eve pour leurs officiers d'élite.\n\nEffet principal : +3 à la perception \n\nEffet secondaire : augmente de 1% la force de scan des sondes.\n\nEffet de set : +10 % aux bonus des effets secondaires de tous les implants Virtue.", 
-      "ja": "シスターズオブイブの科学者が上級幹部向けに改良した接眼レンズフィルター。\n\n第1効果：知覚が3ポイント増加\n\n第2効果：プローブのスキャン強度が1%増加\n\nセット効果：バーチュインプラントの第2効果が10%増加", 
+      "de": "Dieser Okularfilter wurde von den Wissenschaftlern der Sisters of EVE für die Anwendung durch deren Elite-Offiziere modifiziert.\r\n\r\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe\r\n\r\nSekundärer Effekt: 1% Bonus auf die Scanleistung von Sonden\r\n\r\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Virtue-Implantaten.", 
+      "en-us": "This ocular filter has been modified by Sisters of EVE scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +3 bonus to Perception \r\n<b>Secondary Effect:</b> 1% bonus to scan strength of probes\r\n<b>Set Effect:</b> 10% bonus to the strength of all Virtue implant secondary effects", 
+      "es": "Las científicas de Sisters of EVE han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +3 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación a la intensidad del escaneo de las sondas.\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Virtue.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques affiliés aux Sisters of Eve pour leurs officiers d'élite.\r\n\r\nEffet principal : +3 à la perception \r\n\r\nEffet secondaire : augmente de 1% la force de scan des sondes.\r\n\r\nEffet de set : +10 % aux bonus des effets secondaires de tous les implants Virtue.", 
+      "ja": "シスターズオブイブの科学者が上級幹部向けに改良した接眼レンズフィルター。\r\n\r\n第1効果：知覚が3ポイント増加\r\n\r\n第2効果：プローブのスキャン強度が1%増加\r\n\r\nセット効果：バーチュインプラントの第2効果が10%増加", 
       "ko": "이 시각 필터는 시스터 오브 이브 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+3<br><br>보조 효과: 프로브 스캔 강도 1% 증가<br><br>세트 효과: 버츄 임플란트 보조 효과 10% 증가", 
-      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Конгрегации сестёр-служительниц «Евы»; доработанными имплантатами пользуются элитные сотрудники организации.\n\nОсновной эффект: увеличение характеристики «Восприятие» — на 3 единицы \n\nДополнительный эффект: на 1% повышается чувствительность бортовой аппаратуры разведзондов\n\nСинергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Вёрчу»", 
-      "zh": "姐妹会科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加3 \n\n次要效果：探针扫描强度提高1%\n\n套件效果：所有“美德”植入体次要效果增加10%"
+      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Конгрегации сестёр-служительниц «Евы»; доработанными имплантатами пользуются элитные сотрудники организации.\r\n\r\nОсновной эффект: увеличение характеристики «Восприятие» — на 3 единицы \r\n\r\nДополнительный эффект: на 1% повышается чувствительность бортовой аппаратуры разведзондов\r\n\r\nСинергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Вёрчу»", 
+      "zh": "姐妹会科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加3 \r\n\r\n次要效果：探针扫描强度提高1%\r\n\r\n套件效果：所有“美德”植入体次要效果增加10%"
     }, 
     "descriptionID": 90875, 
     "groupID": 300, 
@@ -197359,14 +197359,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Wissenschaftlern des Syndikats für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Reduktion der Nebenwirkungen von Boostern \n\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Edge-Implantaten", 
-      "en-us": "This ocular filter has been modified by Syndicate scientists for use by their elite officers.\r\n\r\nPrimary Effect: +3 bonus to Perception \r\n\r\nSecondary Effect: 1% reduction to booster side effects\r\n\r\nSet Effect: 10% bonus to the strength of all Edge implant secondary effects", 
-      "es": "Los científicos del Sindicato han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\n\n\nEfecto principal: +3 de bonificación a la percepción. \n\n\n\nEfecto secundario: 1 % de reducción de los efectos secundarios del potenciador.\n\n\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Edge.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques du Syndicate pour leurs officiers d'élite.\n\nEffet principal : bonus de perception : + 3 \n\nEffet secondaire : réduit de 1 % les effets secondaires des boosters.\n\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Avantage.", 
+      "de": "Dieser Okularfilter wurde von Wissenschaftlern des Syndikats für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Reduktion der Nebenwirkungen von Boostern \r\n\r\nSet-Effekt: 10% Bonus auf die Stärke aller sekundärer Effekte von Edge-Implantaten", 
+      "en-us": "This ocular filter has been modified by Syndicate scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +3 bonus to Perception \r\n<b>Secondary Effect:</b> 1% reduction to booster side effects\r\n<b>Set Effect:</b> 10% bonus to the strength of all Edge implant secondary effects", 
+      "es": "Los científicos del Sindicato han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\n\r\n\r\nEfecto principal: +3 de bonificación a la percepción. \r\n\r\n\r\n\r\nEfecto secundario: 1 % de reducción de los efectos secundarios del potenciador.\r\n\r\n\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Edge.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques du Syndicate pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de perception : + 3 \r\n\r\nEffet secondaire : réduit de 1 % les effets secondaires des boosters.\r\n\r\nEffet défini : augmente de 10 % la puissance de tous les effets secondaires de l'implant Avantage.", 
       "ja": "シンジケートの科学者がエリート士官用に改良した接眼レンズフィルター。第第1効果：知覚が3ポイント増加第2効果：ブースターの副作用が1%減少セット効果：全てのエッジインプラントの第二効果が10%増加", 
       "ko": "이 시각 필터는 신디케이트 과학자들이 개량한 엘리트 장교 장비입니다. <br><br>주 효과: 지각력+3<br><br>보조 효과: 부스터 부작용 1% 감소<br><br>세트 효과: 엣지 임플란트 보조 효과 10% 증가", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Интакийского синдиката; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Восприятие» — на 3 единицы Дополнительный эффект: на 1% ослабляются побочные эффекты боевых стимуляторов Синергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Эдж»", 
-      "zh": "辛迪加科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加3 \n\n次要效果：增效剂副作用减少1%\n\n套件效果：所有“强势”植入体次要效果增加10%"
+      "zh": "辛迪加科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加3 \r\n\r\n次要效果：增效剂副作用减少1%\r\n\r\n套件效果：所有“强势”植入体次要效果增加10%"
     }, 
     "descriptionID": 90872, 
     "groupID": 300, 
@@ -216533,7 +216533,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von Industrie-Kommandoschiffen.", 
-      "en-us": "Skill at operating industrial command ships.", 
+      "en-us": "Skill for the operation of industrial command ships.", 
       "es": "Habilidad en el manejo de naves de mando industriales.", 
       "fr": "Compétence liée au pilotage des vaisseaux de commandement industriel.", 
       "ja": "指揮型輸送艦を操作するスキル。", 
@@ -240733,7 +240733,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von strategischen Kreuzern der Amarr.", 
-      "en-us": "Skill at operating Amarr Strategic Cruisers.", 
+      "en-us": "Skill for the operation of Amarr Strategic Cruisers.", 
       "es": "Habilidad en el manejo de cruceros estratégicos amarrianos.", 
       "fr": "Compétence liée au pilotage des croiseurs stratégiques amarr.", 
       "ja": "アマー戦略的巡洋艦を操縦するスキル。", 
@@ -240770,7 +240770,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von strategischen Kreuzern der Caldari.", 
-      "en-us": "Skill at operating Caldari Strategic Cruisers.", 
+      "en-us": "Skill for the operation of Caldari Strategic Cruisers.", 
       "es": "Habilidad en el manejo de cruceros estratégicos caldaris.", 
       "fr": "Compétence liée au pilotage des croiseurs stratégiques caldari.", 
       "ja": "カルダリ戦略的巡洋艦を操作するスキル。", 
@@ -240807,7 +240807,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von strategischen Kreuzern der Gallente.", 
-      "en-us": "Skill at operating Gallente Strategic Cruisers.", 
+      "en-us": "Skill for the operation of Gallente Strategic Cruisers.", 
       "es": "Habilidad en el manejo de cruceros estratégicos gallentes.", 
       "fr": "Compétence liée au pilotage des croiseurs stratégiques gallente.", 
       "ja": "ガレンテ戦略的巡洋艦を操作するスキル。", 
@@ -240844,7 +240844,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von strategischen Kreuzern der Minmatar.", 
-      "en-us": "Skill at operating Minmatar Strategic Cruisers.", 
+      "en-us": "Skill for the operation of Minmatar Strategic Cruisers.", 
       "es": "Habilidad en el manejo de cruceros estratégicos minmatarianos.", 
       "fr": "Compétence liée au pilotage des croiseurs stratégiques minmatar.", 
       "ja": "ミンマター戦略的巡洋艦を操作するスキル。", 
@@ -277361,7 +277361,7 @@
     "mass": 0.0, 
     "metaGroupID": 4, 
     "portionSize": 1, 
-    "published": 0, 
+    "published": 1, 
     "radius": 1.0, 
     "typeID": 31931, 
     "typeName": {
@@ -277424,7 +277424,7 @@
     "mass": 0.0, 
     "metaGroupID": 4, 
     "portionSize": 1, 
-    "published": 0, 
+    "published": 1, 
     "radius": 1.0, 
     "typeID": 31933, 
     "typeName": {
@@ -277526,7 +277526,7 @@
     "mass": 0.0, 
     "metaGroupID": 4, 
     "portionSize": 1, 
-    "published": 0, 
+    "published": 1, 
     "radius": 1.0, 
     "typeID": 31943, 
     "typeName": {
@@ -277590,7 +277590,7 @@
     "mass": 0.0, 
     "metaGroupID": 4, 
     "portionSize": 1, 
-    "published": 0, 
+    "published": 1, 
     "radius": 1.0, 
     "typeID": 31945, 
     "typeName": {
@@ -277862,14 +277862,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Amarr-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +4 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Bonus auf die Sensorstärke des Schiffsradars \n\nSet-Effekt: 15% Bonus auf die Stärke aller sekundärer Effekte von hochgradigen Grail-Implantaten. Der Set-Effekt ist nicht mit denen geringwertiger Grail-Implantate stapelbar.", 
-      "en-us": "This ocular filter has been modified by Amarr scientists for use by their elite officers.\r\n\r\nPrimary Effect: +4 Bonus to Perception\r\n\r\nSecondary Effect: 1% bonus to ship's radar sensor strength\r\n\r\nSet Effect: 15% bonus to the strength of all high-grade Grail implant secondary effects. Set effect not cumulative with low-grade Grail implants", 
-      "es": "Los científicos amarrianos han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +4 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación a la intensidad del sensor de radar de la nave.\n\nEfecto de conjunto: 15 % de bonificación a los efectos secundarios de los implantes Grail de grado alto. El efecto de conjunto no se acumula con los implantes Grail de grado bajo.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques amarr pour leurs officiers d'élite.\n\nEffet principal : bonus de perception : + 4\n\nEffet secondaire : augmente de 1 % la puissance de détection du radar d'un vaisseau.\n\nEffet défini : Augmente de 15 % la puissance de tous les effets secondaires de l'implant Graal de qualité supérieure. L'effet défini n'est pas cumulable avec les implants Graal de qualité inférieure.", 
+      "de": "Dieser Okularfilter wurde von Amarr-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +4 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Bonus auf die Sensorstärke des Schiffsradars \r\n\r\nSet-Effekt: 15% Bonus auf die Stärke aller sekundärer Effekte von hochgradigen Grail-Implantaten. Der Set-Effekt ist nicht mit denen geringwertiger Grail-Implantate stapelbar.", 
+      "en-us": "This ocular filter has been modified by Amarr scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +4 Bonus to Perception\r\n<b>Secondary Effect:</b> 1% bonus to ship's radar sensor strength\r\n<b>Set Effect:</b> 15% bonus to the strength of all high-grade Grail implant secondary effects. Set effect not cumulative with low-grade Grail implants", 
+      "es": "Los científicos amarrianos han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +4 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación a la intensidad del sensor de radar de la nave.\r\n\r\nEfecto de conjunto: 15 % de bonificación a los efectos secundarios de los implantes Grail de grado alto. El efecto de conjunto no se acumula con los implantes Grail de grado bajo.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques amarr pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de perception : + 4\r\n\r\nEffet secondaire : augmente de 1 % la puissance de détection du radar d'un vaisseau.\r\n\r\nEffet défini : Augmente de 15 % la puissance de tous les effets secondaires de l'implant Graal de qualité supérieure. L'effet défini n'est pas cumulable avec les implants Graal de qualité inférieure.", 
       "ja": "アマーの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：知覚が4ポイント増加第2効果：艦船の電波センサー強度が1%ポイント増加セット効果：全てのハイグレードグレイルインプラントの第2効果が15%増加。セット効果はローグレードグレイルインプラントとは加算されない", 
       "ko": "이 시각 필터는 아마르 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+4<br><br>보조 효과: 함선의 레이더 센서 강도 1% 증가<br><br>세트 효과: 상급 그레일 임플란트 보조 효과 15% 증가 하급 그레일 임플란트와 세트 효과가 중첩되지 않습니다.", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Амаррской Империи; доработанными имплантатами пользуются элитные сотрудники сверхдержавы. Основной эффект: увеличение характеристики «Восприятие» — на 4 единицы Дополнительный эффект: на 1% увеличивается эффективность радарной системы Синергетический эффект: на 15% усиливаются все дополнительные эффекты имплантатов серии «Грааль» той же категории качества. Синергия с имплантатами серии «Грааль» низшей категории качества отсутствует.", 
-      "zh": "艾玛科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加4\n\n次要效果：舰船的雷达感应强度提高1%\n\n套件效果：所有高级“圣杯”植入体次要效果增加15%。套件效果不与低级“圣杯”植入体叠加"
+      "zh": "艾玛科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加4\r\n\r\n次要效果：舰船的雷达感应强度提高1%\r\n\r\n套件效果：所有高级“圣杯”植入体次要效果增加15%。套件效果不与低级“圣杯”植入体叠加"
     }, 
     "descriptionID": 92557, 
     "groupID": 300, 
@@ -278159,14 +278159,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Caldari-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +4 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Bonus auf die gravimetrische Sensorstärke des Schiffs \n\nSet-Effekt: 15% Bonus auf die Stärke aller sekundärer Effekte von hochgradigen Talon-Implantaten. Der Set-Effekt ist nicht mit denen geringwertiger Talon-Implantate stapelbar.", 
-      "en-us": "This ocular filter has been modified by Caldari scientists for use by their elite officers. \r\n\r\nPrimary Effect: +4 bonus to Perception\r\n\r\nSecondary Effect: 1% bonus to ship's gravimetric sensor strength\r\n\r\nSet Effect: 15% bonus to the strength of all high-grade Talon implant secondary effects. Set effect not cumulative with low-grade Talon implants", 
-      "es": "Los científicos caldaris han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +4 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación a la intensidad del sensor gravimétrico de la nave.\n\nEfecto de conjunto: 15 % de bonificación a la intensidad de todos los efectos secundarios de los implantes Talon de grado alto. El efecto de conjunto no se acumula con los implantes Talon de grado bajo.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques caldari pour leurs officiers d'élite. \n\nEffet principal : bonus de perception : + 4\n\nEffet secondaire : augmente de 1 % la puissance de détection gravimétrique d'un vaisseau.\n\nEffet défini : augmente de 15 % la puissance de tous les effets secondaires de l'implant Griffe de qualité supérieure. L'effet défini n'est pas cumulable avec les implants Griffe de qualité inférieure.", 
+      "de": "Dieser Okularfilter wurde von Caldari-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +4 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Bonus auf die gravimetrische Sensorstärke des Schiffs \r\n\r\nSet-Effekt: 15% Bonus auf die Stärke aller sekundärer Effekte von hochgradigen Talon-Implantaten. Der Set-Effekt ist nicht mit denen geringwertiger Talon-Implantate stapelbar.", 
+      "en-us": "This ocular filter has been modified by Caldari scientists for use by their elite officers. \r\n\r\n<b>Primary Effect:</b> +4 bonus to Perception\r\n<b>Secondary Effect:</b> 1% bonus to ship's gravimetric sensor strength\r\n<b>Set Effect:</b> 15% bonus to the strength of all high-grade Talon implant secondary effects. Set effect not cumulative with low-grade Talon implants", 
+      "es": "Los científicos caldaris han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +4 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación a la intensidad del sensor gravimétrico de la nave.\r\n\r\nEfecto de conjunto: 15 % de bonificación a la intensidad de todos los efectos secundarios de los implantes Talon de grado alto. El efecto de conjunto no se acumula con los implantes Talon de grado bajo.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques caldari pour leurs officiers d'élite. \r\n\r\nEffet principal : bonus de perception : + 4\r\n\r\nEffet secondaire : augmente de 1 % la puissance de détection gravimétrique d'un vaisseau.\r\n\r\nEffet défini : augmente de 15 % la puissance de tous les effets secondaires de l'implant Griffe de qualité supérieure. L'effet défini n'est pas cumulable avec les implants Griffe de qualité inférieure.", 
       "ja": "カルダリの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：知覚が4ポイント増加第2効果：艦船の重力センサー強度が1%増加 セット効果：全てのハイグレードタロンインプラントの第2効果が15%増加。セット効果はローグレードタロンインプラントとは加算されない", 
       "ko": "이 시각 필터는 칼다리 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+4<br><br>보조 효과: 함선의 중력장 센서 강도 1% 증가<br><br>세트 효과: 상급 탈론 임플란트 보조 효과 15% 증가 하급 탈론 임플란트와 효과가 중첩되지 않습니다.", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Государства Калдари; доработанными имплантатами пользуются элитные сотрудники сверхдержавы. Основной эффект: увеличение характеристики «Восприятие» — на 4 единицы Дополнительный эффект: на 1% увеличивается эффективность гравиметрической системы Синергетический эффект: на 15% усиливаются все дополнительные эффекты имплантатов серии «Тэлон» той же категории качества. Синергия с имплантатами серии «Тэлон» низшей категории качества отсутствует.", 
-      "zh": "加达里科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。 \n\n主要效果：感知属性值增加4\n\n次要效果：舰船的引力感应强度提高1%\n\n套件效果：所有高级“魔爪”植入体次要效果增加15%。套件效果不与低级“魔爪”植入体叠加"
+      "zh": "加达里科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。 \r\n\r\n主要效果：感知属性值增加4\r\n\r\n次要效果：舰船的引力感应强度提高1%\r\n\r\n套件效果：所有高级“魔爪”植入体次要效果增加15%。套件效果不与低级“魔爪”植入体叠加"
     }, 
     "descriptionID": 92564, 
     "groupID": 300, 
@@ -278387,14 +278387,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Gallente-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +4 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Bonus auf die magnetometrische Sensorstärke des Schiffs \n\nSet-Effekt: 15% Bonus auf die Stärke aller sekundärer Effekte von hochgradigen Spur-Implantaten. Der Set-Effekt ist nicht mit denen geringwertiger Spur-Implantate stapelbar.", 
-      "en-us": "This ocular filter has been modified by Gallente scientists for use by their elite officers. \r\n\r\nPrimary Effect: +4 bonus to Perception\r\n\r\nSecondary Effect: 1% bonus to ship's magnetometric sensor strength\r\n\r\nSet Effect: 15% bonus to the strength of all high-grade Spur implant secondary effects. Set effect not cumulative with low-grade Spur implants", 
-      "es": "Los científicos gallentes han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +4 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación a la intensidad de los sensores magnetométricos de la nave.\n\nEfecto de conjunto: 15 % de bonificación a los efectos secundarios de los implantes Spur de grado alto. El efecto de conjunto no se acumula con los implantes Spur de grado bajo.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques gallente pour leurs officiers d'élite. \n\nEffet principal : bonus de perception : + 4\n\nEffet secondaire : augmente de 1 % la puissance de détection magnétométrique d'un vaisseau.\n\nEffet défini : augmente de 15 % la puissance de tous les effets secondaires de l'implant Éperon de qualité supérieure. L'effet défini n'est pas cumulable avec les implants Éperon de qualité inférieure.", 
+      "de": "Dieser Okularfilter wurde von Gallente-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +4 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Bonus auf die magnetometrische Sensorstärke des Schiffs \r\n\r\nSet-Effekt: 15% Bonus auf die Stärke aller sekundärer Effekte von hochgradigen Spur-Implantaten. Der Set-Effekt ist nicht mit denen geringwertiger Spur-Implantate stapelbar.", 
+      "en-us": "This ocular filter has been modified by Gallente scientists for use by their elite officers. \r\n\r\n<b>Primary Effect:</b> +4 bonus to Perception\r\n<b>Secondary Effect:</b> 1% bonus to ship's magnetometric sensor strength\r\n<b>Set Effect:</b> 15% bonus to the strength of all high-grade Spur implant secondary effects. Set effect not cumulative with low-grade Spur implants", 
+      "es": "Los científicos gallentes han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +4 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación a la intensidad de los sensores magnetométricos de la nave.\r\n\r\nEfecto de conjunto: 15 % de bonificación a los efectos secundarios de los implantes Spur de grado alto. El efecto de conjunto no se acumula con los implantes Spur de grado bajo.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques gallente pour leurs officiers d'élite. \r\n\r\nEffet principal : bonus de perception : + 4\r\n\r\nEffet secondaire : augmente de 1 % la puissance de détection magnétométrique d'un vaisseau.\r\n\r\nEffet défini : augmente de 15 % la puissance de tous les effets secondaires de l'implant Éperon de qualité supérieure. L'effet défini n'est pas cumulable avec les implants Éperon de qualité inférieure.", 
       "ja": "ガレンテの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：知覚が4ポイント増加第2効果：艦船の磁力センサー強度が1%増加セット効果：全てのハイグレードスプールインプラントの第2効果が15%増加。セット効果はローグレードスプールインプラントとは加算されない", 
       "ko": "이 시각 필터는 갈란테 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+4<br><br>보조 효과: 함선의 자기장 센서 강도 1% 증가<br><br>세트 효과: 상급 스펄 임플란트 보조 효과 15% 증가 하급 스펄 임플란트와 세트 효과가 중첩되지 않습니다.", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Галлентской Федерации; доработанными имплантатами пользуются элитные сотрудники сверхдержавы. Основной эффект: увеличение характеристики «Восприятие» — на 4 единицы Дополнительный эффект: на 1% увеличивается эффективность магнитометрической системы Синергетический эффект: на 15% усиливаются все дополнительные эффекты имплантатов серии «Шпора» той же категории качества. Синергия с имплантатами серии «Шпора» низшей категории качества отсутствует.", 
-      "zh": "盖伦特科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。 \n\n主要效果：感知属性值增加4\n\n次要效果：舰船的磁力感应强度提高1%\n\n套件效果：所有高级“马刺”植入体次要效果增加15%。套件效果不与低级“马刺”植入体叠加"
+      "zh": "盖伦特科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。 \r\n\r\n主要效果：感知属性值增加4\r\n\r\n次要效果：舰船的磁力感应强度提高1%\r\n\r\n套件效果：所有高级“马刺”植入体次要效果增加15%。套件效果不与低级“马刺”植入体叠加"
     }, 
     "descriptionID": 92563, 
     "groupID": 300, 
@@ -278615,14 +278615,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Minmatar-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +4 Bonus auf Auffassungsgabe\n\nSekundärer Effekt: 1% Bonus auf die Ladar-Sensorstärke des Schiffs\n\nSet-Effekt: 15% Bonus auf die Stärke aller sekundärer Effekte von hochgradigen Jackal-Implantaten Der Set-Effekt ist nicht mit denen geringwertiger Jackal-Implantate stapelbar.", 
-      "en-us": "This ocular filter has been modified by Minmatar scientists for use by their elite officers. \n\nPrimary Effect: +4 bonus to Perception\n\nSecondary Effect: 1% bonus to ship's Ladar sensor strength\n\nSet Effect: 15% bonus to the strength of all high-grade Jackal implant secondary effects. Set effect not cumulative with low-grade Jackal implants", 
-      "es": "Los científicos minmatarianos han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +4 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación a la intensidad de los sensores lidar de la nave.\n\nEfecto de conjunto: 15 % de bonificación a los efectos secundarios de los implantes Jackal de grado alto. El efecto de conjunto no se acumula con los implantes Jackal de grado bajo.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques minmatar pour leurs officiers d'élite. \n\nEffet principal : bonus de perception : + +4\n\nEffet secondaire : augmente de 1% la puissance de détection Ladar d'un vaisseau.\n\nEffet défini : Augmente de 15% la puissance de tous les effets secondaires de l'implant Chacal de qualité supérieure. L'effet défini n'est pas cumulable avec les implants Chacal de qualité inférieure.", 
-      "ja": "ミンマターの科学者がエリート士官用に改良した接眼レンズフィルター。\n\t\t\n第1効果：パーセプションが4ポイント増加\n\n第2効果：艦船の光学センサー強度が1%増加\n\nセット効果：全てのハイグレードジャッカルインプラントの第2効果が15%増加。セット効果はローグレードジャッカルインプラントとは加算されない", 
+      "de": "Dieser Okularfilter wurde von Minmatar-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +4 Bonus auf Auffassungsgabe\r\n\r\nSekundärer Effekt: 1% Bonus auf die Ladar-Sensorstärke des Schiffs\r\n\r\nSet-Effekt: 15% Bonus auf die Stärke aller sekundärer Effekte von hochgradigen Jackal-Implantaten Der Set-Effekt ist nicht mit denen geringwertiger Jackal-Implantate stapelbar.", 
+      "en-us": "This ocular filter has been modified by Minmatar scientists for use by their elite officers. \r\n\r\n<b>Primary Effect:</b> +4 bonus to Perception\r\n<b>Secondary Effect:</b> 1% bonus to ship's Ladar sensor strength\r\n<b>Set Effect:</b> 15% bonus to the strength of all high-grade Jackal implant secondary effects. Set effect not cumulative with low-grade Jackal implants", 
+      "es": "Los científicos minmatarianos han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +4 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación a la intensidad de los sensores lidar de la nave.\r\n\r\nEfecto de conjunto: 15 % de bonificación a los efectos secundarios de los implantes Jackal de grado alto. El efecto de conjunto no se acumula con los implantes Jackal de grado bajo.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques minmatar pour leurs officiers d'élite. \r\n\r\nEffet principal : bonus de perception : + +4\r\n\r\nEffet secondaire : augmente de 1% la puissance de détection Ladar d'un vaisseau.\r\n\r\nEffet défini : Augmente de 15% la puissance de tous les effets secondaires de l'implant Chacal de qualité supérieure. L'effet défini n'est pas cumulable avec les implants Chacal de qualité inférieure.", 
+      "ja": "ミンマターの科学者がエリート士官用に改良した接眼レンズフィルター。\r\n\t\t\r\n第1効果：パーセプションが4ポイント増加\r\n\r\n第2効果：艦船の光学センサー強度が1%増加\r\n\r\nセット効果：全てのハイグレードジャッカルインプラントの第2効果が15%増加。セット効果はローグレードジャッカルインプラントとは加算されない", 
       "ko": "이 시각 필터는 민마타 과학자들이 개량한 엘리트 장교 전용 장비입니다.<br><br>주 효과: 지각력+4<br><br>보조 효과: 함선의 라이다 센서 강도 1% 증가<br><br>세트 효과: 상급 자칼 임플란트 보조 효과 15% 증가 하급 자칼 임플란트와 세트 효과가 중첩되지 않습니다.", 
-      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Республики Минматар; доработанными имплантатами пользуются элитные сотрудники сверхдержавы.<br> \n\nОсновной эффект: увеличение характеристики «Восприятие» — на 4 единицы<br>\n\nДополнительный эффект: на 1% увеличивается эффективность ладарной системы<br>\n\nСинергетический эффект: на 15% усиливаются все дополнительные эффекты имплантатов серии «Шакал» той же категории качества. Синергия с имплантатами серии «Шакал» низшей категории качества отсутствует.", 
-      "zh": "米玛塔尔科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。 \n\n主要效果：感知属性值增加4\n\n次要效果：舰船的光雷达感应强度提高1%\n\n套件效果：所有高级“豺狼”植入体次要效果增加15%。套件效果不与低级“豺狼”植入体叠加"
+      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Республики Минматар; доработанными имплантатами пользуются элитные сотрудники сверхдержавы.<br> \r\n\r\nОсновной эффект: увеличение характеристики «Восприятие» — на 4 единицы<br>\r\n\r\nДополнительный эффект: на 1% увеличивается эффективность ладарной системы<br>\r\n\r\nСинергетический эффект: на 15% усиливаются все дополнительные эффекты имплантатов серии «Шакал» той же категории качества. Синергия с имплантатами серии «Шакал» низшей категории качества отсутствует.", 
+      "zh": "米玛塔尔科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。 \r\n\r\n主要效果：感知属性值增加4\r\n\r\n次要效果：舰船的光雷达感应强度提高1%\r\n\r\n套件效果：所有高级“豺狼”植入体次要效果增加15%。套件效果不与低级“豺狼”植入体叠加"
     }, 
     "descriptionID": 92558, 
     "groupID": 300, 
@@ -281465,14 +281465,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Amarr-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert.\n\n\n\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe\n\n\n\nSekundärer Effekt: Verleiht bemannten Schiffen 1 zusätzlichen Punkt in Radar-Sensorstärke", 
-      "en-us": "This ocular filter has been modified by Amarr scientists for use by their elite officers.\r\n\r\nPrimary Effect: +2 Bonus to Perception\r\n\r\nSecondary Effect: Adds an additional 1 point of radar sensor strength to piloted ship", 
-      "es": "Los científicos amarrianos han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +2 de bonificación a la percepción.\n\nEfecto secundario: Añade 1 punto adicional a la intensidad de los sensores de radar de la nave pilotada.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques amarr pour leurs officiers d'élite.\n\n\n\nEffet principal : +2 à la perception\n\n\n\nEffet supplémentaire : +1 à la puissance de détection radar du vaisseau piloté.", 
+      "de": "Dieser Okularfilter wurde von Amarr-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert.\r\n\r\n\r\n\r\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe\r\n\r\n\r\n\r\nSekundärer Effekt: Verleiht bemannten Schiffen 1 zusätzlichen Punkt in Radar-Sensorstärke", 
+      "en-us": "This ocular filter has been modified by Amarr scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +2 Bonus to Perception\r\n<b>Secondary Effect:</b> Adds an additional 1 point of radar sensor strength to piloted ship", 
+      "es": "Los científicos amarrianos han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +2 de bonificación a la percepción.\r\n\r\nEfecto secundario: Añade 1 punto adicional a la intensidad de los sensores de radar de la nave pilotada.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques amarr pour leurs officiers d'élite.\r\n\r\n\r\n\r\nEffet principal : +2 à la perception\r\n\r\n\r\n\r\nEffet supplémentaire : +1 à la puissance de détection radar du vaisseau piloté.", 
       "ja": "アマーの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：パーセプションが2 ポイント増加 第2効果： 有人艦船のレーダーセンサー強度が1ポイント増加", 
       "ko": "이 시각 필터는 아마르 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+2<br><br>보조 효과: 함선의 레이더 센서 강도 +1", 
-      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Амаррской Империи; доработанными имплантатами пользуются элитные сотрудники сверхдержавы.\n\n\n\nОсновной эффект: увеличение характеристики «Восприятие» — на 2 единицы\n\n\n\nДополнительный эффект: на 1 увеличивается эффективность радарных систем сопровождения целей пилотируемого корабля.", 
-      "zh": "艾玛科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n\n\n主要效果：感知属性值增加2\n\n\n\n次要效果：舰船的雷达感应强度增加1"
+      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Амаррской Империи; доработанными имплантатами пользуются элитные сотрудники сверхдержавы.\r\n\r\n\r\n\r\nОсновной эффект: увеличение характеристики «Восприятие» — на 2 единицы\r\n\r\n\r\n\r\nДополнительный эффект: на 1 увеличивается эффективность радарных систем сопровождения целей пилотируемого корабля.", 
+      "zh": "艾玛科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n\r\n\r\n主要效果：感知属性值增加2\r\n\r\n\r\n\r\n次要效果：舰船的雷达感应强度增加1"
     }, 
     "descriptionID": 92559, 
     "groupID": 300, 
@@ -281689,14 +281689,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Gallente-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\n\n\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe\n\n\n\nSekundärer Effekt: Verleiht bemannten Schiffen 1 zusätzlichen Punkt in magnetomentrischer Sensorstärke", 
-      "en-us": "This ocular filter has been modified by Gallente scientists for use by their elite officers. \r\n\r\nPrimary Effect: +2 Bonus to Perception\r\n\r\nSecondary Effect: Adds an additional 1 point of magnetometric sensor strength to piloted ship", 
-      "es": "Los científicos gallentes han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +2 de bonificación a la percepción.\n\nEfecto secundario: Añade 1 punto adicional a la intensidad de los sensores magnetométricos de la nave pilotada.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques gallente pour leurs officiers d'élite. \n\n\n\nEffet principal : +2 à la perception\n\n\n\nEffet supplémentaire : +1 à la puissance de détection magnétométrique du vaisseau piloté.", 
+      "de": "Dieser Okularfilter wurde von Gallente-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\n\r\n\r\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe\r\n\r\n\r\n\r\nSekundärer Effekt: Verleiht bemannten Schiffen 1 zusätzlichen Punkt in magnetomentrischer Sensorstärke", 
+      "en-us": "This ocular filter has been modified by Gallente scientists for use by their elite officers. \r\n\r\n<b>Primary Effect:</b> +2 Bonus to Perception\r\n<b>Secondary Effect:</b> Adds an additional 1 point of magnetometric sensor strength to piloted ship", 
+      "es": "Los científicos gallentes han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +2 de bonificación a la percepción.\r\n\r\nEfecto secundario: Añade 1 punto adicional a la intensidad de los sensores magnetométricos de la nave pilotada.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques gallente pour leurs officiers d'élite. \r\n\r\n\r\n\r\nEffet principal : +2 à la perception\r\n\r\n\r\n\r\nEffet supplémentaire : +1 à la puissance de détection magnétométrique du vaisseau piloté.", 
       "ja": "ガレンテの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：パーセプションが2 ポイント増加 第2効果： 有人艦船の磁気センサー強度が1ポイント増加", 
       "ko": "이 시각 필터는 갈란테 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+2<br><br>보조 효과: 함선의 자기장 센서 강도 +1", 
-      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Галлентской Федерации; доработанными имплантатами пользуются элитные сотрудники сверхдержавы. \n\n\n\nОсновной эффект: увеличение характеристики «Восприятие» — на 2 единицы\n\n\n\nДополнительный эффект: на 1 увеличивается эффективность магнитометрических систем сопровождения целей пилотируемого корабля.", 
-      "zh": "盖伦特科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。 \n\n\n\n主要效果：感知属性值增加2\n\n\n\n次要效果：舰船的磁力感应强度增加1"
+      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Галлентской Федерации; доработанными имплантатами пользуются элитные сотрудники сверхдержавы. \r\n\r\n\r\n\r\nОсновной эффект: увеличение характеристики «Восприятие» — на 2 единицы\r\n\r\n\r\n\r\nДополнительный эффект: на 1 увеличивается эффективность магнитометрических систем сопровождения целей пилотируемого корабля.", 
+      "zh": "盖伦特科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。 \r\n\r\n\r\n\r\n主要效果：感知属性值增加2\r\n\r\n\r\n\r\n次要效果：舰船的磁力感应强度增加1"
     }, 
     "descriptionID": 92561, 
     "groupID": 300, 
@@ -281879,14 +281879,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Caldari-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\n\n\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe\n\n\n\nSekundärer Effekt: Verleiht bemannten Schiffen 1 zusätzlichen Punkt in gravimetrischer Sensorstärke", 
-      "en-us": "This ocular filter has been modified by Caldari scientists for use by their elite officers. \r\n\r\nPrimary Effect: +2 Bonus to Perception\r\n\r\nSecondary Effect: Adds an additional 1 point of gravimetric sensor strength to piloted ship", 
-      "es": "Los científicos caldaris han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +2 de bonificación a la percepción.\n\nEfecto secundario: 1 punto adicional a la intensidad del sensor gravimétrico de la nave pilotada.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques caldari pour leurs officiers d'élite. \n\n\n\nEffet principal : +2 à la perception\n\n\n\nEffet supplémentaire : +1 à la puissance de détection gravimétrique du vaisseau piloté.", 
+      "de": "Dieser Okularfilter wurde von Caldari-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\n\r\n\r\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe\r\n\r\n\r\n\r\nSekundärer Effekt: Verleiht bemannten Schiffen 1 zusätzlichen Punkt in gravimetrischer Sensorstärke", 
+      "en-us": "This ocular filter has been modified by Caldari scientists for use by their elite officers. \r\n\r\n<b>Primary Effect:</b> +2 Bonus to Perception\r\n<b>Secondary Effect:</b> Adds an additional 1 point of gravimetric sensor strength to piloted ship", 
+      "es": "Los científicos caldaris han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +2 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 punto adicional a la intensidad del sensor gravimétrico de la nave pilotada.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques caldari pour leurs officiers d'élite. \r\n\r\n\r\n\r\nEffet principal : +2 à la perception\r\n\r\n\r\n\r\nEffet supplémentaire : +1 à la puissance de détection gravimétrique du vaisseau piloté.", 
       "ja": "カルダリの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：パーセプションが2 ポイント増加 第2効果： 有人艦船の重力センサー強度が1ポイント増加", 
       "ko": "이 시각 필터는 칼다리 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+2<br><br>보조 효과: 함선의 중력장 센서 강도 +1", 
-      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Государства Калдари; доработанными имплантатами пользуются элитные сотрудники сверхдержавы. \n\n\n\nОсновной эффект: увеличение характеристики «Восприятие» — на 2 единицы\n\n\n\nДополнительный эффект: на 1 увеличивается эффективность гравиметрических систем сопровождения целей пилотируемого корабля.", 
-      "zh": "加达里科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。 \n\n\n\n主要效果：感知属性值增加2\n\n\n\n次要效果：舰船的引力感应强度增加1"
+      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Государства Калдари; доработанными имплантатами пользуются элитные сотрудники сверхдержавы. \r\n\r\n\r\n\r\nОсновной эффект: увеличение характеристики «Восприятие» — на 2 единицы\r\n\r\n\r\n\r\nДополнительный эффект: на 1 увеличивается эффективность гравиметрических систем сопровождения целей пилотируемого корабля.", 
+      "zh": "加达里科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。 \r\n\r\n\r\n\r\n主要效果：感知属性值增加2\r\n\r\n\r\n\r\n次要效果：舰船的引力感应强度增加1"
     }, 
     "descriptionID": 92562, 
     "groupID": 300, 
@@ -282069,14 +282069,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Minmatar-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\n\n\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe\n\n\n\nSekundärer Effekt: Verleiht bemannten Schiffen 1 zusätzlichen Punkt in Ladar-Sensorstärke", 
-      "en-us": "This ocular filter has been modified by Minmatar scientists for use by their elite officers. \r\n\r\nPrimary Effect: +2 Bonus to Perception\r\n\r\nSecondary Effect: Adds an additional 1 point of ladar sensor strength to piloted ship", 
-      "es": "Los científicos minmatarianos han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +2 de bonificación a la percepción.\n\nEfecto secundario: 1 punto adicional a la intensidad de los sensores lidar de la nave pilotada.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques minmatar pour leurs officiers d'élite. \n\n\n\nEffet principal : +2 à la perception\n\n\n\nEffet supplémentaire : +1 à la puissance de détection ladar du vaisseau piloté.", 
+      "de": "Dieser Okularfilter wurde von Minmatar-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\n\r\n\r\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe\r\n\r\n\r\n\r\nSekundärer Effekt: Verleiht bemannten Schiffen 1 zusätzlichen Punkt in Ladar-Sensorstärke", 
+      "en-us": "This ocular filter has been modified by Minmatar scientists for use by their elite officers. \r\n\r\n<b>Primary Effect:</b> +2 Bonus to Perception\r\n<b>Secondary Effect:</b> Adds an additional 1 point of ladar sensor strength to piloted ship", 
+      "es": "Los científicos minmatarianos han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +2 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 punto adicional a la intensidad de los sensores lidar de la nave pilotada.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques minmatar pour leurs officiers d'élite. \r\n\r\n\r\n\r\nEffet principal : +2 à la perception\r\n\r\n\r\n\r\nEffet supplémentaire : +1 à la puissance de détection ladar du vaisseau piloté.", 
       "ja": "ミンマターの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：パーセプションが2 ポイント増加 第2効果： 有人艦船の光学センサー強度が1ポイント増加", 
       "ko": "이 시각 필터는 민마타 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+2<br><br>보조 효과: 함선의 라이다 센서 강도 +1", 
-      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Республики Минматар; доработанными имплантатами пользуются элитные сотрудники сверхдержавы. \n\n\n\nОсновной эффект: увеличение характеристики «Восприятие» — на 2 единицы\n\n\n\nДополнительный эффект: на 1 увеличивается эффективность ладарных систем сопровождения целей пилотируемого корабля.", 
-      "zh": "米玛塔尔科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。 \n\n\n\n主要效果：感知属性值增加2\n\n\n\n次要效果：舰船的光雷达感应强度增加1"
+      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Республики Минматар; доработанными имплантатами пользуются элитные сотрудники сверхдержавы. \r\n\r\n\r\n\r\nОсновной эффект: увеличение характеристики «Восприятие» — на 2 единицы\r\n\r\n\r\n\r\nДополнительный эффект: на 1 увеличивается эффективность ладарных систем сопровождения целей пилотируемого корабля.", 
+      "zh": "米玛塔尔科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。 \r\n\r\n\r\n\r\n主要效果：感知属性值增加2\r\n\r\n\r\n\r\n次要效果：舰船的光雷达感应强度增加1"
     }, 
     "descriptionID": 92560, 
     "groupID": 300, 
@@ -293205,14 +293205,14 @@
     "basePrice": 500000.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Erhöht die Kontrolle über, sowie den Fluss zwischen Nanomembranen, die mit wechselnder Resistenz auf Schaden reagieren.\n\n\n\nVerringert die Zykluszeit reaktiver Panzerungshärter, Flex-Panzerungshärter und Flex-Schildhärter um 10% je Skillstufe und den Energiespeicherverbrauch um 15% je Skillstufe.", 
-      "en-us": "Improves control over, and flow between, nano membranes that react to damage by shifting resistances.\r\n\r\nReduces cycle time of Reactive Armor Hardeners, Flex Armor Hardeners and Flex Shield Hardeners by 10% per level and capacitor need by 15% per level.", 
-      "es": "Al cambiar las resistencias mejora el control sobre el flujo entre las nanomembranas que reaccionan al daño.\n\n\n\nReduce el tiempo de ciclo de los endurecedores de blindaje reactivos, además de los de blindaje y escudo flexibles un 10 % por nivel y la necesidad del condensador un 15 % por nivel.", 
-      "fr": "Stimule le flux entre les nanomembranes qui permutent de résistance en fonction du type de dégâts infligés par l'ennemi.\n\n\n\nRéduit le temps de cycle des renforcements de blindage réactifs, des renforcements de blindage adaptatifs et des renforcements de bouclier adaptatifs de 10 % par niveau, et diminue leur consommation énergétique de 15 % par niveau.", 
-      "ja": "ナノ膜のコントロールおよび巡りを改善し、レジスタンスをシフトすることでダメージに対応する。レベル上昇ごとにリアクティブアーマーハードナー、フレックスアーマーハードナー、フレックスシールドハードナーのサイクル時間を10%、キャパシタ消費を15%減少させる。", 
-      "ko": "나노 멤브레인에 대한 제어 및 흐름을 개선함으로써 저항력 변환에 대한 유동성을 향상합니다. <br><br>매 레벨마다 반응성 장갑 강화장치, 다목적 장갑 강화장치, 다목적 실드 강화장치의 사이클 시간 10% 감소 및 캐패시터 사용량 15% 감소", 
-      "ru": "Общее понимание принципов работы наномембран,  профилирующих обеспечиваемую ими сопротивляемость бронезащиты корабля воздействиям различных типов в ответ на эти воздействия.\n\n\n\nЗа каждую степень освоения навыка: на 15% сокращается потребление энергии накопителя системами укрепления брони с автонастройкой, программируемыми системами укрепления брони, а также программируемыми активными модуляторами щитов; кроме того, на 10% сокращается продолжительность их рабочего цикла.", 
-      "zh": "增强了纳米薄膜的流动性与可控性，使得它能更好地根据受到的伤害调整抗性类型。\n\n每升一级，反应式装甲增强器、弯曲装甲增强器和弯曲护盾增强器的循环时间降低10%，电容需求降低15%。"
+      "de": "Verbessert die Kontrolle über und den Fluss zwischen Nanomembranen, die durch Veränderung ihrer Resistenzen auf Schaden reagieren.\r\n\r\nVerringert die Durchlaufzeit von reaktiven Panzerungshärtern, reaktiven Schildhärtern, Flex-Panzerungshärtern und Flex-Schildhärtern um 10 % pro Skillstufe sowie den Energiespeicherverbrauch um 15 % pro Skillstufe.", 
+      "en-us": "Improves control over, and flow between, nano membranes that react to damage by shifting resistances.\r\n\r\nReduces cycle time of Reactive Armor Hardeners, Reactive Shield Hardeners, Flex Armor Hardeners and Flex Shield Hardeners by 10% per level and capacitor need by 15% per level.", 
+      "es": "Al cambiar las resistencias mejora el control sobre el flujo entre las nanomembranas que reaccionan al daño.\r\n\r\nReduce el tiempo de ciclo de los endurecedores de blindaje y de escudo reactivos, además de los de blindaje y escudo flexibles un 10 % por nivel y la necesidad del condensador un 15 % por nivel.", 
+      "fr": "Améliore le contrôle et le flux entre les nanomembranes qui réagissent aux dégâts en modifiant leurs résistances.\r\n\r\nRéduit le temps de cycle des renforcements de blindage réactifs, des renforcements de bouclier réactifs, des renforcements de blindage FLEX et des renforcements de bouclier FLEX de 10 % par niveau, et les besoins énergétiques du capaciteur de 15 % par niveau.", 
+      "ja": "ダメージに反応してレジスタンスを変化させるナノ膜の制御性と、ナノ膜間の流れを改善する。\r\n\r\nレベルごとに、リアクティブアーマーハードナー、リアクティブシールドハードナー、フレックスアーマーハードナー、フレックスシールドハードナーのサイクル時間を10%短縮し、キャパシタ消費量を15%削減する。", 
+      "ko": "나노 멤브레인에 대한 제어 및 흐름을 개선함으로써 저항력 변환에 대한 유동성을 향상합니다.\r\n\r\n매 레벨마다 반응성 장갑 강화장치, 반응성 실드 강화장치, 다목적 장갑 강화장치, 다목적 실드 강화장치의 사이클 시간 10% 감소 및 캐패시터 사용량 15% 감소", 
+      "ru": "Оптимизирует управление наномембранами, которые меняют тип сопротивления в зависимости от получаемого урона, а также взаимодействие между ними.\r\n\r\nСокращает время цикла реактивных укрепителей брони, реактивных модуляторов щитов, гибких укрепителей брони и гибких модуляторов щитов на 10% за уровень и снижает расход энергии накопителя на 15% за уровень.", 
+      "zh": "增强了纳米薄膜的流动性与可控性，使其能更好地根据受到的伤害调整抗性类型。每升一级，反应式装甲增强器、反应式护盾增强系统、弯曲装甲增强器和弯曲护盾增强系统的循环周期缩短10%，电容需求降低15%。"
     }, 
     "descriptionID": 279315, 
     "groupID": 1216, 
@@ -296376,7 +296376,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Fertigkeit zur Handhabung von ORE-Fregatten für den Bergbau", 
-      "en-us": "Skill at operating ORE Mining Frigates.", 
+      "en-us": "Skill for the operation of ORE Mining Frigates.", 
       "es": "Habilidad en el manejo de fragatas mineras de ORE.", 
       "fr": "Compétence liée à l'utilisation des frégate d'extraction minière ORE.", 
       "ja": "ORE採掘フリゲートの操縦スキル。", 
@@ -300778,7 +300778,7 @@
       "ja": "ヘマトスは現存するブラッドレイダー艦としては最小級だが、その姿が出遭った獲物に与える恐怖は決して小さくない。うかつにも射程内に踏みこんだ獲物を、蜘蛛さながらに絡めとり、吸い尽くすようにできている。\n\t\t\nヘマトスは入門機として人気があり、乗組員も流血の流儀に不慣れな場合が多い。艦内清掃システムを満載しているのは、そのせいでもあるのだろう。", 
       "ko": "헤마토스는 블러드 레이더 함선 역사상 가장 작은 함선에 속하지만 공포의 대상으로 비치는 모습은 조금도 작아지지 않았습니다. 마치 거미처럼, 설계한 함정에 빠진 적을 가두어 둔 채 사냥감의 액체를 빨아들입니다. <br><br>대부분 견습 함장과 유혈 의식이 미숙한 선원들이 조종하며 그걸 증명하듯 선체 내에는 대량의 세정 시스템이 탑재되어있습니다.", 
       "ru": "«Гематос» — едва ли не самый маленький из всех кораблей «Союза охотников за кровью», но это не облегчает ужас, вселяемый им в души злосчастных, встретивших «Гематос» на путях космоса. Как паук, он опутывает своих беспомощных жертв и высасывает из них жизнь. Зачастую опыт капитана и команды «Гематоса» — и навык последней в искусстве извлечения крови — оставляет желать много лучшего; возможно, именно поэтому конструкция «Гематоса» предусматривает мощные очистные системы.", 
-      "zh": "未来人类级是血袭者现役体型最小的舰船之一，不过这并不妨碍它的猎物在看到它可怖的外形时感到无助与绝望。它就像蜘蛛一样，先捕获那些不小心落到它陷阱中的倒霉蛋，然后把它们一点点吸干。\n\n驾驶未来人类级的舰长往往是刚出道的菜鸟，船员们也没有完全掌握放血的艺术，这大概也解释了船上的清洁系统总是趋于饱和的原因。"
+      "zh": "溢血级是血袭者现役体型最小的舰船之一，不过这并不妨碍它的猎物在看到它可怖的外形时感到无助与绝望。它就像蜘蛛一样，先捕获那些不小心落到它陷阱中的倒霉蛋，然后把它们一点点吸干。\n\n驾驶溢血级的舰长往往是刚出道的菜鸟，船员们也没有完全掌握放血的艺术，这大概也解释了船上的清洁系统总是趋于饱和的原因。"
     }, 
     "descriptionID": 286471, 
     "designerIDs": [
@@ -300809,7 +300809,7 @@
       "ja": "ヘマトス", 
       "ko": "헤마토스", 
       "ru": "Hematos", 
-      "zh": "未来人类级"
+      "zh": "溢血级"
     }, 
     "typeNameID": 286470, 
     "volume": 28100.0, 
@@ -300834,7 +300834,7 @@
       "ja": "ヘマトスブループリント", 
       "ko": "헤마토스 블루프린트", 
       "ru": "Hematos Blueprint", 
-      "zh": "未来人类级蓝图"
+      "zh": "溢血级蓝图"
     }, 
     "typeNameID": 286472, 
     "volume": 0.01
@@ -301048,7 +301048,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Fertigkeit, Zerstörer der Amarr zu bedienen.", 
-      "en-us": "Skill at operating Amarr destroyers.", 
+      "en-us": "Skill for the operation of Amarr destroyers.", 
       "es": "Habilidad en el manejo de destructores amarrianos.", 
       "fr": "Compétence liée au pilotage des destroyers amarr.", 
       "ja": "アマー駆逐艦を操作するためのスキル。", 
@@ -301085,7 +301085,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Fertigkeit, Zerstörer der Caldari zu bedienen.", 
-      "en-us": "Skill at operating Caldari destroyers.", 
+      "en-us": "Skill for the operation of Caldari destroyers.", 
       "es": "Habilidad en el manejo de destructores caldaris.", 
       "fr": "Compétence liée au pilotage des destroyers caldari.", 
       "ja": "カルダリ駆逐艦を操作するためのスキル。", 
@@ -301122,7 +301122,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Fertigkeit, Zerstörer der Gallente zu bedienen.", 
-      "en-us": "Skill at operating Gallente destroyers.", 
+      "en-us": "Skill for the operation of Gallente destroyers.", 
       "es": "Habilidad en el manejo de destructores gallentes.", 
       "fr": "Compétence liée au pilotage des destroyers gallente.", 
       "ja": "ガレンテ駆逐艦を操作するためのスキル。", 
@@ -301159,7 +301159,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Fertigkeit, Zerstörer der Minmatar zu bedienen.", 
-      "en-us": "Skill at operating Minmatar destroyers.", 
+      "en-us": "Skill for the operation of Minmatar destroyers.", 
       "es": "Habilidad en el manejo de destructores minmatarianos.", 
       "fr": "Compétence liée au pilotage des destroyers minmatar.", 
       "ja": "ミンマター駆逐艦を操作するためのスキル。", 
@@ -301196,7 +301196,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von Amarr-Schlachtkreuzern.", 
-      "en-us": "Skill at operating Amarr battlecruisers.", 
+      "en-us": "Skill for the operation of Amarr battlecruisers.", 
       "es": "Habilidad en el manejo de cruceros de combate amarrianos.", 
       "fr": "Compétence liée au pilotage des croiseurs de bataille amarr. Formation impossible sur les comptes d'évaluation.", 
       "ja": "アマー巡洋戦艦をするスキル。", 
@@ -301233,7 +301233,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von Caldari-Schlachtkreuzern.", 
-      "en-us": "Skill at operating Caldari battlecruisers.", 
+      "en-us": "Skill for the operation of Caldari battlecruisers.", 
       "es": "Habilidad en el manejo de cruceros de combate caldaris.", 
       "fr": "Compétence liée au pilotage des croiseurs de bataille caldari. Formation impossible sur les comptes d'évaluation.", 
       "ja": "カルダリ巡洋戦艦を操作するスキル。", 
@@ -301270,7 +301270,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von Gallente-Schlachtkreuzern.", 
-      "en-us": "Skill at operating Gallente battlecruisers.", 
+      "en-us": "Skill for the operation of Gallente battlecruisers.", 
       "es": "Habilidad en el manejo de cruceros de combate gallentes.", 
       "fr": "Compétence liée au pilotage des croiseurs de bataille gallente. Formation impossible sur les comptes d'évaluation.", 
       "ja": "ガレンテ巡洋戦艦を操作するスキル。", 
@@ -301307,7 +301307,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von Minmatar-Schlachtkreuzern.", 
-      "en-us": "Skill at operating Minmatar battlecruisers.", 
+      "en-us": "Skill for the operation of Minmatar battlecruisers.", 
       "es": "Habilidad en el manejo de cruceros de combate minmatarianos.", 
       "fr": "Compétence liée au pilotage des croiseurs de bataille minmatar. Formation impossible sur les comptes d'évaluation.", 
       "ja": "ミンマター巡洋戦艦を操作するスキル。", 
@@ -312188,14 +312188,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von den Wissenschaftlern der Sisters of EVE für die Anwendung durch deren Elite-Offiziere modifiziert.\n\nPrimärer Effekt: +4 Bonus auf Auffassungsgabe\n\nSekundärer Effekt: 1% Bonus auf die Warpgeschwindigkeit\n\nSet-Effekt: 15% Bonus auf die Stärke aller sekundären Effekte von Ascendancy-Implantaten", 
-      "en-us": "This ocular filter has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +4 bonus to Perception\n\nSecondary Effect: 1% bonus to warp speed\n\nSet Effect: 15% bonus to the strength of all Ascendancy implant secondary effects", 
-      "es": "Las científicas de Sisters of EVE han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +4 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación a la velocidad de warp.\n\nEfecto de conjunto: 15 % de bonificación a los efectos secundarios de los implantes Ascendancy.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques affiliés aux Sisters of Eve pour leurs officiers d'élite.\n\nEffet principal : +4 à la perception\n\nEffet secondaire : +1 % à la vitesse de warp\n\nEffet de set : +15 % aux bonus des effets secondaires de tous les implants Ascendant.", 
-      "ja": "シスターズオブイブの科学者が上級幹部向けに改良した接眼レンズフィルター。\n\n第1効果：知覚が4ポイント増加\n\n第2効果：ワープ速度に1%のボーナス\n\nセット効果：全てのアセンダンシーインプラントの第2効果が15%増加", 
+      "de": "Dieser Okularfilter wurde von den Wissenschaftlern der Sisters of EVE für die Anwendung durch deren Elite-Offiziere modifiziert.\r\n\r\nPrimärer Effekt: +4 Bonus auf Auffassungsgabe\r\n\r\nSekundärer Effekt: 1% Bonus auf die Warpgeschwindigkeit\r\n\r\nSet-Effekt: 15% Bonus auf die Stärke aller sekundären Effekte von Ascendancy-Implantaten", 
+      "en-us": "This ocular filter has been modified by Sisters of EVE scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +4 bonus to Perception\r\n<b>Secondary Effect:</b> 1% bonus to warp speed\r\n<b>Set Effect:</b> 15% bonus to the strength of all Ascendancy implant secondary effects", 
+      "es": "Las científicas de Sisters of EVE han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +4 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación a la velocidad de warp.\r\n\r\nEfecto de conjunto: 15 % de bonificación a los efectos secundarios de los implantes Ascendancy.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques affiliés aux Sisters of Eve pour leurs officiers d'élite.\r\n\r\nEffet principal : +4 à la perception\r\n\r\nEffet secondaire : +1 % à la vitesse de warp\r\n\r\nEffet de set : +15 % aux bonus des effets secondaires de tous les implants Ascendant.", 
+      "ja": "シスターズオブイブの科学者が上級幹部向けに改良した接眼レンズフィルター。\r\n\r\n第1効果：知覚が4ポイント増加\r\n\r\n第2効果：ワープ速度に1%のボーナス\r\n\r\nセット効果：全てのアセンダンシーインプラントの第2効果が15%増加", 
       "ko": "이 시각 필터는 시스터 오브 이브 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+4<br><br>보조 효과: 함선 워프 속도 1% 증가<br><br>세트 효과: 어센던시 임플란트 보조 효과 15% 증가", 
-      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Конгрегации сестёр-служительниц «Евы»; доработанными имплантатами пользуются элитные сотрудники организации.\n\nОсновной эффект: увеличение характеристики «Восприятие» — на 4 единицы\n\nДополнительный эффект: на 1% увеличивается скорость движения в варп-режиме\n\nСинергетический эффект: на 15% усиливаются все дополнительные эффекты имплантатов серии «Асенданси»", 
-      "zh": "姐妹会科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加4\n\n次要效果：跃迁速度提高1%\n\n套件效果：所有“统御”植入体次要效果增加15%"
+      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Конгрегации сестёр-служительниц «Евы»; доработанными имплантатами пользуются элитные сотрудники организации.\r\n\r\nОсновной эффект: увеличение характеристики «Восприятие» — на 4 единицы\r\n\r\nДополнительный эффект: на 1% увеличивается скорость движения в варп-режиме\r\n\r\nСинергетический эффект: на 15% усиливаются все дополнительные эффекты имплантатов серии «Асенданси»", 
+      "zh": "姐妹会科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加4\r\n\r\n次要效果：跃迁速度提高1%\r\n\r\n套件效果：所有“统御”植入体次要效果增加15%"
     }, 
     "descriptionID": 292377, 
     "groupID": 300, 
@@ -313240,14 +313240,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von den Wissenschaftlern der Sisters of EVE für die Anwendung durch deren Elite-Offiziere modifiziert.\n\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe\n\nSekundärer Effekt: 1% Bonus auf die Warpgeschwindigkeit\n\nSet-Effekt: 10% Bonus auf die Stärke aller sekundären Effekte von Ascendancy-Implantaten", 
-      "en-us": "This ocular filter has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +3 bonus to Perception\n\nSecondary Effect: 1% bonus to warp speed\n\nSet Effect: 10% bonus to the strength of all Ascendancy implant secondary effects", 
-      "es": "Las científicas de Sisters of EVE han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +3 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación a la velocidad de warp.\n\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Ascendancy.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques affiliés aux Sisters of Eve pour leurs officiers d'élite.\n\nEffet principal : +3 à la perception\n\nEffet secondaire : +1 % à la vitesse de warp\n\nEffet de set : 10% aux bonus des effets secondaires de tous les implants Ascendant.", 
-      "ja": "シスターズオブイブの科学者が上級幹部向けに改良した接眼レンズフィルター。\n\n第1効果：知覚が+3ポイント増加\n\n第2効果：ワープ速度に1%のボーナス\n\nセット効果：全てのアセンダンシーインプラントの第2効果が10%増加", 
+      "de": "Dieser Okularfilter wurde von den Wissenschaftlern der Sisters of EVE für die Anwendung durch deren Elite-Offiziere modifiziert.\r\n\r\nPrimärer Effekt: +3 Bonus auf Auffassungsgabe\r\n\r\nSekundärer Effekt: 1% Bonus auf die Warpgeschwindigkeit\r\n\r\nSet-Effekt: 10% Bonus auf die Stärke aller sekundären Effekte von Ascendancy-Implantaten", 
+      "en-us": "This ocular filter has been modified by Sisters of EVE scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +3 bonus to Perception\r\n<b>Secondary Effect:</b> 1% bonus to warp speed\r\n<b>Set Effect:</b> 10% bonus to the strength of all Ascendancy implant secondary effects", 
+      "es": "Las científicas de Sisters of EVE han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +3 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación a la velocidad de warp.\r\n\r\nEfecto de conjunto: 10 % de bonificación a los efectos secundarios de los implantes Ascendancy.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques affiliés aux Sisters of Eve pour leurs officiers d'élite.\r\n\r\nEffet principal : +3 à la perception\r\n\r\nEffet secondaire : +1 % à la vitesse de warp\r\n\r\nEffet de set : 10% aux bonus des effets secondaires de tous les implants Ascendant.", 
+      "ja": "シスターズオブイブの科学者が上級幹部向けに改良した接眼レンズフィルター。\r\n\r\n第1効果：知覚が+3ポイント増加\r\n\r\n第2効果：ワープ速度に1%のボーナス\r\n\r\nセット効果：全てのアセンダンシーインプラントの第2効果が10%増加", 
       "ko": "이 시각 필터는 시스터 오브 이브 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+3<br><br>보조 효과: 함선 워프 속도 1% 증가<br><br>세트 효과: 어센던시 임플란트 보조 효과 10% 증가", 
-      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Конгрегации сестёр-служительниц «Евы»; доработанными имплантатами пользуются элитные сотрудники организации.\n\nОсновной эффект: увеличение характеристики «Восприятие» — на 3 единицы\n\nДополнительный эффект: на 1% увеличивается скорость движения в варп-режиме\n\nСинергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Асенданси»", 
-      "zh": "姐妹会科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加3\n\n次要效果：跃迁速度提高1%\n\n套件效果：所有“统御”植入体次要效果增加10%"
+      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Конгрегации сестёр-служительниц «Евы»; доработанными имплантатами пользуются элитные сотрудники организации.\r\n\r\nОсновной эффект: увеличение характеристики «Восприятие» — на 3 единицы\r\n\r\nДополнительный эффект: на 1% увеличивается скорость движения в варп-режиме\r\n\r\nСинергетический эффект: на 10% усиливаются все дополнительные эффекты имплантатов серии «Асенданси»", 
+      "zh": "姐妹会科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加3\r\n\r\n次要效果：跃迁速度提高1%\r\n\r\n套件效果：所有“统御”植入体次要效果增加10%"
     }, 
     "descriptionID": 292631, 
     "groupID": 300, 
@@ -316932,7 +316932,7 @@
       "ja": "ゲッコー", 
       "ko": "게코", 
       "ru": "Gecko", 
-      "zh": "壁虎级"
+      "zh": "壁虎"
     }, 
     "typeNameID": 294484, 
     "volume": 50.0
@@ -316956,7 +316956,7 @@
       "ja": "ゲッコーブループリント", 
       "ko": "게코 블루프린트", 
       "ru": "Gecko Blueprint", 
-      "zh": "壁虎级蓝图"
+      "zh": "壁虎蓝图"
     }, 
     "typeNameID": 294486, 
     "volume": 0.01
@@ -323808,14 +323808,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Wissenschaftlern Mordus für den Einsatz durch ihre Eliteoffiziere modifiziert.\n\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Bonus auf die optimale Reichweite von ECM-Modulen, Sensorferndämpfern, Waffenstörern und Zielmarkierungsmodulen\n\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundären Effekte von Centurion-Implantaten", 
-      "en-us": "This ocular filter has been modified by Mordus scientists for use by their elite officers.\n\nPrimary Effect: +2 bonus to Perception \n\nSecondary Effect: 1% bonus to optimal range of ECM, Remote Sensor Dampers, Weapon Disruptors and Target Painters\n\nSet Effect: 2.5% bonus to the strength of all Centurion implant secondary effects", 
-      "es": "Los científicos de Mordu han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +2 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación al alcance óptimo de las ECM, los atenuadores de sensor remoto, los disruptores de armas y los reveladores de objetivo.\n\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Centurion.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques de la Légion Mordu pour leurs officiers d'élite.\n\nEffet principal : +2 à la perception \n\nEffet secondaire : +1 % à la portée optimale des CME, atténuateurs de détection à distance, perturbateurs d'armement et marqueurs de cible.\n\nEffet de set : +2,5 % aux bonus des effets secondaires de tous les implants Centurion.", 
+      "de": "Dieser Okularfilter wurde von Wissenschaftlern Mordus für den Einsatz durch ihre Eliteoffiziere modifiziert.\r\n\r\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Bonus auf die optimale Reichweite von ECM-Modulen, Sensorferndämpfern, Waffenstörern und Zielmarkierungsmodulen\r\n\r\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundären Effekte von Centurion-Implantaten", 
+      "en-us": "This ocular filter has been modified by Mordus scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +2 bonus to Perception \r\n<b>Secondary Effect:</b> 1% bonus to optimal range of ECM, Remote Sensor Dampers, Weapon Disruptors and Target Painters\r\n<b>Set Effect:</b> 2.5% bonus to the strength of all Centurion implant secondary effects", 
+      "es": "Los científicos de Mordu han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +2 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación al alcance óptimo de las ECM, los atenuadores de sensor remoto, los disruptores de armas y los reveladores de objetivo.\r\n\r\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Centurion.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques de la Légion Mordu pour leurs officiers d'élite.\r\n\r\nEffet principal : +2 à la perception \r\n\r\nEffet secondaire : +1 % à la portée optimale des CME, atténuateurs de détection à distance, perturbateurs d'armement et marqueurs de cible.\r\n\r\nEffet de set : +2,5 % aux bonus des effets secondaires de tous les implants Centurion.", 
       "ja": "モードゥの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：パーセプションが2ポイント増加 第2効果： ECM、リモートセンサーダンパー、兵器妨害器、ターゲットペインターの最適射程距離が1％拡大 セット効果： 全てのセンチュリオンインプラントの第2効果が2.5%増加。", 
       "ko": "이 시각 필터는 모르두 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+2<br><br>보조 효과: ECM, 원격 센서 댐프너, 무기 디스럽터 및 타겟 페인터 최적사거리 1% 증가<br><br>세트 효과: 센츄리온 임플란트 보조 효과 2.5% 증가", 
-      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными легиона Морду; доработанными имплантатами пользуются элитные сотрудники организации.\n\nОсновной эффект: увеличение характеристики «Восприятие» — на +2 единицы \n\nДополнительный эффект: на 1% увеличивается оптимальная дальность действия генераторов помех системам сопровождения целей, передатчиков помех системам обнаружения целей, станций создания помех системам наводки орудий и систем подсветки целей\n\nСинергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Центурион»", 
-      "zh": "莫德团科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加2 \n\n次要效果：ECM、远程感应抑阻器、武器扰断器和目标标记装置的最佳射程增加1%\n\n套件效果：所有“百夫长”植入体次要效果增加2.5%"
+      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными легиона Морду; доработанными имплантатами пользуются элитные сотрудники организации.\r\n\r\nОсновной эффект: увеличение характеристики «Восприятие» — на +2 единицы \r\n\r\nДополнительный эффект: на 1% увеличивается оптимальная дальность действия генераторов помех системам сопровождения целей, передатчиков помех системам обнаружения целей, станций создания помех системам наводки орудий и систем подсветки целей\r\n\r\nСинергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Центурион»", 
+      "zh": "莫德团科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加2 \r\n\r\n次要效果：ECM、远程感应抑阻器、武器扰断器和目标标记装置的最佳射程增加1%\r\n\r\n套件效果：所有“百夫长”植入体次要效果增加2.5%"
     }, 
     "descriptionID": 295556, 
     "groupID": 300, 
@@ -324036,14 +324036,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Guristas-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Bonus auf die Leistung von Schildboostern \n\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Crystal-Implantaten \n\nHinweis: Hat keine Auswirkungen auf Capital-Module", 
-      "en-us": "This ocular filter has been modified by Guristas scientists for use by their elite officers.\r\n\r\nPrimary Effect: +2 bonus to Perception \r\n\r\nSecondary Effect: 1% bonus to shield boost amount\r\n\r\nSet Effect: 2.5% bonus to the strength of all Crystal implant secondary effects\r\n\r\nNote: Has no effect on capital sized modules.", 
-      "es": "Los científicos guristas han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\n\n\nEfecto principal: +2 de bonificación a la percepción. \n\n\n\nEfecto secundario: 1 % de bonificación a la cantidad de potenciador de escudo.\n\n\n\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de implantes Crystal.\n\n\n\nAviso: No tiene efecto en los módulos de naves capitales.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques guristas pour leurs officiers d'élite.\n\nEffet principal : bonus de perception : + 2 \n\nEffet secondaire : bonus du booster de bouclier : 1 %\n\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Cristal.\n\nRemarque : n'a aucun effet sur les modules de taille capitale.", 
+      "de": "Dieser Okularfilter wurde von Guristas-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Bonus auf die Leistung von Schildboostern \r\n\r\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Crystal-Implantaten \r\n\r\nHinweis: Hat keine Auswirkungen auf Capital-Module", 
+      "en-us": "This ocular filter has been modified by Guristas scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +2 bonus to Perception \r\n<b>Secondary Effect:</b> 1% bonus to shield boost amount\r\n<b>Set Effect:</b> 2.5% bonus to the strength of all Crystal implant secondary effects\r\n\r\nNote: Has no effect on capital sized modules.", 
+      "es": "Los científicos guristas han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\n\r\n\r\nEfecto principal: +2 de bonificación a la percepción. \r\n\r\n\r\n\r\nEfecto secundario: 1 % de bonificación a la cantidad de potenciador de escudo.\r\n\r\n\r\n\r\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de implantes Crystal.\r\n\r\n\r\n\r\nAviso: No tiene efecto en los módulos de naves capitales.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques guristas pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de perception : + 2 \r\n\r\nEffet secondaire : bonus du booster de bouclier : 1 %\r\n\r\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Cristal.\r\n\r\nRemarque : n'a aucun effet sur les modules de taille capitale.", 
       "ja": "ガリスタスの科学者がエリート士官向けに改良した接眼レンズフィルター。第1効果：知覚が2ポイント増加第2効果：シールドブースト量が1%増加セット効果:全てのクリスタルインプラントの第2効果が2.5%増加1注：キャピタルサイズのモジュールには無効。", 
       "ko": "이 시각 필터는 구리스타스 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+2<br><br>보조 효과: 실드 회복률 1% 증가<br><br>세트 효과: 크리스탈 임플란트 보조 효과 2.5% 증가<br><br>참고: 캐피탈급 모듈에는 효과가 적용되지 않습니다.", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными организации «Гуристас»; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Восприятие» — на 2 единицы Дополнительный эффект: на 1% повышается производительность установок накачки силового поля Синергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Кристалл» Примечание: не действует на модули для КБТ.", 
-      "zh": "古斯塔斯科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加2 \n\n次要效果：护盾回充增量提高1%\n\n套件效果：所有“水晶”植入体次要效果增加2.5%\n\n注意：不对旗舰级装备产生效果。"
+      "zh": "古斯塔斯科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加2 \r\n\r\n次要效果：护盾回充增量提高1%\r\n\r\n套件效果：所有“水晶”植入体次要效果增加2.5%\r\n\r\n注意：不对旗舰级装备产生效果。"
     }, 
     "descriptionID": 295568, 
     "groupID": 300, 
@@ -324264,14 +324264,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Wissenschaftlern des Syndikats für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Reduktion der Nebenwirkungen von Boostern \n\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Edge-Implantaten", 
-      "en-us": "This ocular filter has been modified by Syndicate scientists for use by their elite officers.\r\n\r\nPrimary Effect: +2 bonus to Perception \r\n\r\nSecondary Effect: 1% reduction to booster side effects\r\n\r\nSet Effect: 2.5% bonus to the strength of all Edge implant secondary effects", 
-      "es": "Los científicos del Sindicato han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\n\n\nEfecto principal: +2 de bonificación a la percepción. \n\n\n\nEfecto secundario: 1 % de reducción de los efectos secundarios del potenciador.\n\n\n\nEfecto de conjunto: 2,5 % de bonificación a la intensidad de todos los efectos secundarios de los implantes Edge.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques du Syndicate pour leurs officiers d'élite.\n\nEffet principal : bonus de perception : + 2 \n\nEffet secondaire : réduit de 1 % les effets secondaires des boosters.\n\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Avantage.", 
+      "de": "Dieser Okularfilter wurde von Wissenschaftlern des Syndikats für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Reduktion der Nebenwirkungen von Boostern \r\n\r\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Edge-Implantaten", 
+      "en-us": "This ocular filter has been modified by Syndicate scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +2 bonus to Perception \r\n<b>Secondary Effect:</b> 1% reduction to booster side effects\r\n<b>Set Effect:</b> 2.5% bonus to the strength of all Edge implant secondary effects", 
+      "es": "Los científicos del Sindicato han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\n\r\n\r\nEfecto principal: +2 de bonificación a la percepción. \r\n\r\n\r\n\r\nEfecto secundario: 1 % de reducción de los efectos secundarios del potenciador.\r\n\r\n\r\n\r\nEfecto de conjunto: 2,5 % de bonificación a la intensidad de todos los efectos secundarios de los implantes Edge.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques du Syndicate pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de perception : + 2 \r\n\r\nEffet secondaire : réduit de 1 % les effets secondaires des boosters.\r\n\r\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Avantage.", 
       "ja": "シンジケートの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：知覚が2ポイント増加第2効果：ブースターの副作用が1%減少セット効果：全てのエッジインプラントの第2効果が2.5%増加", 
       "ko": "이 시각 필터는 신디케이트 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+2<br><br>보조 효과: 부스터 부작용 1% 감소<br><br>세트 효과: 엣지 임플란트 보조 효과 2.5% 증가", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Интакийского синдиката; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Восприятие» — на 2 единицы Дополнительный эффект: на 1% ослабляются побочные эффекты боевых стимуляторов Синергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Эдж»", 
-      "zh": "辛迪加科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加2 \n\n次要效果：增效剂副作用减少1%\n\n套件效果：所有“强势”植入体次要效果增加2.5%"
+      "zh": "辛迪加科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加2 \r\n\r\n次要效果：增效剂副作用减少1%\r\n\r\n套件效果：所有“强势”植入体次要效果增加2.5%"
     }, 
     "descriptionID": 295580, 
     "groupID": 300, 
@@ -324492,14 +324492,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Reduktion des Signaturradius des Schiffs \n\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
-      "en-us": "This ocular filter has been modified by Angel scientists for use by their elite officers.\r\n\r\nPrimary Effect: +2 Bonus to Perception\r\n\r\nSecondary Effect: 1% reduction in ship's signature radius\r\n\r\nSet Effect: 2.5% bonus to the strength of all Halo implant secondary effects", 
-      "es": "Los científicos de los Ángeles han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\n\n\nEfecto principal: +2 de bonificación a la percepción.\n\n\n\nEfecto secundario: 1 % de reducción del radio de la señal de la nave.\n\n\n\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Halo.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques angel pour leurs officiers d'élite.\n\nEffet principal : bonus de perception : + 2\n\nEffet secondaire : réduit de 1 % le rayon de signature du vaisseau.\n\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Halo.", 
+      "de": "Dieser Okularfilter wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Reduktion des Signaturradius des Schiffs \r\n\r\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
+      "en-us": "This ocular filter has been modified by Angel scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +2 Bonus to Perception\r\n<b>Secondary Effect:</b> 1% reduction in ship's signature radius\r\n<b>Set Effect:</b> 2.5% bonus to the strength of all Halo implant secondary effects", 
+      "es": "Los científicos de los Ángeles han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\n\r\n\r\nEfecto principal: +2 de bonificación a la percepción.\r\n\r\n\r\n\r\nEfecto secundario: 1 % de reducción del radio de la señal de la nave.\r\n\r\n\r\n\r\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Halo.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques angel pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de perception : + 2\r\n\r\nEffet secondaire : réduit de 1 % le rayon de signature du vaisseau.\r\n\r\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Halo.", 
       "ja": "エンジェルの科学者がエリート士官向けに改良した接眼レンズフィルター。第1効果：知覚が2ポイント増加第2効果：艦船のシグネチャ半径が1%減少セット効果：全てのハロインプラントの第2効果が2.5%増加。", 
       "ko": "이 시각 필터는 엔젤 카르텔 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+2<br><br>보조 효과: 함선 시그니처 반경 1% 감소<br><br>세트 효과: 헤일로 임플란트 보조 효과 2.5% 증가", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными «Картеля ангелов»; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Восприятие» — на 2 единицы Дополнительный эффект: на 1% уменьшается размер сигнатуры корабля Синергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Гало»", 
-      "zh": "天使科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加2\n\n次要效果：飞船信号半径减少1%\n\n套件效果：所有“圣光”植入体次要效果增加2.5%"
+      "zh": "天使科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加2\r\n\r\n次要效果：飞船信号半径减少1%\r\n\r\n套件效果：所有“圣光”植入体次要效果增加2.5%"
     }, 
     "descriptionID": 295592, 
     "groupID": 300, 
@@ -324530,14 +324530,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Diese Gedächtniserweiterung wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +2 Gedächtnis \n\nSekundärer Effekt: 1,25% Reduktion des Signaturradius des Schiffs \n\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
-      "en-us": "This memory augmentation has been modified by Angel scientists for use by their elite officers.\r\n\r\nPrimary Effect: +2 Bonus to Memory\r\n\r\nSecondary Effect: 1.25% reduction in ship's signature radius\r\n\r\nSet Effect: 2.5% bonus to the strength of all Halo implant secondary effects", 
-      "es": "Los científicos de los Ángeles han modificado este aumento memorístico para que lo usen sus oficiales de élite.\n\n\n\nEfecto principal: +2 de bonificación a la memoria.\n\n\n\nEfecto secundario: 1,25 % de reducción del radio de la señal de la nave.\n\n\n\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Halo.", 
-      "fr": "Cette augmentation de mémoire a été modifiée par des scientifiques angel pour leurs officiers d'élite.\n\nEffet principal : bonus de mémoire : + 2\n\nEffet secondaire : réduit de 1,25 % le rayon de signature du vaisseau.\n\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Halo.", 
+      "de": "Diese Gedächtniserweiterung wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +2 Gedächtnis \r\n\r\nSekundärer Effekt: 1,25% Reduktion des Signaturradius des Schiffs \r\n\r\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
+      "en-us": "This memory augmentation has been modified by Angel scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +2 Bonus to Memory\r\n<b>Secondary Effect:</b> 1.25% reduction in ship's signature radius\r\n<b>Set Effect:</b> 2.5% bonus to the strength of all Halo implant secondary effects", 
+      "es": "Los científicos de los Ángeles han modificado este aumento memorístico para que lo usen sus oficiales de élite.\r\n\r\n\r\n\r\nEfecto principal: +2 de bonificación a la memoria.\r\n\r\n\r\n\r\nEfecto secundario: 1,25 % de reducción del radio de la señal de la nave.\r\n\r\n\r\n\r\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Halo.", 
+      "fr": "Cette augmentation de mémoire a été modifiée par des scientifiques angel pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de mémoire : + 2\r\n\r\nEffet secondaire : réduit de 1,25 % le rayon de signature du vaisseau.\r\n\r\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Halo.", 
       "ja": "エンジェルの科学者がエリート士官向けに改良したメモリーアグメンテーション。第1効果：記憶力が2ポイント増加第2効果：艦船のシグネチャ半径が1.25%減少セット効果：全てのハロインプラントの第2効果が2.5%増加。", 
       "ko": "엔젤 카르텔 과학자들이 엘리트 장교를 위해 별도로 개발한 기억력 증진 임플란트입니다. <br><br>주 효과: 기억력+2<br><br>보조 효과: 함선 시그니처 반경 1.25% 감소<br><br>세트 효과: 헤일로 임플란트 보조 효과 2.5% 증가", 
       "ru": "Этот имплантат расширения памяти был доработан учёными «Картеля ангелов»; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Память» — на 2 единицы Дополнительный эффект: на 1,25% уменьшается размер сигнатуры корабля Синергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Гало»", 
-      "zh": "天使科学家对这种记忆增强体做了专门修改，以便于他们的精英官员使用。\n\n主要效果：记忆属性值增加2\n\n次要效果：飞船信号半径减少1.25% \n\n套件效果：所有“圣光”植入体次要效果增加2.5%"
+      "zh": "天使科学家对这种记忆增强体做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：记忆属性值增加2\r\n\r\n次要效果：飞船信号半径减少1.25% \r\n\r\n套件效果：所有“圣光”植入体次要效果增加2.5%"
     }, 
     "descriptionID": 295594, 
     "groupID": 300, 
@@ -324568,14 +324568,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser kybernetische Subprozessor wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +2 Bonus auf Intelligenz \n\nSekundärer Effekt: 1,5% Reduktion des Signaturradius des Schiffs \n\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
-      "en-us": "This cybernetic subprocessor has been modified by Angel scientists for use by their elite officers. \r\n\r\nPrimary Effect: +2 Bonus to Intelligence\r\n\r\nSecondary Effect: 1.5% reduction in ship's signature radius\r\n\r\nSet Effect: 2.5% bonus to the strength of all Halo implant secondary effects", 
-      "es": "Los científicos de los Ángeles han modificado este subprocesador cibernético para que lo usen sus oficiales de élite. \n\n\n\nEfecto principal: +2 de bonificación a la inteligencia.\n\n\n\nEfecto secundario: 1,5 % de reducción del radio de la señal de la nave.\n\n\n\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Halo.", 
-      "fr": "Ce sous-processeur cybernétique a été modifié par des scientifiques angel pour leurs officiers d'élite. \n\nEffet principal : bonus d'intelligence : + 2\n\nEffet secondaire : réduit de 1,5 % le rayon de signature du vaisseau.\n\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Halo.", 
+      "de": "Dieser kybernetische Subprozessor wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +2 Bonus auf Intelligenz \r\n\r\nSekundärer Effekt: 1,5% Reduktion des Signaturradius des Schiffs \r\n\r\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
+      "en-us": "This cybernetic subprocessor has been modified by Angel scientists for use by their elite officers. \r\n\r\n<b>Primary Effect:</b> +2 Bonus to Intelligence\r\n<b>Secondary Effect:</b> 1.5% reduction in ship's signature radius\r\n<b>Set Effect:</b> 2.5% bonus to the strength of all Halo implant secondary effects", 
+      "es": "Los científicos de los Ángeles han modificado este subprocesador cibernético para que lo usen sus oficiales de élite. \r\n\r\n\r\n\r\nEfecto principal: +2 de bonificación a la inteligencia.\r\n\r\n\r\n\r\nEfecto secundario: 1,5 % de reducción del radio de la señal de la nave.\r\n\r\n\r\n\r\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Halo.", 
+      "fr": "Ce sous-processeur cybernétique a été modifié par des scientifiques angel pour leurs officiers d'élite. \r\n\r\nEffet principal : bonus d'intelligence : + 2\r\n\r\nEffet secondaire : réduit de 1,5 % le rayon de signature du vaisseau.\r\n\r\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Halo.", 
       "ja": "エンジェルの科学者がエリート士官向けに改良したサイバネティックサブプロセッサ。第1効果：知性が2ポイント増加第2効果：艦船のシグネチャ半径が1.5%減少セット効果：全てのハロインプラントの第2効果が2.5%増加。", 
       "ko": "엔젤 카르텔 과학자들이 엘리트 장교를 위해 별도로 개발한 서브프로세서입니다. <br><br>주 효과: 지능+2<br><br>보조 효과: 함선 시그니처 반경 1.5% 감소<br><br>세트 효과: 헤일로 임플란트 보조 효과 2.5% 증가", 
       "ru": "Этот вычислительный подпроцессор был доработан учёными «Картеля ангелов»; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Интеллект» — на 2 единицы Дополнительный эффект: на 1,5% уменьшается размер сигнатуры корабля Синергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Гало»", 
-      "zh": "天使科学家对这种脑控次处理器做了专门修改，以便于他们的精英官员使用。 \n\n主要效果：智力属性值增加2\n\n次要效果：飞船信号半径减少1.5% \n\n套件效果：所有“圣光”植入体次要效果增加2.5%"
+      "zh": "天使科学家对这种脑控次处理器做了专门修改，以便于他们的精英官员使用。 \r\n\r\n主要效果：智力属性值增加2\r\n\r\n次要效果：飞船信号半径减少1.5% \r\n\r\n套件效果：所有“圣光”植入体次要效果增加2.5%"
     }, 
     "descriptionID": 295596, 
     "groupID": 300, 
@@ -324606,14 +324606,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Chip für soziale Anpassung wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +2 Bonus auf Ausstrahlung \n\nSekundärer Effekt: 2% Reduktion des Signaturradius des Schiffs \n\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
-      "en-us": "This social adaptation chip has been modified by Angel scientists for use by their elite officers.\r\n\r\nPrimary Effect: +2 Bonus to Charisma\r\n\r\nSecondary Effect: 2% reduction in ship's signature radius\r\n\r\nSet Effect: 2.5% bonus to the strength of all Halo implant secondary effects", 
-      "es": "Los científicos de los Ángeles han modificado este chip de adaptación social para que lo usen sus oficiales de élite.\n\n\n\nEfecto principal: +2 de bonificación al carisma.\n\n\n\nEfecto secundario: 2 % de reducción del radio de la señal de la nave.\n\n\n\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Halo.", 
-      "fr": "Cette puce de sociabilisation a été modifiée par des scientifiques angel pour leurs officiers d'élite.\n\nEffet principal : bonus de charisme : + 2\n\nEffet secondaire : réduit de 2 % le rayon de signature du vaisseau.\n\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Halo.", 
+      "de": "Dieser Chip für soziale Anpassung wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +2 Bonus auf Ausstrahlung \r\n\r\nSekundärer Effekt: 2% Reduktion des Signaturradius des Schiffs \r\n\r\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
+      "en-us": "This social adaptation chip has been modified by Angel scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +2 Bonus to Charisma\r\n<b>Secondary Effect:</b> 2% reduction in ship's signature radius\r\n<b>Set Effect:</b> 2.5% bonus to the strength of all Halo implant secondary effects", 
+      "es": "Los científicos de los Ángeles han modificado este chip de adaptación social para que lo usen sus oficiales de élite.\r\n\r\n\r\n\r\nEfecto principal: +2 de bonificación al carisma.\r\n\r\n\r\n\r\nEfecto secundario: 2 % de reducción del radio de la señal de la nave.\r\n\r\n\r\n\r\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Halo.", 
+      "fr": "Cette puce de sociabilisation a été modifiée par des scientifiques angel pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de charisme : + 2\r\n\r\nEffet secondaire : réduit de 2 % le rayon de signature du vaisseau.\r\n\r\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Halo.", 
       "ja": "エンジェルの科学者がエリート士官向けに改良したソーシャル適応チップ。第1効果：カリスマが2ポイント増加第2効果：艦船のシグネチャ半径が2%減少セット効果：全てのハロインプラントの第2効果が2.5%増加", 
       "ko": "이 사회적응성 칩은 엔젤 카르텔 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 카리스마+2<br><br>보조 효과: 함선 시그니처 반경 2% 감소<br><br>세트 효과: 헤일로 임플란트 보조 효과 2.5% 증가", 
       "ru": "Этот имплантат повышения социальной компетентности был доработан учеными «Картеля ангелов»; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Харизма» — на 2 единицы Дополнительный эффект: на 2% уменьшается размер сигнатуры корабля Синергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Гало»", 
-      "zh": "天使科学家对这种社交适应芯片做了专门修改，以便于他们的精英官员使用。\n\n主要效果：魅力属性值增加2\n\n次要效果：飞船信号半径减少2%\n\n套件效果：所有“圣光”植入体次要效果增加2.5%"
+      "zh": "天使科学家对这种社交适应芯片做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：魅力属性值增加2\r\n\r\n次要效果：飞船信号半径减少2%\r\n\r\n套件效果：所有“圣光”植入体次要效果增加2.5%"
     }, 
     "descriptionID": 295598, 
     "groupID": 300, 
@@ -324644,14 +324644,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Neuralbooster wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +2 Bonus auf Willenskraft \n\nSekundärer Effekt: 1,75% Reduktion des Signaturradius des Schiffs \n\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
-      "en-us": "This neural boost has been modified by Angel scientists for use by their elite officers.\r\n\r\nPrimary Effect: +2 Bonus to Willpower\r\n\r\nSecondary Effect: 1.75% reduction in ship's signature radius\r\n\r\nSet Effect: 2.5% bonus to the strength of all Halo implant secondary effects", 
-      "es": "Los científicos de los Ángeles han modificado este estímulo neuronal para que lo usen sus oficiales de élite.\n\n\n\nEfecto principal: +2 de bonificación a la voluntad.\n\n\n\nEfecto secundario: 1,75 % de reducción del radio de la señal de la nave.\n\n\n\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Halo.", 
-      "fr": "Ce booster neural a été modifié par des scientifiques angel pour leurs officiers d'élite.\n\nEffet principal : bonus de volonté : + 2\n\nEffet secondaire : réduit de 1,75 % le rayon de signature du vaisseau.\n\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Halo.", 
+      "de": "Dieser Neuralbooster wurde von Wissenschaftlern der Angels für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +2 Bonus auf Willenskraft \r\n\r\nSekundärer Effekt: 1,75% Reduktion des Signaturradius des Schiffs \r\n\r\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Halo-Implantaten", 
+      "en-us": "This neural boost has been modified by Angel scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +2 Bonus to Willpower\r\n<b>Secondary Effect:</b> 1.75% reduction in ship's signature radius\r\n<b>Set Effect:</b> 2.5% bonus to the strength of all Halo implant secondary effects", 
+      "es": "Los científicos de los Ángeles han modificado este estímulo neuronal para que lo usen sus oficiales de élite.\r\n\r\n\r\n\r\nEfecto principal: +2 de bonificación a la voluntad.\r\n\r\n\r\n\r\nEfecto secundario: 1,75 % de reducción del radio de la señal de la nave.\r\n\r\n\r\n\r\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Halo.", 
+      "fr": "Ce booster neural a été modifié par des scientifiques angel pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de volonté : + 2\r\n\r\nEffet secondaire : réduit de 1,75 % le rayon de signature du vaisseau.\r\n\r\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Halo.", 
       "ja": "エンジェルの科学者がエリート士官向けに改良した神経系ブースト。第1効果：精神力が2ポイント増加第2効果：艦船のシグネチャ半径が1.75%減少セット効果：全てのハロインプラントの第2効果が2.5%増加", 
       "ko": "엔젤 카르텔 과학자들이 엘리트 장교를 위해 별도로 개발한 신경 부스터입니다. <br><br>주 효과: 정신력 +2<br><br>보조 효과: 함선 시그니처 반경 1.75% 감소<br><br>세트 효과: 헤일로 임플란트 보조 효과 2.5% 증가", 
       "ru": "Этот усилитель синаптических связей был доработан учёными «Картеля ангелов»; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Сила воли» — на 2 единицы Дополнительный эффект: на 1,75% уменьшается размер сигнатуры корабля Синергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Гало»", 
-      "zh": "天使科学家对这种神经增效体做了专门修改，以便于他们的精英官员使用。\n\n主要效果：毅力属性值增加2\n\n次要效果：飞船信号半径减少1.75%\n\n套件效果：所有“圣光”植入体次要效果增加2.5%"
+      "zh": "天使科学家对这种神经增效体做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：毅力属性值增加2\r\n\r\n次要效果：飞船信号半径减少1.75%\r\n\r\n套件效果：所有“圣光”植入体次要效果增加2.5%"
     }, 
     "descriptionID": 295600, 
     "groupID": 300, 
@@ -324720,14 +324720,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von ORE-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Bonus auf die Reichweite aller Bergbaulaser \n\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Harvest-Implantaten", 
-      "en-us": "This ocular filter has been modified by ORE scientists for use by their elite officers.\r\n\r\nPrimary Effect: +2 bonus to Perception \r\n\r\nSecondary Effect: 1% bonus to the range to all mining lasers\r\n\r\nSet Effect: 2.5% bonus to the strength of all Harvest implant secondary effects", 
-      "es": "Los científicos de ORE han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\n\n\nEfecto principal: +2 de bonificación a la percepción. \n\n\n\nEfecto secundario: 1 % de bonificación al alcance de todos los láseres mineros.\n\n\n\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Harvest.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques de l'ORE pour leurs officiers d'élite.\n\nEffet principal : bonus de perception : + 2 \n\nEffet secondaire : augmente de 1 % la portée de tous les lasers d'extraction.\n\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Collecte.", 
+      "de": "Dieser Okularfilter wurde von ORE-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Bonus auf die Reichweite aller Bergbaulaser \r\n\r\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Harvest-Implantaten", 
+      "en-us": "This ocular filter has been modified by ORE scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +2 bonus to Perception \r\n<b>Secondary Effect:</b> 1% bonus to the range to all mining lasers\r\n<b>Set Effect:</b> 2.5% bonus to the strength of all Harvest implant secondary effects", 
+      "es": "Los científicos de ORE han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\n\r\n\r\nEfecto principal: +2 de bonificación a la percepción. \r\n\r\n\r\n\r\nEfecto secundario: 1 % de bonificación al alcance de todos los láseres mineros.\r\n\r\n\r\n\r\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Harvest.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques de l'ORE pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de perception : + 2 \r\n\r\nEffet secondaire : augmente de 1 % la portée de tous les lasers d'extraction.\r\n\r\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Collecte.", 
       "ja": "ORE社の科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：知覚が2ポイント増加第2効果：全ての採掘レーザーの射程が1%増加セット効果：全てのハーベストインプラントの第2効果が2.5%増加", 
       "ko": "이 시각 필터는 ORE 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+2<br><br>보조 효과: 채굴 레이저 사거리 1% 증가<br><br>세트 효과: 하베스트 임플란트 보조 효과 2.5% 증가", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Окраинной Рудной Экспедиции; доработанными имплантатами пользуются элитные сотрудники организации. Основной эффект: увеличение характеристики «Восприятие» — на 2 единицы Дополнительный эффект: на 1% повышается дальность действия всего бурового оборудования Синергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Харвест»", 
-      "zh": "外空联合矿业科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加2 \n\n次要效果：所有采矿激光器的范围增加1%\n\n套件效果：所有“采集”植入体次要效果增加2.5%"
+      "zh": "外空联合矿业科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加2 \r\n\r\n次要效果：所有采矿激光器的范围增加1%\r\n\r\n套件效果：所有“采集”植入体次要效果增加2.5%"
     }, 
     "descriptionID": 295604, 
     "groupID": 300, 
@@ -324948,14 +324948,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Thukker-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Bonus auf Wendigkeit \n\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Nomad-Implantaten", 
-      "en-us": "This ocular filter has been modified by Thukker scientists for use by their elite officers.\r\n\r\nPrimary Effect: +2 bonus to Perception \r\n\r\nSecondary Effect: 1% bonus to agility\r\n\r\nSet Effect: 2.5% bonus to the strength of all Nomad implant secondary effects", 
-      "es": "Los científicos thukkers han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +2 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación a la agilidad.\n\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Nomad.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques thukker pour leurs officiers d'élite.\n\nEffet principal : bonus de perception : + 2 \n\nEffet secondaire : bonus d'agilité : + 1 %\n\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Nomade.", 
+      "de": "Dieser Okularfilter wurde von Thukker-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Bonus auf Wendigkeit \r\n\r\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Nomad-Implantaten", 
+      "en-us": "This ocular filter has been modified by Thukker scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +2 bonus to Perception \r\n<b>Secondary Effect:</b> 1% bonus to agility\r\n<b>Set Effect:</b> 2.5% bonus to the strength of all Nomad implant secondary effects", 
+      "es": "Los científicos thukkers han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +2 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación a la agilidad.\r\n\r\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Nomad.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques thukker pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de perception : + 2 \r\n\r\nEffet secondaire : bonus d'agilité : + 1 %\r\n\r\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Nomade.", 
       "ja": "サッカーの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：知覚が2ポイント増加第2効果：機動性が1%増加セット効果：全てのノマッドインプラントの第2効果が2.5%増加", 
       "ko": "이 시각 필터는 터커 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+2<br><br>보조 효과: 함선 기동성 1% 증가<br><br>세트 효과: 노마드 임플란트 보조 효과 2.5% 증가", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными племени таккеров; доработанными имплантатами пользуются наилучшие представители племени. Основной эффект: увеличение характеристики «Восприятие» — на 2 единицы Дополнительный эффект: на 1% улучшается маневренность корабля Синергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Номад»", 
-      "zh": "图克尔科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加2 \n\n次要效果：灵活性提高1%\n\n套件效果：所有“游牧者”植入体次要效果增加2.5%"
+      "zh": "图克尔科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加2 \r\n\r\n次要效果：灵活性提高1%\r\n\r\n套件效果：所有“游牧者”植入体次要效果增加2.5%"
     }, 
     "descriptionID": 295616, 
     "groupID": 300, 
@@ -325410,14 +325410,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von Serpentis-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 0,5% Bonus auf die Höchstgeschwindigkeit \n\nSet-Effekt: 5% Bonus auf die Stärke aller sekundärer Effekte von Snake-Implantaten", 
-      "en-us": "This ocular filter has been modified by Serpentis scientists for use by their elite smugglers. \r\n\r\nPrimary Effect: +2 bonus to Perception\r\n\r\nSecondary Effect: 0.5% bonus to maximum velocity\r\n\r\nSet Effect: 5% bonus to the strength of all Snake implant secondary effects", 
-      "es": "Los científicos serpentis han modificado este filtro ocular para que lo usen sus contrabandistas de élite.\n\nEfecto principal: +2 de bonificación a la percepción.\n\nEfecto secundario: 0,5 % de bonificación a la velocidad máxima.\n\nEfecto de conjunto: 5 % de bonificación a los efectos secundarios de los implantes Snake.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques serpentis pour leurs contrebandiers d'élite. \n\nEffet principal : bonus de perception : + 2\n\nEffet secondaire : bonus de vitesse maximale : + 0,5 %\n\nEffet défini : augmente de 5 % la puissance de tous les effets secondaires de l'implant Serpent.", 
+      "de": "Dieser Okularfilter wurde von Serpentis-Wissenschaftlern für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 0,5% Bonus auf die Höchstgeschwindigkeit \r\n\r\nSet-Effekt: 5% Bonus auf die Stärke aller sekundärer Effekte von Snake-Implantaten", 
+      "en-us": "This ocular filter has been modified by Serpentis scientists for use by their elite smugglers. \r\n\r\n<b>Primary Effect:</b> +2 bonus to Perception\r\n<b>Secondary Effect:</b> 0.5% bonus to maximum velocity\r\n<b>Set Effect:</b> 5% bonus to the strength of all Snake implant secondary effects", 
+      "es": "Los científicos serpentis han modificado este filtro ocular para que lo usen sus contrabandistas de élite.\r\n\r\nEfecto principal: +2 de bonificación a la percepción.\r\n\r\nEfecto secundario: 0,5 % de bonificación a la velocidad máxima.\r\n\r\nEfecto de conjunto: 5 % de bonificación a los efectos secundarios de los implantes Snake.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques serpentis pour leurs contrebandiers d'élite. \r\n\r\nEffet principal : bonus de perception : + 2\r\n\r\nEffet secondaire : bonus de vitesse maximale : + 0,5 %\r\n\r\nEffet défini : augmente de 5 % la puissance de tous les effets secondaires de l'implant Serpent.", 
       "ja": "サーペンティスの科学者がエリート密輸業者向けに改良した接眼レンズフィルタ。第1効果：知覚が2ポイント増加第2効果：最高速度が0.5%上昇セット効果：全てのスネークインプラントの第2効果が5%増加", 
       "ko": "이 시각 필터는 서펜티스 과학자들이 개량한 밀수업자 전용 장비입니다. <br><br>주 효과: 지각력+2<br><br>보조 효과: 함선 최대 속도 0.5% 증가<br><br>세트 효과: 스네이크 임플란트 보조 효과 5% 증가", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными корпорации «Серпентис»; доработанными имплантатами пользуются элитные контрабандисты организации. Основной эффект: увеличение характеристики «Восприятие» — на 2 единицы Дополнительный эффект: на 0,5% повышается максимальная скорость корабля Синергетический эффект: на 5% усиливаются все дополнительные эффекты имплантатов серии «Снейк»", 
-      "zh": "天蛇科学家对这种视觉滤镜做了专门修改，以便于他们的精英走私者使用。 \n\n主要效果：感知属性值增加2\n\n次要效果：最大速度提高0.5%\n\n套件效果：所有“蝰蛇”植入体次要效果增加5%"
+      "zh": "天蛇科学家对这种视觉滤镜做了专门修改，以便于他们的精英走私者使用。 \r\n\r\n主要效果：感知属性值增加2\r\n\r\n次要效果：最大速度提高0.5%\r\n\r\n套件效果：所有“蝰蛇”植入体次要效果增加5%"
     }, 
     "descriptionID": 295640, 
     "groupID": 300, 
@@ -325638,14 +325638,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von den Wissenschaftlern der Blood Raiders für den Einsatz durch ihre Eliteoffiziere modifiziert. \n\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \n\nSekundärer Effekt: 1% Reduktion der Dauer von Modulen, die den Skill \"Capacitor Emission Systems\" erfordern \n\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Talisman-Implantaten", 
-      "en-us": "This ocular filter has been modified by Blood Raider scientists for use by their elite officers.\r\n\r\nPrimary Effect: +2 bonus to Perception\r\n\r\nSecondary Effect: 1% reduction in the duration of modules requiring the Capacitor Emission Systems skill\r\n\r\nSet Effect: 2.5% bonus to the strength of all Talisman implant secondary effects", 
-      "es": "Los científicos de los Saqueadores Sanguinarios han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +2 de bonificación a la percepción.\n\nEfecto secundario: 1 % de reducción de la duración de los módulos que requieren la habilidad Sistemas de emisión del condensador.\n\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Talisman.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques blood raiders pour leurs officiers d'élite.\n\nEffet principal : bonus de perception : + 2\n\nEffet secondaire : réduit de 1 % la durée des modules nécessitant la compétence en systèmes d'émission du capaciteur.\n\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Talisman.", 
+      "de": "Dieser Okularfilter wurde von den Wissenschaftlern der Blood Raiders für den Einsatz durch ihre Eliteoffiziere modifiziert. \r\n\r\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe \r\n\r\nSekundärer Effekt: 1% Reduktion der Dauer von Modulen, die den Skill \"Capacitor Emission Systems\" erfordern \r\n\r\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Talisman-Implantaten", 
+      "en-us": "This ocular filter has been modified by Blood Raider scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +2 bonus to Perception\r\n<b>Secondary Effect:</b> 1% reduction in the duration of modules requiring the Capacitor Emission Systems skill\r\n<b>Set Effect:</b> 2.5% bonus to the strength of all Talisman implant secondary effects", 
+      "es": "Los científicos de los Saqueadores Sanguinarios han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +2 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de reducción de la duración de los módulos que requieren la habilidad Sistemas de emisión del condensador.\r\n\r\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Talisman.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques blood raiders pour leurs officiers d'élite.\r\n\r\nEffet principal : bonus de perception : + 2\r\n\r\nEffet secondaire : réduit de 1 % la durée des modules nécessitant la compétence en systèmes d'émission du capaciteur.\r\n\r\nEffet défini : augmente de 2,5 % la puissance de tous les effets secondaires de l'implant Talisman.", 
       "ja": "ブラッドレイダーの科学者がエリート士官用に改良した接眼レンズフィルター。第1効果：知覚が2ポイント増加第2効果：キャパシタエミッションシステムスキルを必要とするモジュールの起動時間が1%減少セット効果：全てのタリスマンインプラントの第2効果が2.5%増加", 
       "ko": "블러드 레이더 과학자들이 엘리트 장교를 위해 별도로 개발한 시각 필터입니다. <br><br>주 효과: 지각력+2<br><br>보조 효과: 캐패시터 전송 시스템 스킬을 요구하는 모듈의 사이클 시간 1% 감소<br><br>세트 효과: 탈리스만 임플란트 보조 효과 2.5% 증가", 
       "ru": "Этот имплантат фильтрации оптических данных был доработан учёными «Союза охотников за кровью»; доработанными имплантатами пользуются элитные культисты организации. Основной эффект: увеличение характеристики «Восприятие» — на 2 единицы Дополнительный эффект: на 1% сокращается продолжительность рабочего цикла всех модулей, для применения которых необходим навык <url=showinfo:3423>«Дистанционный перенос заряда накопителя»</url> Синергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Талисман»", 
-      "zh": "血袭者科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加2\n\n次要效果：需要“电容散发系统研究”技能的装备的循环时间缩短1%\n\n套件效果：所有“护符”植入体次要效果增加2.5%"
+      "zh": "血袭者科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加2\r\n\r\n次要效果：需要“电容散发系统研究”技能的装备的循环时间缩短1%\r\n\r\n套件效果：所有“护符”植入体次要效果增加2.5%"
     }, 
     "descriptionID": 295652, 
     "groupID": 300, 
@@ -325866,14 +325866,14 @@
     "basePrice": 0.0, 
     "capacity": 0.0, 
     "description": {
-      "de": "Dieser Okularfilter wurde von den Wissenschaftlern der Sisters of EVE für die Anwendung durch deren Elite-Offiziere modifiziert.\n\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe\n\nSekundärer Effekt: 1% Bonus auf die Scanleistung von Sonden\n\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Virtue-Implantaten.", 
-      "en-us": "This ocular filter has been modified by Sisters of EVE scientists for use by their elite officers.\n\nPrimary Effect: +2 bonus to Perception \n\nSecondary Effect: 1% bonus to scan strength of probes\n\nSet Effect: 2.5% bonus to the strength of all Virtue implant secondary effects", 
-      "es": "Las científicas de Sisters of EVE han modificado este filtro ocular para que lo usen sus oficiales de élite.\n\nEfecto principal: +2 de bonificación a la percepción.\n\nEfecto secundario: 1 % de bonificación a la intensidad del escaneo de las sondas.\n\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Virtue.", 
-      "fr": "Ce filtre oculaire a été modifié par des scientifiques affiliés aux Sisters of Eve pour leurs officiers d'élite.\n\nEffet principal : +2 à la perception \n\nEffet secondaire : augmente de 1% la force de scan des sondes.\n\nEffet de set : 2,5% aux bonus des effets secondaires de tous les implants Virtue.", 
-      "ja": "シスターズオブイブの科学者が上級幹部向けに改良した接眼レンズフィルター。\n\n第1効果：知覚が+2ポイント増加\n\n第2効果：プローブのスキャン強度が1%増加\n\nセット効果：バーチュインプラントの第2効果が2.5%増加", 
+      "de": "Dieser Okularfilter wurde von den Wissenschaftlern der Sisters of EVE für die Anwendung durch deren Elite-Offiziere modifiziert.\r\n\r\nPrimärer Effekt: +2 Bonus auf Auffassungsgabe\r\n\r\nSekundärer Effekt: 1% Bonus auf die Scanleistung von Sonden\r\n\r\nSet-Effekt: 2,5% Bonus auf die Stärke aller sekundärer Effekte von Virtue-Implantaten.", 
+      "en-us": "This ocular filter has been modified by Sisters of EVE scientists for use by their elite officers.\r\n\r\n<b>Primary Effect:</b> +2 bonus to Perception \r\n<b>Secondary Effect:</b> 1% bonus to scan strength of probes\r\n<b>Set Effect:</b> 2.5% bonus to the strength of all Virtue implant secondary effects", 
+      "es": "Las científicas de Sisters of EVE han modificado este filtro ocular para que lo usen sus oficiales de élite.\r\n\r\nEfecto principal: +2 de bonificación a la percepción.\r\n\r\nEfecto secundario: 1 % de bonificación a la intensidad del escaneo de las sondas.\r\n\r\nEfecto de conjunto: 2,5 % de bonificación a los efectos secundarios de los implantes Virtue.", 
+      "fr": "Ce filtre oculaire a été modifié par des scientifiques affiliés aux Sisters of Eve pour leurs officiers d'élite.\r\n\r\nEffet principal : +2 à la perception \r\n\r\nEffet secondaire : augmente de 1% la force de scan des sondes.\r\n\r\nEffet de set : 2,5% aux bonus des effets secondaires de tous les implants Virtue.", 
+      "ja": "シスターズオブイブの科学者が上級幹部向けに改良した接眼レンズフィルター。\r\n\r\n第1効果：知覚が+2ポイント増加\r\n\r\n第2効果：プローブのスキャン強度が1%増加\r\n\r\nセット効果：バーチュインプラントの第2効果が2.5%増加", 
       "ko": "이 시각 필터는 시스터 오브 이브 과학자들이 개량한 엘리트 장교 전용 장비입니다. <br><br>주 효과: 지각력+2<br><br>보조 효과: 프로브 스캔 강도 1% 증가<br><br>세트 효과: 버츄 임플란트 보조 효과 2.5% 증가", 
-      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Конгрегации сестёр-служительниц «Евы»; доработанными имплантатами пользуются элитные сотрудники организации.\n\nОсновной эффект: увеличение характеристики «Восприятие» — на 2 единицы \n\nДополнительный эффект: на 1% повышается чувствительность бортовой аппаратуры разведзондов\n\nСинергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Вёрчу»", 
-      "zh": "姐妹会科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\n\n主要效果：感知属性值增加2 \n\n次要效果：探针扫描强度提高1%\n\n套件效果：所有“美德”植入体次要效果增加2.5%"
+      "ru": "Этот имплантат фильтрации оптических данных был доработан учёными Конгрегации сестёр-служительниц «Евы»; доработанными имплантатами пользуются элитные сотрудники организации.\r\n\r\nОсновной эффект: увеличение характеристики «Восприятие» — на 2 единицы \r\n\r\nДополнительный эффект: на 1% повышается чувствительность бортовой аппаратуры разведзондов\r\n\r\nСинергетический эффект: на 2,5% усиливаются все дополнительные эффекты имплантатов серии «Вёрчу»", 
+      "zh": "姐妹会科学家对这种视觉滤镜做了专门修改，以便于他们的精英官员使用。\r\n\r\n主要效果：感知属性值增加2 \r\n\r\n次要效果：探针扫描强度提高1%\r\n\r\n套件效果：所有“美德”植入体次要效果增加2.5%"
     }, 
     "descriptionID": 295664, 
     "groupID": 300, 
@@ -335209,7 +335209,7 @@
       "ja": "粒子ブラスターの動作原理はレールガンとほぼ同じだが、撃ち出す弾は亜原子粒子を磁力で球状に凝縮したものという点が異なる。粒子ブラスターは純粋な破壊力では他のタレット兵器の追随を許さないが、コンテインメントフィールドが急速に崩壊するため、射程はタレット兵器中最短である。\n\n偏光兵器は、主要なステータスに非常に良い影響を及ぼす。ただし、装備した艦船のレジスタンスが完全に無効化されるというデメリットもある。\n\n必要な標準またはアドバンスハイブリッドチャージのタイプ：アンチマター弾、イリジウム弾、アイアン弾、鉛弾、プルトニウム弾、トリウム弾、タングステン弾、ウラン弾、ヌル弾、ボイド弾。", 
       "ko": "입자포의 작동 원리는 레일건과 유사하나 자력으로 뭉쳐 놓은 원자구성입자를 발사한다는 점에서 차이점이 존재합니다. 독보적인 수준의 파괴력을 지녔으나 발사 시 자력 필드가 급속도로 흩어지기 때문에 사거리는 매우 짧습니다. <br><br>극성 무기는 출중한 기본 능력치를 지녔으나 함선에 장착하게 될 경우 피해 저항력이 무효화됩니다. <br><br>일반 또는 상급 하이브리드탄 필요: 반물질탄, 이리듐탄, 강철탄, 납탄, 플루토늄탄, 토륨탄, 텅스텐탄, 우라늄탄, 널, 보이드.", 
       "ru": "Бластеры действуют по тому же принципу, что и рельсотроны, но, в отличие от них, стреляют шарами субатомных частиц, удерживаемых в магнитном поле. Никакое другое орудие не может соперничать с бластерами по убойной силе, но из-за быстрой дисперсии защитного поля заряда они обладают наихудшей дальностью поражения. \n\n«Поляризованное» вооружение имеет высочайшие ключевые характеристики, но оснащённый им корабль полностью лишается сопротивлений всем поражающим факторам.\n\nДля ведения огня из рельсотронов используются стандартные и усовершенствованные гибридные заряды следующих типов: Antimatter, Iridium, Iron, Lead, Plutonium, Thorium, Tungsten, Uranium, Javelin, Spike.", 
-      "zh": "粒子疾速炮的工作原理与磁轨炮基本一致，不同点在于它们发射的是以磁场约束的亚原子微粒球体。单纯就破坏力而言，没有其他级别的炮台可以比得上粒子疾速炮。但由于炮弹约束力场会快速扩散，所以粒子疾速炮的射程是所有炮台中最短的。   偏振式武器的主要参数极佳，但同时会使舰船装配的任何抗性装备完全失效。  使用的普通或高级混合弹药类型：反物质弹药、铱质弹药、铁质弹药、铅质弹药、钚质弹药、钍质弹药、钨质弹药、铀质弹药、“虚空”、“涅磐”。"
+      "zh": "粒子疾速炮的工作原理与磁轨炮基本一致，不同点在于它们发射的是以磁场约束的亚原子微粒球体。单纯就破坏力而言，没有其他级别的炮台可以比得上粒子疾速炮。但由于炮弹约束力场会快速扩散，所以粒子疾速炮的射程是所有炮台中最短的。   偏振式武器的主要参数极佳，但同时会使舰船装配的任何抗性装备完全失效。  使用的普通或高级混合弹药类型：反物质弹药、铱质弹药、铁质弹药、铅质弹药、钚质弹药、钍质弹药、钨质弹药、铀质弹药、“虚空”、“涅槃”。"
     }, 
     "descriptionID": 297091, 
     "graphicID": 21718, 
@@ -335277,7 +335277,7 @@
       "ja": "粒子ブラスターの動作原理はレールガンとほぼ同じだが、撃ち出す弾は亜原子粒子を磁力で球状に凝縮したものという点が異なる。粒子ブラスターは純粋な破壊力では他のタレット兵器の追随を許さないが、コンテインメントフィールドが急速に崩壊するため、射程はタレット兵器中最短である。\n\nポーラライズド系兵器は、主要なステータスに非常に良い影響を及ぼす。ただし、装備した艦船のレジスタンスが完全に無効化されるというデメリットもある。\n\n必要な標準またはアドバンスハイブリッドチャージのタイプ：アンチマター弾、イリジウム弾、アイアン弾、鉛弾、プルトニウム弾、トリウム弾、タングステン弾、ウラン弾、ヌル弾、ボイド弾。", 
       "ko": "입자포의 작동 원리는 레일건과 유사하나 자력으로 뭉쳐 놓은 원자구성입자를 발사한다는 점에서 차이점이 존재합니다. 독보적인 수준의 파괴력을 지녔으나 발사 시 자력 필드가 급속도로 흩어지기 때문에 사거리는 매우 짧습니다. <br><br>극성 무기는 출중한 기본 능력치를 지녔으나 함선에 장착하게 될 경우 피해 저항력이 무효화됩니다. <br><br>일반 또는 상급 하이브리드탄 필요: 반물질탄, 이리듐탄, 강철탄, 납탄, 플루토늄탄, 토륨탄, 텅스텐탄, 우라늄탄, 널, 보이드.", 
       "ru": "Бластеры действуют по тому же принципу, что и рельсотроны, но, в отличие от них, стреляют шарами субатомных частиц, удерживаемых в магнитном поле. Никакое другое орудие не может соперничать с бластерами по убойной силе, но из-за быстрой дисперсии защитного поля заряда они обладают наихудшей дальностью поражения. \n\n«Поляризованное» вооружение имеет высочайшие ключевые характеристики, но оснащённый им корабль полностью лишается сопротивлений всем поражающим факторам.\n\nДля ведения огня из рельсотронов используются стандартные и усовершенствованные гибридные заряды следующих типов: Antimatter, Iridium, Iron, Lead, Plutonium, Thorium, Tungsten, Uranium, Javelin, Spike.", 
-      "zh": "粒子疾速炮的工作原理与磁轨炮基本一致，不同点在于它们发射的是以磁场约束的亚原子微粒球体。单纯就破坏力而言，没有其他级别的炮台可以比得上粒子疾速炮。但由于炮弹约束力场会快速扩散，所以粒子疾速炮的射程是所有炮台中最短的。   偏振式武器的主要参数极佳，但同时会使舰船装配的任何抗性装备完全失效。  使用的普通或高级混合弹药类型：反物质弹药、铱质弹药、铁质弹药、铅质弹药、钚质弹药、钍质弹药、钨质弹药、铀质弹药、“虚空”、“涅磐”。"
+      "zh": "粒子疾速炮的工作原理与磁轨炮基本一致，不同点在于它们发射的是以磁场约束的亚原子微粒球体。单纯就破坏力而言，没有其他级别的炮台可以比得上粒子疾速炮。但由于炮弹约束力场会快速扩散，所以粒子疾速炮的射程是所有炮台中最短的。   偏振式武器的主要参数极佳，但同时会使舰船装配的任何抗性装备完全失效。  使用的普通或高级混合弹药类型：反物质弹药、铱质弹药、铁质弹药、铅质弹药、钚质弹药、钍质弹药、钨质弹药、铀质弹药、“虚空”、“涅槃”。"
     }, 
     "descriptionID": 297094, 
     "graphicID": 21536, 
@@ -335345,7 +335345,7 @@
       "ja": "粒子ブラスターの動作原理はレールガンとほぼ同じだが、撃ち出す弾は亜原子粒子を磁力で球状に凝縮したものという点が異なる。粒子ブラスターは純粋な破壊力では他のタレット兵器の追随を許さないが、コンテインメントフィールドが急速に崩壊するため、射程はタレット兵器中最短である。\n\nポーラライズド系兵器は、主要なステータスに非常に良い影響を及ぼす。ただし、装備した艦船のレジスタンスが完全に無効化されるというデメリットもある。\n\n必要な標準またはアドバンスハイブリッドチャージのタイプ：アンチマター弾、イリジウム弾、アイアン弾、鉛弾、プルトニウム弾、トリウム弾、タングステン弾、ウラン弾、ヌル弾、ボイド弾。", 
       "ko": "입자포의 작동 원리는 레일건과 유사하나 자력으로 뭉쳐 놓은 원자구성입자를 발사한다는 점에서 차이점이 존재합니다. 독보적인 수준의 파괴력을 지녔으나 발사 시 자력 필드가 급속도로 흩어지기 때문에 사거리는 매우 짧습니다. <br><br>극성 무기는 출중한 기본 능력치를 지녔으나 함선에 장착하게 될 경우 피해 저항력이 무효화됩니다. <br><br>일반 또는 상급 하이브리드탄 필요: 반물질탄, 이리듐탄, 강철탄, 납탄, 플루토늄탄, 토륨탄, 텅스텐탄, 우라늄탄, 널, 보이드.", 
       "ru": "Бластеры действуют по тому же принципу, что и рельсотроны, но, в отличие от них, стреляют шарами субатомных частиц, удерживаемых в магнитном поле. Никакое другое орудие не может соперничать с бластерами по убойной силе, но из-за быстрой дисперсии защитного поля заряда они обладают наихудшей дальностью поражения.\n\n«Поляризованное» вооружение имеет высочайшие ключевые характеристики, но оснащённый им корабль полностью лишается сопротивлений всем поражающим факторам. \n\nДля ведения огня из рельсотронов используются стандартные и усовершенствованные гибридные заряды следующих типов: Antimatter, Iridium, Iron, Lead, Plutonium, Thorium, Tungsten, Uranium, Javelin, Spike.", 
-      "zh": "粒子疾速炮的工作原理与磁轨炮基本一致，不同点在于它们发射的是以磁场约束的亚原子微粒球体。单纯就破坏力而言，没有其他级别的炮台可以比得上粒子疾速炮。但由于炮弹约束力场会快速扩散，所以粒子疾速炮的射程是所有炮台中最短的。  偏振式武器的主要参数极佳，但同时会使舰船装配的任何抗性装备完全失效。   使用的普通或高级混合弹药类型：反物质弹药、铱质弹药、铁质弹药、铅质弹药、钚质弹药、钍质弹药、钨质弹药、铀质弹药、“虚空”、“涅磐”。"
+      "zh": "粒子疾速炮的工作原理与磁轨炮基本一致，不同点在于它们发射的是以磁场约束的亚原子微粒球体。单纯就破坏力而言，没有其他级别的炮台可以比得上粒子疾速炮。但由于炮弹约束力场会快速扩散，所以粒子疾速炮的射程是所有炮台中最短的。  偏振式武器的主要参数极佳，但同时会使舰船装配的任何抗性装备完全失效。   使用的普通或高级混合弹药类型：反物质弹药、铱质弹药、铁质弹药、铅质弹药、钚质弹药、钍质弹药、钨质弹药、铀质弹药、“虚空”、“涅槃”。"
     }, 
     "descriptionID": 297097, 
     "graphicID": 21589, 
@@ -336688,7 +336688,7 @@
     "capacity": 0.0, 
     "description": {
       "de": "Skill zur Bedienung von ORE-Frachtern.", 
-      "en-us": "Skill at operating ORE freighters.", 
+      "en-us": "Skill for the operation of ORE freighters.", 
       "es": "Habilidad en el manejo de cargueros de ORE.", 
       "fr": "Compétence permettant de manœuvrer des transports de fret ORE.", 
       "ja": "ORE超大型輸送艦を操作するスキル", 
