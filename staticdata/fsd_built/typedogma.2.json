@@ -249472,6 +249472,10 @@
       {
         "attributeID": 1492, 
         "value": -10.0
+      }, 
+      {
+        "attributeID": 6548, 
+        "value": 10.0
       }
     ], 
     "dogmaEffects": [
@@ -249489,6 +249493,10 @@
       }, 
       {
         "effectID": 8099, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13098, 
         "isDefault": 0
       }
     ]
@@ -250516,6 +250524,10 @@
       {
         "attributeID": 1492, 
         "value": -4.0
+      }, 
+      {
+        "attributeID": 6548, 
+        "value": 5.0
       }
     ], 
     "dogmaEffects": [
@@ -250533,6 +250545,10 @@
       }, 
       {
         "effectID": 8099, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13098, 
         "isDefault": 0
       }
     ]
@@ -648352,7 +648368,7 @@
       }, 
       {
         "attributeID": 37, 
-        "value": 210.0
+        "value": 250.0
       }, 
       {
         "attributeID": 48, 
@@ -648372,7 +648388,7 @@
       }, 
       {
         "attributeID": 76, 
-        "value": 42500.0
+        "value": 45000.0
       }, 
       {
         "attributeID": 79, 
@@ -648632,7 +648648,7 @@
       }, 
       {
         "attributeID": 1556, 
-        "value": 21000.0
+        "value": 28000.0
       }, 
       {
         "attributeID": 1768, 
@@ -689036,7 +689052,7 @@
       }, 
       {
         "attributeID": 633, 
-        "value": 5.0
+        "value": 15.0
       }, 
       {
         "attributeID": 847, 
@@ -808628,6 +808644,1329 @@
       }
     ]
   }, 
+  "98229": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 175, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 176, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 177, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 178, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 179, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3402.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 86400000.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 10.0
+      }, 
+      {
+        "attributeID": 1890, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1916, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 302, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 304, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 306, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 308, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 310, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98230": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 175, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 176, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 177, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 178, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 179, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3402.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 86400000.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 10.0
+      }, 
+      {
+        "attributeID": 1890, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1916, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 302, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 304, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 306, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 308, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 310, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98231": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 175, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 176, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 177, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 178, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 179, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3402.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 259200000.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 10.0
+      }, 
+      {
+        "attributeID": 1890, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1916, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 302, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 304, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 306, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 308, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 310, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98232": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 14.0
+      }, 
+      {
+        "attributeID": 1229, 
+        "value": -8.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 3196, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98233": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 3.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 14.0
+      }, 
+      {
+        "attributeID": 1229, 
+        "value": -12.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 3196, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98234": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 14.0
+      }, 
+      {
+        "attributeID": 1229, 
+        "value": -16.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 3196, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98235": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 14.0
+      }, 
+      {
+        "attributeID": 1229, 
+        "value": -20.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 3196, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98236": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 337, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 15.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 446, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98237": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 337, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 3.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 15.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 446, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98238": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 337, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 15.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 446, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98239": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 337, 
+        "value": 10.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 15.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 446, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98240": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 314, 
+        "value": -4.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 15.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 485, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98241": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 314, 
+        "value": -6.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 3.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 15.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 485, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98242": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 314, 
+        "value": -8.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 15.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 485, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98243": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 314, 
+        "value": -10.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 15.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 485, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98244": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 318, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 16.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 8291, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98245": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 318, 
+        "value": 12.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 3.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 16.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 8291, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98246": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 318, 
+        "value": 16.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 16.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 8291, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98247": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 318, 
+        "value": 20.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 16.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 8291, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98248": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 64, 
+        "value": 1.04
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 17.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 2803, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98249": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 64, 
+        "value": 1.06
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 3.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 17.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 2803, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98250": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 64, 
+        "value": 1.08
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 17.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 2803, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98251": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 64, 
+        "value": 1.1
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 17.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 2803, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98252": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 767, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 17.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 5189, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98253": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 3.0
+      }, 
+      {
+        "attributeID": 767, 
+        "value": 12.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 17.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 5189, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98254": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 767, 
+        "value": 16.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 17.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 5189, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98255": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 182, 
+        "value": 3405.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 330, 
+        "value": 7200000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 767, 
+        "value": 20.0
+      }, 
+      {
+        "attributeID": 1087, 
+        "value": 17.0
+      }, 
+      {
+        "attributeID": 2422, 
+        "value": 20832.45763888889
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 5189, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98256": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 2067, 
+        "value": 6000.0
+      }, 
+      {
+        "attributeID": 2832, 
+        "value": 10.0
+      }, 
+      {
+        "attributeID": 3026, 
+        "value": 554517.0
+      }, 
+      {
+        "attributeID": 5783, 
+        "value": 45.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98257": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 2067, 
+        "value": 6000.0
+      }, 
+      {
+        "attributeID": 2832, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 3026, 
+        "value": 554516.0
+      }, 
+      {
+        "attributeID": 5783, 
+        "value": 30.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98258": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 2067, 
+        "value": 6000.0
+      }, 
+      {
+        "attributeID": 2832, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 3026, 
+        "value": 554519.0
+      }, 
+      {
+        "attributeID": 5783, 
+        "value": 30.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98259": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 2067, 
+        "value": 6000.0
+      }, 
+      {
+        "attributeID": 2832, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 3026, 
+        "value": 554515.0
+      }, 
+      {
+        "attributeID": 5783, 
+        "value": 15.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98260": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 2067, 
+        "value": 6000.0
+      }, 
+      {
+        "attributeID": 2832, 
+        "value": 10.0
+      }, 
+      {
+        "attributeID": 3026, 
+        "value": 554520.0
+      }, 
+      {
+        "attributeID": 5783, 
+        "value": 45.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98261": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 2067, 
+        "value": 6000.0
+      }, 
+      {
+        "attributeID": 2832, 
+        "value": 10.0
+      }, 
+      {
+        "attributeID": 3026, 
+        "value": 554514.0
+      }, 
+      {
+        "attributeID": 5783, 
+        "value": 45.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98262": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 2067, 
+        "value": 6000.0
+      }, 
+      {
+        "attributeID": 2832, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 3026, 
+        "value": 554512.0
+      }, 
+      {
+        "attributeID": 5783, 
+        "value": 15.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98263": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 2067, 
+        "value": 6000.0
+      }, 
+      {
+        "attributeID": 2832, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 3026, 
+        "value": 554518.0
+      }, 
+      {
+        "attributeID": 5783, 
+        "value": 15.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98264": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 2067, 
+        "value": 6000.0
+      }, 
+      {
+        "attributeID": 2832, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 3026, 
+        "value": 554513.0
+      }, 
+      {
+        "attributeID": 5783, 
+        "value": 30.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
   "98309": {
     "dogmaAttributes": [
       {
@@ -813257,6 +814596,3510 @@
       }
     ]
   }, 
+  "98707": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 20.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 44.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3420.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 984, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 985, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 986, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 987, 
+        "value": -52.25
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1208, 
+        "value": 30.0
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 3.4
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 3030, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 5230, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13083, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98708": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 30.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 36.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 20000.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3394.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 984, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 985, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 986, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 987, 
+        "value": -52.25
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1208, 
+        "value": 30.0
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 6.6
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 11, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 3030, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 5231, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13083, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98709": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 12.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 24.0
+      }, 
+      {
+        "attributeID": 54, 
+        "value": 36000.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 5000.0
+      }, 
+      {
+        "attributeID": 183, 
+        "value": 19921.0
+      }, 
+      {
+        "attributeID": 278, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 554, 
+        "value": 28.5
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 1.7
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1937, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 2044, 
+        "value": 90000.0
+      }, 
+      {
+        "attributeID": 2138, 
+        "value": 2114.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 5758, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 6425, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13084, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98710": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 10.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 35.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 128, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3317.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 349, 
+        "value": 14.25
+      }, 
+      {
+        "attributeID": 351, 
+        "value": 7.125
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 604, 
+        "value": 907.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 767, 
+        "value": 14.25
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 3.3
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1795, 
+        "value": 0.01
+      }, 
+      {
+        "attributeID": 1935, 
+        "value": 30.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 4559, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 5754, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13085, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98711": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 7.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 35.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 128, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 12441.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 547, 
+        "value": 5.225
+      }, 
+      {
+        "attributeID": 596, 
+        "value": 5.225
+      }, 
+      {
+        "attributeID": 604, 
+        "value": 1400.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 847, 
+        "value": 7.8375
+      }, 
+      {
+        "attributeID": 848, 
+        "value": -7.8375
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 3.3
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1795, 
+        "value": 0.01
+      }, 
+      {
+        "attributeID": 1935, 
+        "value": 30.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 6135, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 6144, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13085, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98712": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 20, 
+        "value": -60.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 30.0
+      }, 
+      {
+        "attributeID": 54, 
+        "value": 9500.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 5000.0
+      }, 
+      {
+        "attributeID": 158, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3435.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1222, 
+        "value": 60.0
+      }, 
+      {
+        "attributeID": 2044, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 2138, 
+        "value": 2115.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 3174, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 6426, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13087, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98713": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 160.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 138.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 28.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 12000.0
+      }, 
+      {
+        "attributeID": 84, 
+        "value": 349.6
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3393.0
+      }, 
+      {
+        "attributeID": 183, 
+        "value": 3392.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 278, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1206, 
+        "value": -15.0
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 5.3
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1230, 
+        "value": 25.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 11, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 27, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 3200, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13089, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98714": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 60.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 13.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 58.0
+      }, 
+      {
+        "attributeID": 68, 
+        "value": 98.8
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 3000.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3416.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 3.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1206, 
+        "value": -15.0
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1231, 
+        "value": 25.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 4, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 3201, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13090, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98715": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 160.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 165.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 115.0
+      }, 
+      {
+        "attributeID": 68, 
+        "value": 262.2
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 4000.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3416.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1206, 
+        "value": -15.0
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 1.3
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1231, 
+        "value": 25.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 4, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 3201, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13090, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98716": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 165.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 25.0
+      }, 
+      {
+        "attributeID": 56, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 12632.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3417.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 604, 
+        "value": 87.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 978, 
+        "value": 10.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1206, 
+        "value": -30.0
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1795, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 48, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 3002, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13091, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98717": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 90.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 20, 
+        "value": 128.25
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 55.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 25.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3450.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 567, 
+        "value": 15000000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 763, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 796, 
+        "value": 5000000.0
+      }, 
+      {
+        "attributeID": 801, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.04
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 5.7
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1223, 
+        "value": 70.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 3175, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 6731, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13088, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98718": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 400.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 2070.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 55.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 15000.0
+      }, 
+      {
+        "attributeID": 84, 
+        "value": 874.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3393.0
+      }, 
+      {
+        "attributeID": 183, 
+        "value": 3392.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 278, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1206, 
+        "value": -15.0
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 5.4
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1230, 
+        "value": 25.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 11, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 27, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 3200, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13089, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98719": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 400.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 550.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 230.0
+      }, 
+      {
+        "attributeID": 68, 
+        "value": 655.5
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 5000.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3416.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1206, 
+        "value": -15.0
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 1.4
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1231, 
+        "value": 25.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 4, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 3201, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13090, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98720": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 1925.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 56, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 12632.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3417.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 604, 
+        "value": 87.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 978, 
+        "value": 10.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1206, 
+        "value": -30.0
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 3.2
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1795, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 48, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 3002, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13091, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98721": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 12.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 16.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 128, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3428.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 309, 
+        "value": 28.5
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 566, 
+        "value": 28.5
+      }, 
+      {
+        "attributeID": 604, 
+        "value": 910.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 1027, 
+        "value": 48.0
+      }, 
+      {
+        "attributeID": 1028, 
+        "value": 48.0
+      }, 
+      {
+        "attributeID": 1029, 
+        "value": 48.0
+      }, 
+      {
+        "attributeID": 1030, 
+        "value": 48.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 3.4
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1795, 
+        "value": 0.01
+      }, 
+      {
+        "attributeID": 1936, 
+        "value": 30.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 2670, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 5757, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13086, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98722": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 350.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 20, 
+        "value": 128.25
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 688.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 50.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3450.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 567, 
+        "value": 150000000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 763, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 796, 
+        "value": 50000000.0
+      }, 
+      {
+        "attributeID": 801, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.04
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 4.1
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1223, 
+        "value": 70.0
+      }, 
+      {
+        "attributeID": 2431, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 6539, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 3175, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 6731, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 13082, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13088, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98723": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 1153, 
+        "value": 250.0
+      }, 
+      {
+        "attributeID": 1544, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1547, 
+        "value": 2.0
+      }, 
+      {
+        "attributeID": 6540, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 6541, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 6542, 
+        "value": 3.75
+      }, 
+      {
+        "attributeID": 6543, 
+        "value": 7.5
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 2663, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 13092, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13093, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13094, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98724": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 1153, 
+        "value": 250.0
+      }, 
+      {
+        "attributeID": 1544, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1547, 
+        "value": 3.0
+      }, 
+      {
+        "attributeID": 6540, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 6541, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 6542, 
+        "value": 3.75
+      }, 
+      {
+        "attributeID": 6543, 
+        "value": 7.5
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 2663, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 13092, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13093, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13094, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98725": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 1153, 
+        "value": 250.0
+      }, 
+      {
+        "attributeID": 1544, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1547, 
+        "value": 2.0
+      }, 
+      {
+        "attributeID": 6540, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 6541, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 6542, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 6543, 
+        "value": 12.5
+      }, 
+      {
+        "attributeID": 6545, 
+        "value": -20.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 2663, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 13092, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13093, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13094, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13095, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98726": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 1153, 
+        "value": 250.0
+      }, 
+      {
+        "attributeID": 1544, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1547, 
+        "value": 3.0
+      }, 
+      {
+        "attributeID": 6540, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 6541, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 6542, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 6543, 
+        "value": 12.5
+      }, 
+      {
+        "attributeID": 6545, 
+        "value": -20.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 2663, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 13092, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13093, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13094, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13095, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98749": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 5.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98750": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 5.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98751": {
+    "dogmaAttributes": [], 
+    "dogmaEffects": []
+  }, 
+  "98752": {
+    "dogmaAttributes": [], 
+    "dogmaEffects": []
+  }, 
+  "98753": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 6.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98754": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 3.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98755": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 6.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98756": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 6.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98757": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 6.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98758": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 6.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98759": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 6.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98760": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 3.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98761": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 6.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98762": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 6.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98763": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 6.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98764": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 9.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98765": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 9.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98766": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 9.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98767": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 6.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98768": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 1955, 
+        "value": 9.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "98816": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 290.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 20, 
+        "value": 147.5
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 688.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 55.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3450.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 567, 
+        "value": 150000000.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 763, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 796, 
+        "value": 50000000.0
+      }, 
+      {
+        "attributeID": 801, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.04
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 4.1
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1223, 
+        "value": 50.0
+      }, 
+      {
+        "attributeID": 1692, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 6373, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 3175, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 6731, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 12990, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98817": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 56.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 30.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3420.0
+      }, 
+      {
+        "attributeID": 183, 
+        "value": 32797.0
+      }, 
+      {
+        "attributeID": 271, 
+        "value": 0.85
+      }, 
+      {
+        "attributeID": 272, 
+        "value": 0.85
+      }, 
+      {
+        "attributeID": 273, 
+        "value": 0.85
+      }, 
+      {
+        "attributeID": 274, 
+        "value": 0.85
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 3.0
+      }, 
+      {
+        "attributeID": 278, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 763, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.01
+      }, 
+      {
+        "attributeID": 1206, 
+        "value": -15.0
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1544, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1692, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 1849, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 6373, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 3002, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 12990, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 13096, 
+        "isDefault": 1
+      }
+    ]
+  }, 
+  "98823": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 50.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 29.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 12000.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3420.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 984, 
+        "value": -40.62
+      }, 
+      {
+        "attributeID": 985, 
+        "value": -40.62
+      }, 
+      {
+        "attributeID": 986, 
+        "value": -40.62
+      }, 
+      {
+        "attributeID": 987, 
+        "value": -40.62
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.01
+      }, 
+      {
+        "attributeID": 1208, 
+        "value": 20.0
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1692, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 6373, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 3035, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 5230, 
+        "isDefault": 1
+      }, 
+      {
+        "effectID": 12990, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98824": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3318.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 349, 
+        "value": 21.0
+      }, 
+      {
+        "attributeID": 351, 
+        "value": 10.5
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 767, 
+        "value": 10.0
+      }, 
+      {
+        "attributeID": 1692, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 6373, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 11, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 3655, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 3656, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 4527, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 12990, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98825": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 149, 
+        "value": 0.95
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3394.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 1076, 
+        "value": 12.5
+      }, 
+      {
+        "attributeID": 1692, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 6373, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 11, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 59, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 2865, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 12990, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98826": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 3.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 20.0
+      }, 
+      {
+        "attributeID": 72, 
+        "value": 550.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3425.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 983, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 1692, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 6373, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 21, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 2029, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 12990, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98827": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 30.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 28.0
+      }, 
+      {
+        "attributeID": 72, 
+        "value": 1200.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3425.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 983, 
+        "value": 3.0
+      }, 
+      {
+        "attributeID": 1692, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 6373, 
+        "value": 1.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 21, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 2029, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 12990, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98828": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 155.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 72, 
+        "value": 2750.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3425.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 983, 
+        "value": 15.0
+      }, 
+      {
+        "attributeID": 1692, 
+        "value": 4.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 21, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 2029, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98831": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 6, 
+        "value": 15.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 30, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 50, 
+        "value": 40.0
+      }, 
+      {
+        "attributeID": 54, 
+        "value": 52000.0
+      }, 
+      {
+        "attributeID": 73, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 128, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 182, 
+        "value": 3434.0
+      }, 
+      {
+        "attributeID": 277, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 349, 
+        "value": -18.2
+      }, 
+      {
+        "attributeID": 351, 
+        "value": -18.2
+      }, 
+      {
+        "attributeID": 422, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 604, 
+        "value": 909.0
+      }, 
+      {
+        "attributeID": 633, 
+        "value": 15.0
+      }, 
+      {
+        "attributeID": 767, 
+        "value": -18.2
+      }, 
+      {
+        "attributeID": 1180, 
+        "value": 0.02
+      }, 
+      {
+        "attributeID": 1211, 
+        "value": 3.4
+      }, 
+      {
+        "attributeID": 1212, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1795, 
+        "value": 0.01
+      }, 
+      {
+        "attributeID": 1935, 
+        "value": 20.0
+      }, 
+      {
+        "attributeID": 2044, 
+        "value": 26000.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 13, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 16, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 5754, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 6424, 
+        "isDefault": 1
+      }
+    ]
+  }, 
+  "98834": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 12000.0
+      }, 
+      {
+        "attributeID": 20, 
+        "value": -85.0
+      }, 
+      {
+        "attributeID": 37, 
+        "value": 636.0
+      }, 
+      {
+        "attributeID": 51, 
+        "value": 7875.0
+      }, 
+      {
+        "attributeID": 54, 
+        "value": 5000.0
+      }, 
+      {
+        "attributeID": 55, 
+        "value": 554000.0
+      }, 
+      {
+        "attributeID": 64, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 70, 
+        "value": 0.122
+      }, 
+      {
+        "attributeID": 76, 
+        "value": 250000.0
+      }, 
+      {
+        "attributeID": 109, 
+        "value": 0.66
+      }, 
+      {
+        "attributeID": 110, 
+        "value": 0.66
+      }, 
+      {
+        "attributeID": 111, 
+        "value": 0.66
+      }, 
+      {
+        "attributeID": 113, 
+        "value": 0.66
+      }, 
+      {
+        "attributeID": 114, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 116, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 117, 
+        "value": 250.0
+      }, 
+      {
+        "attributeID": 118, 
+        "value": 170.0
+      }, 
+      {
+        "attributeID": 158, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 160, 
+        "value": 20.0
+      }, 
+      {
+        "attributeID": 192, 
+        "value": 7.0
+      }, 
+      {
+        "attributeID": 208, 
+        "value": 34.0
+      }, 
+      {
+        "attributeID": 209, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 210, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 211, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 245, 
+        "value": 13821.0
+      }, 
+      {
+        "attributeID": 246, 
+        "value": 394.0
+      }, 
+      {
+        "attributeID": 263, 
+        "value": 15000.0
+      }, 
+      {
+        "attributeID": 265, 
+        "value": 13000.0
+      }, 
+      {
+        "attributeID": 267, 
+        "value": 0.5
+      }, 
+      {
+        "attributeID": 268, 
+        "value": 0.75
+      }, 
+      {
+        "attributeID": 269, 
+        "value": 0.8
+      }, 
+      {
+        "attributeID": 270, 
+        "value": 0.65
+      }, 
+      {
+        "attributeID": 271, 
+        "value": 0.4
+      }, 
+      {
+        "attributeID": 272, 
+        "value": 0.29
+      }, 
+      {
+        "attributeID": 273, 
+        "value": 0.24
+      }, 
+      {
+        "attributeID": 274, 
+        "value": 0.39
+      }, 
+      {
+        "attributeID": 479, 
+        "value": 730000.0
+      }, 
+      {
+        "attributeID": 481, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 482, 
+        "value": 13240.0
+      }, 
+      {
+        "attributeID": 484, 
+        "value": 0.75
+      }, 
+      {
+        "attributeID": 508, 
+        "value": 142.0
+      }, 
+      {
+        "attributeID": 525, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 552, 
+        "value": 388.0
+      }, 
+      {
+        "attributeID": 562, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 564, 
+        "value": 179.0
+      }, 
+      {
+        "attributeID": 580, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 581, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 582, 
+        "value": 3000.0
+      }, 
+      {
+        "attributeID": 583, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 600, 
+        "value": 3.0
+      }, 
+      {
+        "attributeID": 620, 
+        "value": 40000.0
+      }, 
+      {
+        "attributeID": 665, 
+        "value": 15000.0
+      }, 
+      {
+        "attributeID": 1133, 
+        "value": 4.0
+      }, 
+      {
+        "attributeID": 2499, 
+        "value": 3000.0
+      }, 
+      {
+        "attributeID": 2500, 
+        "value": 1000.0
+      }, 
+      {
+        "attributeID": 2501, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 2502, 
+        "value": 2.0
+      }, 
+      {
+        "attributeID": 2503, 
+        "value": 5000.0
+      }, 
+      {
+        "attributeID": 2504, 
+        "value": 15000.0
+      }, 
+      {
+        "attributeID": 2505, 
+        "value": 6.0
+      }, 
+      {
+        "attributeID": 2510, 
+        "value": 2.0
+      }, 
+      {
+        "attributeID": 2723, 
+        "value": 475.0
+      }, 
+      {
+        "attributeID": 2724, 
+        "value": 100.0
+      }, 
+      {
+        "attributeID": 2725, 
+        "value": 4000.0
+      }, 
+      {
+        "attributeID": 2784, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 2785, 
+        "value": 2.0
+      }, 
+      {
+        "attributeID": 2786, 
+        "value": 20000.0
+      }, 
+      {
+        "attributeID": 6271, 
+        "value": 99398.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 10, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 6743, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 6744, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "98835": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 2500.0
+      }, 
+      {
+        "attributeID": 37, 
+        "value": 1000.0
+      }, 
+      {
+        "attributeID": 51, 
+        "value": 5000.0
+      }, 
+      {
+        "attributeID": 54, 
+        "value": 20000.0
+      }, 
+      {
+        "attributeID": 55, 
+        "value": 150000.0
+      }, 
+      {
+        "attributeID": 64, 
+        "value": 5.0
+      }, 
+      {
+        "attributeID": 70, 
+        "value": 0.3
+      }, 
+      {
+        "attributeID": 76, 
+        "value": 100000.0
+      }, 
+      {
+        "attributeID": 97, 
+        "value": 35.0
+      }, 
+      {
+        "attributeID": 109, 
+        "value": 0.67
+      }, 
+      {
+        "attributeID": 110, 
+        "value": 0.67
+      }, 
+      {
+        "attributeID": 111, 
+        "value": 0.67
+      }, 
+      {
+        "attributeID": 113, 
+        "value": 0.67
+      }, 
+      {
+        "attributeID": 114, 
+        "value": 14.0
+      }, 
+      {
+        "attributeID": 116, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 117, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 118, 
+        "value": 10.0
+      }, 
+      {
+        "attributeID": 158, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 160, 
+        "value": 200.0
+      }, 
+      {
+        "attributeID": 192, 
+        "value": 7.0
+      }, 
+      {
+        "attributeID": 208, 
+        "value": 24.0
+      }, 
+      {
+        "attributeID": 209, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 210, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 211, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 245, 
+        "value": 13827.0
+      }, 
+      {
+        "attributeID": 246, 
+        "value": 395.0
+      }, 
+      {
+        "attributeID": 263, 
+        "value": 6000.0
+      }, 
+      {
+        "attributeID": 265, 
+        "value": 2500.0
+      }, 
+      {
+        "attributeID": 267, 
+        "value": 0.42
+      }, 
+      {
+        "attributeID": 268, 
+        "value": 0.68
+      }, 
+      {
+        "attributeID": 269, 
+        "value": 0.63
+      }, 
+      {
+        "attributeID": 270, 
+        "value": 0.55
+      }, 
+      {
+        "attributeID": 271, 
+        "value": 0.4
+      }, 
+      {
+        "attributeID": 272, 
+        "value": 0.23
+      }, 
+      {
+        "attributeID": 273, 
+        "value": 0.27
+      }, 
+      {
+        "attributeID": 274, 
+        "value": 0.34
+      }, 
+      {
+        "attributeID": 479, 
+        "value": 1200000.0
+      }, 
+      {
+        "attributeID": 481, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 482, 
+        "value": 1000.0
+      }, 
+      {
+        "attributeID": 484, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 508, 
+        "value": 500.0
+      }, 
+      {
+        "attributeID": 524, 
+        "value": 0.75
+      }, 
+      {
+        "attributeID": 525, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 552, 
+        "value": 120.0
+      }, 
+      {
+        "attributeID": 562, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 564, 
+        "value": 340.0
+      }, 
+      {
+        "attributeID": 580, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 581, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 582, 
+        "value": 3000.0
+      }, 
+      {
+        "attributeID": 583, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 600, 
+        "value": 25.0
+      }, 
+      {
+        "attributeID": 620, 
+        "value": 40000.0
+      }, 
+      {
+        "attributeID": 665, 
+        "value": 16000.0
+      }, 
+      {
+        "attributeID": 1133, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 2519, 
+        "value": 5000.0
+      }, 
+      {
+        "attributeID": 2520, 
+        "value": 12000.0
+      }, 
+      {
+        "attributeID": 2521, 
+        "value": 8000.0
+      }, 
+      {
+        "attributeID": 2522, 
+        "value": 12.0
+      }, 
+      {
+        "attributeID": 2523, 
+        "value": 5000.0
+      }, 
+      {
+        "attributeID": 2524, 
+        "value": 20000.0
+      }, 
+      {
+        "attributeID": 2525, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 2526, 
+        "value": 2.0
+      }, 
+      {
+        "attributeID": 2723, 
+        "value": 60.0
+      }, 
+      {
+        "attributeID": 2724, 
+        "value": 140.0
+      }, 
+      {
+        "attributeID": 2725, 
+        "value": 6000.0
+      }, 
+      {
+        "attributeID": 2786, 
+        "value": 8000.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 10, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 6754, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 6756, 
+        "isDefault": 0
+      }, 
+      {
+        "effectID": 6990, 
+        "isDefault": 0
+      }
+    ]
+  }, 
   "98845": {
     "dogmaAttributes": [
       {
@@ -813371,5 +818214,328 @@
       }
     ], 
     "dogmaEffects": []
+  }, 
+  "99036": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 100000000.0
+      }, 
+      {
+        "attributeID": 2787, 
+        "value": 99012929.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "99051": {
+    "dogmaAttributes": [], 
+    "dogmaEffects": []
+  }, 
+  "99052": {
+    "dogmaAttributes": [], 
+    "dogmaEffects": []
+  }, 
+  "99053": {
+    "dogmaAttributes": [], 
+    "dogmaEffects": []
+  }, 
+  "99054": {
+    "dogmaAttributes": [], 
+    "dogmaEffects": []
+  }, 
+  "99055": {
+    "dogmaAttributes": [], 
+    "dogmaEffects": []
+  }, 
+  "99056": {
+    "dogmaAttributes": [], 
+    "dogmaEffects": []
+  }, 
+  "99057": {
+    "dogmaAttributes": [], 
+    "dogmaEffects": []
+  }, 
+  "99058": {
+    "dogmaAttributes": [], 
+    "dogmaEffects": []
+  }, 
+  "99295": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 3095, 
+        "value": -10.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 8080, 
+        "isDefault": 0
+      }
+    ]
+  }, 
+  "99299": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 3, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 9, 
+        "value": 10000000.0
+      }, 
+      {
+        "attributeID": 55, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 136, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 263, 
+        "value": 7500000.0
+      }, 
+      {
+        "attributeID": 265, 
+        "value": 7500000.0
+      }, 
+      {
+        "attributeID": 479, 
+        "value": 10800000.0
+      }, 
+      {
+        "attributeID": 481, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 482, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 484, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 524, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 552, 
+        "value": 4000.0
+      }, 
+      {
+        "attributeID": 562, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 854, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 1341, 
+        "value": 500004.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "99316": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 100000000.0
+      }
+    ], 
+    "dogmaEffects": []
+  }, 
+  "99398": {
+    "dogmaAttributes": [
+      {
+        "attributeID": 9, 
+        "value": 350.0
+      }, 
+      {
+        "attributeID": 20, 
+        "value": -30.0
+      }, 
+      {
+        "attributeID": 37, 
+        "value": 2000.0
+      }, 
+      {
+        "attributeID": 51, 
+        "value": 2000.0
+      }, 
+      {
+        "attributeID": 54, 
+        "value": 4200.0
+      }, 
+      {
+        "attributeID": 55, 
+        "value": 2500000.0
+      }, 
+      {
+        "attributeID": 64, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 70, 
+        "value": 100.0
+      }, 
+      {
+        "attributeID": 79, 
+        "value": 2000.0
+      }, 
+      {
+        "attributeID": 114, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 116, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 117, 
+        "value": 70.0
+      }, 
+      {
+        "attributeID": 118, 
+        "value": 30.0
+      }, 
+      {
+        "attributeID": 158, 
+        "value": 3000.0
+      }, 
+      {
+        "attributeID": 160, 
+        "value": 4000.0
+      }, 
+      {
+        "attributeID": 192, 
+        "value": 8.0
+      }, 
+      {
+        "attributeID": 208, 
+        "value": 22.5
+      }, 
+      {
+        "attributeID": 209, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 210, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 211, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 263, 
+        "value": 650.0
+      }, 
+      {
+        "attributeID": 265, 
+        "value": 250.0
+      }, 
+      {
+        "attributeID": 267, 
+        "value": 0.5
+      }, 
+      {
+        "attributeID": 268, 
+        "value": 0.9
+      }, 
+      {
+        "attributeID": 269, 
+        "value": 0.75
+      }, 
+      {
+        "attributeID": 270, 
+        "value": 0.55
+      }, 
+      {
+        "attributeID": 271, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 272, 
+        "value": 0.5
+      }, 
+      {
+        "attributeID": 273, 
+        "value": 0.6
+      }, 
+      {
+        "attributeID": 274, 
+        "value": 0.8
+      }, 
+      {
+        "attributeID": 479, 
+        "value": 200000.0
+      }, 
+      {
+        "attributeID": 481, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 482, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 484, 
+        "value": 0.75
+      }, 
+      {
+        "attributeID": 508, 
+        "value": 500.0
+      }, 
+      {
+        "attributeID": 524, 
+        "value": 0.75
+      }, 
+      {
+        "attributeID": 552, 
+        "value": 100.0
+      }, 
+      {
+        "attributeID": 562, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 620, 
+        "value": 40000.0
+      }, 
+      {
+        "attributeID": 2189, 
+        "value": 1.0
+      }, 
+      {
+        "attributeID": 2499, 
+        "value": 5000.0
+      }, 
+      {
+        "attributeID": 2500, 
+        "value": 10000.0
+      }, 
+      {
+        "attributeID": 2501, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 2502, 
+        "value": 0.0
+      }, 
+      {
+        "attributeID": 2786, 
+        "value": 2500.0
+      }
+    ], 
+    "dogmaEffects": [
+      {
+        "effectID": 6743, 
+        "isDefault": 0
+      }
+    ]
   }
 }

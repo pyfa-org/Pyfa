@@ -153,4 +153,7 @@ SYNCHRONIZER_SETS = {
     12992: SynchronizerSet(rigTypeIDs=frozenset((96625, 96640, 96641)), moduleAttrID=6375, rigAttrID=6380),
     # rigSetDominationBonusModAddSetRigGroup: Small, Medium, Large Domination Synchronizer
     # rigSetDominationAngelModule on modules, rigSetDominationAngelBonus on rigs
-    12993: SynchronizerSet(rigTypeIDs=frozenset((96723, 96725, 96726)), moduleAttrID=6376, rigAttrID=6381)}
+    12993: SynchronizerSet(rigTypeIDs=frozenset((96723, 96725, 96726)), moduleAttrID=6376, rigAttrID=6381),
+    # cryostormSetModuleModAddSetRigGroup: Medium, Large, Kattar's Modified Medium, Large Cryonic Synchronizer
+    # cryostormSetModule on modules, rigSetCryostormBonus on rigs
+    13082: SynchronizerSet(rigTypeIDs=frozenset((98723, 98724, 98725, 98726)), moduleAttrID=6539, rigAttrID=6540)}
