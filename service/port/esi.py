@@ -55,6 +55,36 @@ INV_FLAG_CARGOBAY = 5
 INV_FLAG_DRONEBAY = 87
 INV_FLAG_FIGHTER = 158
 
+INV_FLAG_NAME_CARGOBAY = "Cargo"
+INV_FLAG_NAME_DRONEBAY = "DroneBay"
+INV_FLAG_NAME_FIGHTER = "FighterBay"
+
+SLOT_FLAG_NAMES = {
+    FittingSlot.LOW: "LoSlot",
+    FittingSlot.MED: "MedSlot",
+    FittingSlot.HIGH: "HiSlot",
+    FittingSlot.RIG: "RigSlot",
+    FittingSlot.SUBSYSTEM: "SubSystemSlot",
+    FittingSlot.SERVICE: "ServiceSlot"
+}
+
+INV_FLAG_NAMES = {
+    INV_FLAG_CARGOBAY: INV_FLAG_NAME_CARGOBAY,
+    INV_FLAG_DRONEBAY: INV_FLAG_NAME_DRONEBAY,
+    INV_FLAG_FIGHTER: INV_FLAG_NAME_FIGHTER
+}
+
+_FLAG_TO_INV = {name.lower(): invFlag for invFlag, name in INV_FLAG_NAMES.items()}
+_FLAG_TO_INV.update({name.lower(): invFlag for slot, name in SLOT_FLAG_NAMES.items() for invFlag in [INV_FLAGS[slot]]})
+
+
+def flagToInvFlag(flag):
+    # ESI switched from invFlag numbers to their names, "HiSlot3" instead of 27. Slot names are numbered after
+    # their position in the ship, so strip that part to get the invFlag of the slot type
+    if isinstance(flag, str):
+        return _FLAG_TO_INV.get(flag.strip().lower().rstrip("0123456789"))
+    return flag
+
 
 def exportESI(ofit, exportCharges, exportImplants, exportBoosters, callback):
     # A few notes:
@@ -87,12 +117,12 @@ def exportESI(ofit, exportCharges, exportImplants, exportBoosters, callback):
         if slot == FittingSlot.SUBSYSTEM:
             # Order of subsystem matters based on this attr. See GH issue #130
             slot = int(module.getModifiedItemAttr("subSystemSlot"))
-            item['flag'] = slot
+            item['flag'] = "{}{}".format(SLOT_FLAG_NAMES[FittingSlot.SUBSYSTEM], max(slot - INV_FLAGS[FittingSlot.SUBSYSTEM], 0))
         else:
             if slot not in slotNum:
-                slotNum[slot] = INV_FLAGS[slot]
+                slotNum[slot] = 0
 
-            item['flag'] = slotNum[slot]
+            item['flag'] = "{}{}".format(SLOT_FLAG_NAMES[slot], slotNum[slot])
             slotNum[slot] += 1
 
         item['quantity'] = 1
@@ -107,28 +137,28 @@ def exportESI(ofit, exportCharges, exportImplants, exportBoosters, callback):
 
     for cargo in ofit.cargo:
         item = nested_dict()
-        item['flag'] = INV_FLAG_CARGOBAY
+        item['flag'] = INV_FLAG_NAME_CARGOBAY
         item['quantity'] = cargo.amount
         item['type_id'] = cargo.item.ID
         fit['items'].append(item)
 
     for chargeID, amount in list(charges.items()):
         item = nested_dict()
-        item['flag'] = INV_FLAG_CARGOBAY
+        item['flag'] = INV_FLAG_NAME_CARGOBAY
         item['quantity'] = amount
         item['type_id'] = chargeID
         fit['items'].append(item)
 
     for drone in ofit.drones:
         item = nested_dict()
-        item['flag'] = INV_FLAG_DRONEBAY
+        item['flag'] = INV_FLAG_NAME_DRONEBAY
         item['quantity'] = drone.amount
         item['type_id'] = drone.item.ID
         fit['items'].append(item)
 
     for fighter in ofit.fighters:
         item = nested_dict()
-        item['flag'] = INV_FLAG_FIGHTER
+        item['flag'] = INV_FLAG_NAME_FIGHTER
         item['quantity'] = fighter.amount
         item['type_id'] = fighter.item.ID
         fit['items'].append(item)
@@ -136,7 +166,7 @@ def exportESI(ofit, exportCharges, exportImplants, exportBoosters, callback):
     if exportImplants:
         for implant in ofit.implants:
             item = nested_dict()
-            item['flag'] = INV_FLAG_CARGOBAY
+            item['flag'] = INV_FLAG_NAME_CARGOBAY
             item['quantity'] = 1
             item['type_id'] = implant.item.ID
             fit['items'].append(item)
@@ -144,7 +174,7 @@ def exportESI(ofit, exportCharges, exportImplants, exportBoosters, callback):
     if exportBoosters:
         for booster in ofit.boosters:
             item = nested_dict()
-            item['flag'] = INV_FLAG_CARGOBAY
+            item['flag'] = INV_FLAG_NAME_CARGOBAY
             item['quantity'] = 1
             item['type_id'] = booster.item.ID
             fit['items'].append(item)
@@ -183,23 +213,24 @@ def importESI(string):
         pyfalog.warning("Caught exception in importESI")
         return None
 
-    items.sort(key=lambda k: k['flag'])
+    items.sort(key=lambda k: str(k['flag']))
 
     moduleList = []
     for module in items:
         try:
+            flag = flagToInvFlag(module['flag'])
             item = sMkt.getItem(module['type_id'], eager="group.category")
             if not item.published:
                 continue
-            if module['flag'] == INV_FLAG_DRONEBAY:
+            if flag == INV_FLAG_DRONEBAY:
                 d = Drone(item)
                 d.amount = module['quantity']
                 fitobj.drones.append(d)
-            elif module['flag'] == INV_FLAG_CARGOBAY:
+            elif flag == INV_FLAG_CARGOBAY:
                 c = Cargo(item)
                 c.amount = module['quantity']
                 fitobj.cargo.append(c)
-            elif module['flag'] == INV_FLAG_FIGHTER:
+            elif flag == INV_FLAG_FIGHTER:
                 fighter = Fighter(item)
                 fitobj.fighters.append(fighter)
             else:
