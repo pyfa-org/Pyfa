@@ -1398,10 +1398,11 @@ class Effect485(BaseEffect):
     Implants named like: Halcyon G Booster (5 of 5)
     Implants named like: Halcyon R Booster (5 of 5)
     Implants named like: Inherent Implants 'Squire' Capacitor Systems Operation EO (6 of 6)
-    Implants named like: Rapture Booster (5 of 5)
+    Implants named like: Wightstorm Rapture Booster (4 of 4)
     Implants named like: grade Rapture (15 of 18)
     Modules named like: Capacitor Control Circuit (8 of 8)
     Implant: AIR Overclocker Booster III
+    Implant: AIR Rapture Booster II
     Implant: Basic Capsuleer Engineering Augmentation Chip
     Implant: Genolution Core Augmentation CA-2
     Implant: Quafe Zero Green Apple
@@ -45245,6 +45246,12 @@ class Effect13095(BaseEffect):
 
 
 class Effect13098(BaseEffect):
+    """
+    systemCryostormOverloadBonus
+
+    Used by:
+    Celestials named like: Volatile Ice Storm (2 of 2)
+    """
 
     runTime = 'earliest'
     type = ('projected', 'passive')
@@ -45257,6 +45264,12 @@ class Effect13098(BaseEffect):
 
 
 class Effect13096(BaseEffect):
+    """
+    adaptiveShieldHardener
+
+    Used by:
+    Module: True Sansha Reactive Shield Hardener
+    """
 
     runTime = 'late'
     type = 'active'
