@@ -51,6 +51,7 @@ from gui.chrome_tabs import ChromeNotebook
 from gui.copySelectDialog import CopySelectDialog
 from gui.devTools import DevTools
 from gui.esiFittings import EveFittings, ExportToEve, SsoCharacterMgmt
+from gui.fitStatsComparison import FitStatsComparisonFrame
 from gui.mainMenuBar import MainMenuBar
 from gui.marketBrowser import MarketBrowser
 from gui.multiSwitch import MultiSwitch
@@ -443,6 +444,9 @@ class MainFrame(wx.Frame):
     def OnShowGraphFrame(self, event):
         graphs.GraphFrame.openOne(self)
 
+    def OnShowFitStatsComparison(self, event):
+        FitStatsComparisonFrame.openOne(self)
+
     def OnShowGraphFrameHidden(self, event):
         graphs.GraphFrame.openOne(self, includeHidden=True)
 
@@ -575,6 +579,9 @@ class MainFrame(wx.Frame):
         # Graphs
         self.Bind(wx.EVT_MENU, self.OnShowGraphFrame, id=menuBar.graphFrameId)
         self.Bind(wx.EVT_MENU, self.OnShowGraphFrameHidden, id=self.hiddenGraphsId)
+
+        # Fit stats comparison
+        self.Bind(wx.EVT_MENU, self.OnShowFitStatsComparison, id=menuBar.fitStatsComparisonId)
 
         toggleSearchBoxId = wx.NewId()
         toggleShipMarketId = wx.NewId()
