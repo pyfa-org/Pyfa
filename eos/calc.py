@@ -32,7 +32,7 @@ def calculateMultiplier(multipliers):
     val = 1
     for penalizedMultipliers in multipliers.values():
         # A quick explanation of how this works:
-        # 1: Bonuses and penalties are calculated seperately, so we'll have to filter each of them
+        # 1: Bonuses and penalties are calculated separately, so we'll have to filter each of them
         l1 = [v[0] for v in penalizedMultipliers if v[0] > 1]
         l2 = [v[0] for v in penalizedMultipliers if v[0] < 1]
         # 2: The most significant bonuses take the smallest penalty,
