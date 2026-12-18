@@ -1,7 +1,5 @@
 CONVERSIONS = {
     # Renamed items
-    "Gas Cloud Harvester I": "Gas Cloud Scoop I",
-    "Gas Cloud Harvester II": "Gas Cloud Scoop II",
     "'Crop' Gas Cloud Harvester": "'Crop' Gas Cloud Scoop",
     "'Plow' Gas Cloud Harvester": "'Plow' Gas Cloud Scoop",
     "Syndicate Gas Cloud Harvester": "Syndicate Gas Cloud Scoop",
